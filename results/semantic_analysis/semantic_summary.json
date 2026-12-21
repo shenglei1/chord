@@ -1,0 +1,260 @@
+{
+  "scenario": "robot_breakdown",
+  "statistical_unit": "independently trained policy seed",
+  "formal_training_seeds": [
+    1,
+    45,
+    789,
+    2027,
+    4096,
+    8191
+  ],
+  "execution_episodes_per_seed": 20,
+  "bootstrap_samples": 10000,
+  "main_masking_metric": "mean top-edge absolute selection-probability change",
+  "representative_case_selection": "among each seed's median-service case, choose the case closest to the median terminal service level across the six training seeds; training seed breaks ties",
+  "representative_case": {
+    "training_seed": 2027,
+    "execution_seed": 4000006,
+    "is_seed_median_service_case": true,
+    "terminal_time": 256,
+    "terminal_service_level": 0.9354838709677419,
+    "terminal_deliveries": 58.0,
+    "terminal_deadline_miss_rate": 0.016129032258064516,
+    "terminal_contentions": 0.0,
+    "terminal_forced_failures": 2.0,
+    "terminal_repairs": 2.0
+  },
+  "configured_breakdown_step": 85,
+  "configured_repair_step": 170,
+  "main_statistics": [
+    {
+      "event": "post_breakdown",
+      "event_label": "After breakdown",
+      "relation": "shared_zone",
+      "relation_label": "Shared-zone relation",
+      "metric": "mean top-edge absolute selection-probability change",
+      "n_training_seeds": 6,
+      "mean": 0.04782059657930707,
+      "std_across_training_seeds": 0.021670340254287258,
+      "ci95_low": 0.03248478229312847,
+      "ci95_high": 0.0639444323023781,
+      "training_seeds": "[1, 45, 789, 2027, 4096, 8191]"
+    },
+    {
+      "event": "post_breakdown",
+      "event_label": "After breakdown",
+      "relation": "task_coalition",
+      "relation_label": "Task-coalition relation",
+      "metric": "mean top-edge absolute selection-probability change",
+      "n_training_seeds": 6,
+      "mean": 0.04226174194839571,
+      "std_across_training_seeds": 0.01868747311215642,
+      "ci95_low": 0.030233299002672232,
+      "ci95_high": 0.05747067503500403,
+      "training_seeds": "[1, 45, 789, 2027, 4096, 8191]"
+    },
+    {
+      "event": "post_repair",
+      "event_label": "After restoration",
+      "relation": "shared_zone",
+      "relation_label": "Shared-zone relation",
+      "metric": "mean top-edge absolute selection-probability change",
+      "n_training_seeds": 6,
+      "mean": 0.024363462751110395,
+      "std_across_training_seeds": 0.018260787510264522,
+      "ci95_low": 0.011876081799467404,
+      "ci95_high": 0.038053530951340994,
+      "training_seeds": "[1, 45, 789, 2027, 4096, 8191]"
+    },
+    {
+      "event": "post_repair",
+      "event_label": "After restoration",
+      "relation": "task_coalition",
+      "relation_label": "Task-coalition relation",
+      "metric": "mean top-edge absolute selection-probability change",
+      "n_training_seeds": 6,
+      "mean": 0.008656012900827223,
+      "std_across_training_seeds": 0.008140360983378291,
+      "ci95_low": 0.004366439829270046,
+      "ci95_high": 0.015382287154595059,
+      "training_seeds": "[1, 45, 789, 2027, 4096, 8191]"
+    },
+    {
+      "event": "pre_breakdown",
+      "event_label": "Before breakdown",
+      "relation": "shared_zone",
+      "relation_label": "Shared-zone relation",
+      "metric": "mean top-edge absolute selection-probability change",
+      "n_training_seeds": 6,
+      "mean": 0.011797322084506352,
+      "std_across_training_seeds": 0.008944002479483012,
+      "ci95_low": 0.005857312927643458,
+      "ci95_high": 0.018907906487584114,
+      "training_seeds": "[1, 45, 789, 2027, 4096, 8191]"
+    },
+    {
+      "event": "pre_breakdown",
+      "event_label": "Before breakdown",
+      "relation": "task_coalition",
+      "relation_label": "Task-coalition relation",
+      "metric": "mean top-edge absolute selection-probability change",
+      "n_training_seeds": 6,
+      "mean": 0.005447766282840779,
+      "std_across_training_seeds": 0.0034109267870978364,
+      "ci95_low": 0.0031286472814124923,
+      "ci95_high": 0.007897932154306194,
+      "training_seeds": "[1, 45, 789, 2027, 4096, 8191]"
+    }
+  ],
+  "paired_stage_contrasts": [
+    {
+      "relation": "task_coalition",
+      "relation_label": "Task-coalition relation",
+      "contrast": "post_minus_pre",
+      "n_paired_training_seeds": 6,
+      "mean_paired_difference": 0.03681397566555493,
+      "std_paired_difference": 0.0193549248748333,
+      "ci95_low": 0.0245397797516106,
+      "ci95_high": 0.05166671179855863,
+      "training_seeds": "[1, 45, 789, 2027, 4096, 8191]"
+    },
+    {
+      "relation": "task_coalition",
+      "relation_label": "Task-coalition relation",
+      "contrast": "restoration_minus_post",
+      "n_paired_training_seeds": 6,
+      "mean_paired_difference": -0.033605729047568485,
+      "std_paired_difference": 0.022428556275506207,
+      "ci95_low": -0.05026289251992446,
+      "ci95_high": -0.01734208162024356,
+      "training_seeds": "[1, 45, 789, 2027, 4096, 8191]"
+    },
+    {
+      "relation": "task_coalition",
+      "relation_label": "Task-coalition relation",
+      "contrast": "restoration_minus_pre",
+      "n_paired_training_seeds": 6,
+      "mean_paired_difference": 0.0032082466179864447,
+      "std_paired_difference": 0.005434940916794465,
+      "ci95_low": 0.00018983016672887297,
+      "ci95_high": 0.00771730636949079,
+      "training_seeds": "[1, 45, 789, 2027, 4096, 8191]"
+    },
+    {
+      "relation": "shared_zone",
+      "relation_label": "Shared-zone relation",
+      "contrast": "post_minus_pre",
+      "n_paired_training_seeds": 6,
+      "mean_paired_difference": 0.036023274494800715,
+      "std_paired_difference": 0.01646789811837704,
+      "ci95_low": 0.02398072202922777,
+      "ci95_high": 0.04806582696037367,
+      "training_seeds": "[1, 45, 789, 2027, 4096, 8191]"
+    },
+    {
+      "relation": "shared_zone",
+      "relation_label": "Shared-zone relation",
+      "contrast": "restoration_minus_post",
+      "n_paired_training_seeds": 6,
+      "mean_paired_difference": -0.023457133828196676,
+      "std_paired_difference": 0.021912435350939816,
+      "ci95_low": -0.037199351459275935,
+      "ci95_high": -0.005869426562761265,
+      "training_seeds": "[1, 45, 789, 2027, 4096, 8191]"
+    },
+    {
+      "relation": "shared_zone",
+      "relation_label": "Shared-zone relation",
+      "contrast": "restoration_minus_pre",
+      "n_paired_training_seeds": 6,
+      "mean_paired_difference": 0.012566140666604041,
+      "std_paired_difference": 0.012339223072818477,
+      "ci95_low": 0.004784318804740906,
+      "ci95_high": 0.02234757542610168,
+      "training_seeds": "[1, 45, 789, 2027, 4096, 8191]"
+    }
+  ],
+  "raw_file_manifest": [
+    {
+      "relative_path": "raw/seed_1_45_789_combined/semantic_event_summary.csv",
+      "bytes": 3638,
+      "sha256": "4f5a48be741f402de2c4b4927e534b175ab2ffd703464b72617ec7e8ddefd457"
+    },
+    {
+      "relative_path": "raw/seed_1_45_789_combined/edge_attributions.csv",
+      "bytes": 204972,
+      "sha256": "2cd328e3f4b26ce4d3679dd2302589cfa78abae58f3ab6b2e3955f638feaac3c"
+    },
+    {
+      "relative_path": "raw/seed_1_45_789_combined/case_timelines.csv",
+      "bytes": 1114182,
+      "sha256": "bb723dfbadc60d29cb43a3ab030a422421359d3d65e37b191c6c9978f5401057"
+    },
+    {
+      "relative_path": "raw/seed_1_45_789_combined/semantic_attribution.json",
+      "bytes": 9746536,
+      "sha256": "53ad816578e30160a1ef23f08237430e94f6c5e858c7306fb949ed7c4f538887"
+    },
+    {
+      "relative_path": "raw/seed_2027/semantic_event_summary.csv",
+      "bytes": 1398,
+      "sha256": "3a3694bf707dd179d0e0050448130a5023fb438b16242f7612d45d17ac9159db"
+    },
+    {
+      "relative_path": "raw/seed_2027/edge_attributions.csv",
+      "bytes": 66797,
+      "sha256": "8127bc46a903ff373f37586efbcfa97b8eb26fca46401ef18c49e0a03af08fe8"
+    },
+    {
+      "relative_path": "raw/seed_2027/case_timelines.csv",
+      "bytes": 376548,
+      "sha256": "094844333f4856a3076a4546a7f4fa9188cd2a6b6f72823e9a3158cbcc534431"
+    },
+    {
+      "relative_path": "raw/seed_2027/semantic_attribution.json",
+      "bytes": 3231829,
+      "sha256": "626f3be7f8cad4aadfd3f955222c1dcdaeea1f3ec186f9a9188cbdeaeae5410f"
+    },
+    {
+      "relative_path": "raw/seed_4096/semantic_event_summary.csv",
+      "bytes": 1399,
+      "sha256": "b8e0c5318a7981a0d60ab7881137d35b7f2963945940b9e6388c23ea2cf4620c"
+    },
+    {
+      "relative_path": "raw/seed_4096/edge_attributions.csv",
+      "bytes": 72106,
+      "sha256": "48a5f48d87b708609d2e2a06d3d9cb1a5d40ea3a11b3860b7c375e8473fe121c"
+    },
+    {
+      "relative_path": "raw/seed_4096/case_timelines.csv",
+      "bytes": 397897,
+      "sha256": "8bfa441d5dc3b7c2d95ef2b6baa3bae3f89d1b6311ac577f600b7779ede40ddd"
+    },
+    {
+      "relative_path": "raw/seed_4096/semantic_attribution.json",
+      "bytes": 3280284,
+      "sha256": "20150daaa0abc8683dbea8fdf489c4b6d3d37ff8095da0dfcc03c0914e148d5a"
+    },
+    {
+      "relative_path": "raw/seed_8191/semantic_event_summary.csv",
+      "bytes": 1413,
+      "sha256": "0dbdc71e2aea9baa7d73efeca6087f9ad8a2c9cdc6c1d611a17114bc01cd60fb"
+    },
+    {
+      "relative_path": "raw/seed_8191/edge_attributions.csv",
+      "bytes": 67912,
+      "sha256": "eb6cd0bea1639371cb66ada81e019dd05cb95fdb6fe17cec3ffbdd2092e50870"
+    },
+    {
+      "relative_path": "raw/seed_8191/case_timelines.csv",
+      "bytes": 378188,
+      "sha256": "369fed4fe8fccef21c730670d129877e2fb5214e0701e97b35c100fb0434f6a6"
+    },
+    {
+      "relative_path": "raw/seed_8191/semantic_attribution.json",
+      "bytes": 3237883,
+      "sha256": "b3158b261d12ebd481d4da35a04378a3d67b9481ad69f8e11f1984541aa1ae52"
+    }
+  ]
+}

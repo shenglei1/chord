@@ -1,0 +1,1003 @@
+{
+  "algorithm": "entity_mappo",
+  "training_seed": 8191,
+  "checkpoint": "results/main_comparison/entity_mappo/seed_8191/final.pt",
+  "parameter_count": 284163,
+  "inference_latency_ms": 2.278027000002112,
+  "method_metadata": {
+    "key": "entity_mappo",
+    "display_label": "Entity-MAPPO",
+    "method_class": "controlled representation baseline",
+    "learner_family": "MAPPO",
+    "implementation_level": "native controlled implementation",
+    "adaptation_boundary": "DeepSets-style masked means; no explicit relation edges",
+    "source": "controlled baseline in this work"
+  },
+  "episodes_per_scenario": 100,
+  "scenarios": {
+    "in_distribution": {
+      "return": {
+        "mean": 58.09474000000002,
+        "std": 9.901578951343897,
+        "ci95_low": 56.13453425000001,
+        "ci95_high": 60.01313450000002
+      },
+      "deliveries": {
+        "mean": 56.81,
+        "std": 7.855635563148923,
+        "ci95_low": 55.28,
+        "ci95_high": 58.34
+      },
+      "completion_ratio": {
+        "mean": 0.8060505679541357,
+        "std": 0.05919681187394416,
+        "ci95_low": 0.7945338073586168,
+        "ci95_high": 0.8173504848116345
+      },
+      "service_level": {
+        "mean": 0.8634537653548482,
+        "std": 0.04651853377752033,
+        "ci95_low": 0.8543501998265215,
+        "ci95_high": 0.8722924420966378
+      },
+      "throughput_per_100_steps": {
+        "mean": 22.105058365758754,
+        "std": 3.056667534299192,
+        "ci95_low": 21.509727626459142,
+        "ci95_high": 22.70038910505837
+      },
+      "deadline_misses": {
+        "mean": 1.93,
+        "std": 1.9860879775441609,
+        "ci95_low": 1.56,
+        "ci95_high": 2.32
+      },
+      "deadline_miss_rate": {
+        "mean": 0.029045850611839764,
+        "std": 0.029312469291063663,
+        "ci95_low": 0.023557717213889485,
+        "ci95_high": 0.03476178052784936
+      },
+      "contentions": {
+        "mean": 410.92,
+        "std": 156.13240172586492,
+        "ci95_low": 380.6895,
+        "ci95_high": 442.03124999999994
+      },
+      "travel": {
+        "mean": 1430.01,
+        "std": 198.9010969392486,
+        "ci95_low": 1390.599,
+        "ci95_high": 1468.90475
+      },
+      "utilization": {
+        "mean": 0.3949626802266345,
+        "std": 0.08697061745071433,
+        "ci95_low": 0.37784022704181774,
+        "ci95_high": 0.4119386076756283
+      },
+      "mean_active_agents": {
+        "mean": 16.949922178988327,
+        "std": 2.667632582045978,
+        "ci95_low": 16.431951361867707,
+        "ci95_high": 17.463814202334632
+      },
+      "agent_joins": {
+        "mean": 3.73,
+        "std": 2.1218202591457205,
+        "ci95_low": 3.34,
+        "ci95_high": 4.15
+      },
+      "agent_leaves": {
+        "mean": 2.28,
+        "std": 1.4912539635616677,
+        "ci95_low": 2.0,
+        "ci95_high": 2.57
+      },
+      "mean_flow_time": {
+        "mean": 25.07886985445286,
+        "std": 2.3262431056383925,
+        "ci95_low": 24.620941588672604,
+        "ci95_high": 25.51954388408714
+      },
+      "travel_per_delivery": {
+        "mean": 25.23671029243791,
+        "std": 1.8375229585411934,
+        "ci95_low": 24.874799052256606,
+        "ci95_high": 25.585461639465066
+      },
+      "max_backlog": {
+        "mean": 19.31,
+        "std": 3.834176455369404,
+        "ci95_low": 18.56,
+        "ci95_high": 20.05
+      },
+      "forced_failures": {
+        "mean": 0.0,
+        "std": 0.0,
+        "ci95_low": 0.0,
+        "ci95_high": 0.0
+      },
+      "repairs": {
+        "mean": 0.0,
+        "std": 0.0,
+        "ci95_low": 0.0,
+        "ci95_high": 0.0
+      },
+      "cancellations": {
+        "mean": 4.75,
+        "std": 2.5241260113576187,
+        "ci95_low": 4.25,
+        "ci95_high": 5.24
+      },
+      "orders_offered": {
+        "mean": 70.49,
+        "std": 8.257833746317383,
+        "ci95_low": 68.84,
+        "ci95_high": 72.1
+      },
+      "contention_per_delivery": {
+        "mean": 7.22775323875194,
+        "std": 2.576692427904275,
+        "ci95_low": 6.742086818075276,
+        "ci95_high": 7.739279170209305
+      },
+      "unserved_orders": {
+        "mean": 7.0,
+        "std": 2.3994948963429277,
+        "ci95_low": 6.51,
+        "ci95_high": 7.47
+      },
+      "candidate_coalitions_per_step": {
+        "mean": 0.0,
+        "std": 0.0,
+        "ci95_low": 0.0,
+        "ci95_high": 0.0
+      },
+      "selected_coalitions_per_step": {
+        "mean": 0.0,
+        "std": 0.0,
+        "ci95_low": 0.0,
+        "ci95_high": 0.0
+      },
+      "masked_coalitions_per_step": {
+        "mean": 0.0,
+        "std": 0.0,
+        "ci95_low": 0.0,
+        "ci95_high": 0.0
+      },
+      "reservation_rounds_per_step": {
+        "mean": 0.0,
+        "std": 0.0,
+        "ci95_low": 0.0,
+        "ci95_high": 0.0
+      },
+      "decoder_latency_ms_per_step": {
+        "mean": 2.6795869531226306,
+        "std": 0.1552079029780307,
+        "ci95_low": 2.6471907647455035,
+        "ci95_high": 2.70697478251359
+      }
+    },
+    "unseen_small": {
+      "return": {
+        "mean": 28.003749999999897,
+        "std": 7.13245022057565,
+        "ci95_low": 26.608407499999903,
+        "ci95_high": 29.3421362499999
+      },
+      "deliveries": {
+        "mean": 23.12,
+        "std": 4.422805910416161,
+        "ci95_low": 22.26,
+        "ci95_high": 23.97
+      },
+      "completion_ratio": {
+        "mean": 0.4270428731822833,
+        "std": 0.10706846704398854,
+        "ci95_low": 0.4062590120062337,
+        "ci95_high": 0.4477180087725789
+      },
+      "service_level": {
+        "mean": 0.5135510923870781,
+        "std": 0.12443266049115706,
+        "ci95_low": 0.4890709673813025,
+        "ci95_high": 0.5375342990999079
+      },
+      "throughput_per_100_steps": {
+        "mean": 8.996108949416342,
+        "std": 1.720936151912903,
+        "ci95_low": 8.66147859922179,
+        "ci95_high": 9.326848249027236
+      },
+      "deadline_misses": {
+        "mean": 12.94,
+        "std": 6.060003000299287,
+        "ci95_low": 11.809750000000001,
+        "ci95_high": 14.1
+      },
+      "deadline_miss_rate": {
+        "mean": 0.275047235645705,
+        "std": 0.10967191980851167,
+        "ci95_low": 0.25378949983575966,
+        "ci95_high": 0.2956603380271934
+      },
+      "contentions": {
+        "mean": 6.25,
+        "std": 2.0859075005881973,
+        "ci95_low": 5.87,
+        "ci95_high": 6.67
+      },
+      "travel": {
+        "mean": 712.42,
+        "std": 101.4225265357203,
+        "ci95_low": 692.31,
+        "ci95_high": 731.2107500000001
+      },
+      "utilization": {
+        "mean": 0.9001875000000001,
+        "std": 0.033912595266949105,
+        "ci95_low": 0.8930935546874998,
+        "ci95_high": 0.9065001953125
+      },
+      "mean_active_agents": {
+        "mean": 4.98054474708171,
+        "std": 1.785305796991587e-15,
+        "ci95_low": 4.98054474708171,
+        "ci95_high": 4.98054474708171
+      },
+      "agent_joins": {
+        "mean": 0.0,
+        "std": 0.0,
+        "ci95_low": 0.0,
+        "ci95_high": 0.0
+      },
+      "agent_leaves": {
+        "mean": 0.0,
+        "std": 0.0,
+        "ci95_low": 0.0,
+        "ci95_high": 0.0
+      },
+      "mean_flow_time": {
+        "mean": 33.0341493845783,
+        "std": 2.624368394104285,
+        "ci95_low": 32.54956216810299,
+        "ci95_high": 33.541874462374246
+      },
+      "travel_per_delivery": {
+        "mean": 31.296952032662883,
+        "std": 3.40785042485241,
+        "ci95_low": 30.67216466730559,
+        "ci95_high": 31.991050794453948
+      },
+      "max_backlog": {
+        "mean": 15.18,
+        "std": 3.214173158202447,
+        "ci95_low": 14.57,
+        "ci95_high": 15.82
+      },
+      "forced_failures": {
+        "mean": 0.0,
+        "std": 0.0,
+        "ci95_low": 0.0,
+        "ci95_high": 0.0
+      },
+      "repairs": {
+        "mean": 0.0,
+        "std": 0.0,
+        "ci95_low": 0.0,
+        "ci95_high": 0.0
+      },
+      "cancellations": {
+        "mean": 9.46,
+        "std": 3.334605817723582,
+        "ci95_low": 8.82,
+        "ci95_high": 10.1
+      },
+      "orders_offered": {
+        "mean": 55.34,
+        "std": 6.467041538650132,
+        "ci95_low": 54.09975,
+        "ci95_high": 56.61
+      },
+      "contention_per_delivery": {
+        "mean": 0.277233291675581,
+        "std": 0.08958768806801395,
+        "ci95_low": 0.2597889826526334,
+        "ci95_high": 0.2945882946324821
+      },
+      "unserved_orders": {
+        "mean": 9.82,
+        "std": 3.9219146014942936,
+        "ci95_low": 9.05,
+        "ci95_high": 10.6
+      },
+      "candidate_coalitions_per_step": {
+        "mean": 0.0,
+        "std": 0.0,
+        "ci95_low": 0.0,
+        "ci95_high": 0.0
+      },
+      "selected_coalitions_per_step": {
+        "mean": 0.0,
+        "std": 0.0,
+        "ci95_low": 0.0,
+        "ci95_high": 0.0
+      },
+      "masked_coalitions_per_step": {
+        "mean": 0.0,
+        "std": 0.0,
+        "ci95_low": 0.0,
+        "ci95_high": 0.0
+      },
+      "reservation_rounds_per_step": {
+        "mean": 0.0,
+        "std": 0.0,
+        "ci95_low": 0.0,
+        "ci95_high": 0.0
+      },
+      "decoder_latency_ms_per_step": {
+        "mean": 2.5749753984372603,
+        "std": 0.2831996163884472,
+        "ci95_low": 2.518949420115403,
+        "ci95_high": 2.625927085450968
+      }
+    },
+    "unseen_large": {
+      "return": {
+        "mean": 61.35853000000004,
+        "std": 7.642202837612486,
+        "ci95_low": 59.91457575000008,
+        "ci95_high": 62.870695999999995
+      },
+      "deliveries": {
+        "mean": 71.72,
+        "std": 5.501294613474397,
+        "ci95_low": 70.65,
+        "ci95_high": 72.82024999999999
+      },
+      "completion_ratio": {
+        "mean": 0.7732378849378092,
+        "std": 0.04483211246781338,
+        "ci95_low": 0.764377084621967,
+        "ci95_high": 0.7816469851253659
+      },
+      "service_level": {
+        "mean": 0.852697156531201,
+        "std": 0.041351046972703503,
+        "ci95_low": 0.8447162122095769,
+        "ci95_high": 0.8608605870682069
+      },
+      "throughput_per_100_steps": {
+        "mean": 27.90661478599222,
+        "std": 2.14058156166319,
+        "ci95_low": 27.49027237354086,
+        "ci95_high": 28.33472762645915
+      },
+      "deadline_misses": {
+        "mean": 4.15,
+        "std": 2.119533968216656,
+        "ci95_low": 3.74,
+        "ci95_high": 4.56
+      },
+      "deadline_miss_rate": {
+        "mean": 0.04862526757478523,
+        "std": 0.02335100178238758,
+        "ci95_low": 0.044128284389592494,
+        "ci95_high": 0.05302414121389935
+      },
+      "contentions": {
+        "mean": 1016.86,
+        "std": 135.11028192860928,
+        "ci95_low": 991.35975,
+        "ci95_high": 1043.76
+      },
+      "travel": {
+        "mean": 1692.57,
+        "std": 143.47197347118765,
+        "ci95_low": 1665.3985,
+        "ci95_high": 1721.5515
+      },
+      "utilization": {
+        "mean": 0.2648209638980113,
+        "std": 0.026381673535578035,
+        "ci95_low": 0.25972548486925007,
+        "ci95_high": 0.2700895141222946
+      },
+      "mean_active_agents": {
+        "mean": 28.349260700389106,
+        "std": 0.9221245289260716,
+        "ci95_low": 28.169961089494162,
+        "ci95_high": 28.528560311284046
+      },
+      "agent_joins": {
+        "mean": 0.0,
+        "std": 0.0,
+        "ci95_low": 0.0,
+        "ci95_high": 0.0
+      },
+      "agent_leaves": {
+        "mean": 0.0,
+        "std": 0.0,
+        "ci95_low": 0.0,
+        "ci95_high": 0.0
+      },
+      "mean_flow_time": {
+        "mean": 28.544918813260328,
+        "std": 1.580176641797316,
+        "ci95_low": 28.237583830927846,
+        "ci95_high": 28.855189711153447
+      },
+      "travel_per_delivery": {
+        "mean": 23.613750147381296,
+        "std": 1.17617738072777,
+        "ci95_low": 23.388541436715638,
+        "ci95_high": 23.849558077558292
+      },
+      "max_backlog": {
+        "mean": 42.63,
+        "std": 3.789019222261437,
+        "ci95_low": 41.91,
+        "ci95_high": 43.390249999999995
+      },
+      "forced_failures": {
+        "mean": 0.0,
+        "std": 0.0,
+        "ci95_low": 0.0,
+        "ci95_high": 0.0
+      },
+      "repairs": {
+        "mean": 0.0,
+        "std": 0.0,
+        "ci95_low": 0.0,
+        "ci95_high": 0.0
+      },
+      "cancellations": {
+        "mean": 8.68,
+        "std": 2.666212082465847,
+        "ci95_low": 8.17,
+        "ci95_high": 9.2
+      },
+      "orders_offered": {
+        "mean": 92.88,
+        "std": 6.650404407844593,
+        "ci95_low": 91.6,
+        "ci95_high": 94.19
+      },
+      "contention_per_delivery": {
+        "mean": 14.181565775785305,
+        "std": 1.553108206943784,
+        "ci95_low": 13.88770721308005,
+        "ci95_high": 14.479943830826729
+      },
+      "unserved_orders": {
+        "mean": 8.33,
+        "std": 3.1303499659129024,
+        "ci95_low": 7.73,
+        "ci95_high": 8.95
+      },
+      "candidate_coalitions_per_step": {
+        "mean": 0.0,
+        "std": 0.0,
+        "ci95_low": 0.0,
+        "ci95_high": 0.0
+      },
+      "selected_coalitions_per_step": {
+        "mean": 0.0,
+        "std": 0.0,
+        "ci95_low": 0.0,
+        "ci95_high": 0.0
+      },
+      "masked_coalitions_per_step": {
+        "mean": 0.0,
+        "std": 0.0,
+        "ci95_low": 0.0,
+        "ci95_high": 0.0
+      },
+      "reservation_rounds_per_step": {
+        "mean": 0.0,
+        "std": 0.0,
+        "ci95_low": 0.0,
+        "ci95_high": 0.0
+      },
+      "decoder_latency_ms_per_step": {
+        "mean": 2.621672875000414,
+        "std": 0.3160654205224566,
+        "ci95_low": 2.5564163083977975,
+        "ci95_high": 2.680214804201762
+      }
+    },
+    "agv_heavy_ratio": {
+      "return": {
+        "mean": 46.50430000000012,
+        "std": 8.199981461545924,
+        "ci95_low": 44.900626250000116,
+        "ci95_high": 48.05475625000012
+      },
+      "deliveries": {
+        "mean": 50.93,
+        "std": 6.648847397645077,
+        "ci95_low": 49.64975,
+        "ci95_high": 52.210249999999995
+      },
+      "completion_ratio": {
+        "mean": 0.7389606058802355,
+        "std": 0.06124793339088316,
+        "ci95_low": 0.7267004619207245,
+        "ci95_high": 0.7505993230592304
+      },
+      "service_level": {
+        "mean": 0.8124988123853835,
+        "std": 0.062082025721092095,
+        "ci95_low": 0.8000956826438652,
+        "ci95_high": 0.8245620776235276
+      },
+      "throughput_per_100_steps": {
+        "mean": 19.817120622568094,
+        "std": 2.5871001547257113,
+        "ci95_low": 19.318968871595334,
+        "ci95_high": 20.31527237354086
+      },
+      "deadline_misses": {
+        "mean": 3.97,
+        "std": 3.1637306963760237,
+        "ci95_low": 3.36,
+        "ci95_high": 4.62
+      },
+      "deadline_miss_rate": {
+        "mean": 0.06180449681978335,
+        "std": 0.04775489768166111,
+        "ci95_low": 0.052602142577786226,
+        "ci95_high": 0.07150511244679107
+      },
+      "contentions": {
+        "mean": 547.11,
+        "std": 71.08010774592086,
+        "ci95_low": 533.18925,
+        "ci95_high": 561.05
+      },
+      "travel": {
+        "mean": 1325.71,
+        "std": 185.41601028143947,
+        "ci95_low": 1290.366,
+        "ci95_high": 1361.944
+      },
+      "utilization": {
+        "mean": 0.352248046875,
+        "std": 0.059829389554064825,
+        "ci95_low": 0.3406864746093749,
+        "ci95_high": 0.36382583007812497
+      },
+      "mean_active_agents": {
+        "mean": 19.92217898832684,
+        "std": 7.141223187966347e-15,
+        "ci95_low": 19.92217898832684,
+        "ci95_high": 19.92217898832684
+      },
+      "agent_joins": {
+        "mean": 0.0,
+        "std": 0.0,
+        "ci95_low": 0.0,
+        "ci95_high": 0.0
+      },
+      "agent_leaves": {
+        "mean": 0.0,
+        "std": 0.0,
+        "ci95_low": 0.0,
+        "ci95_high": 0.0
+      },
+      "mean_flow_time": {
+        "mean": 26.819894992257872,
+        "std": 2.3918779117249827,
+        "ci95_low": 26.36335217966761,
+        "ci95_high": 27.295675090585338
+      },
+      "travel_per_delivery": {
+        "mean": 26.044402730055623,
+        "std": 1.585054966950817,
+        "ci95_low": 25.7307145025146,
+        "ci95_high": 26.349392687286706
+      },
+      "max_backlog": {
+        "mean": 20.68,
+        "std": 3.708793808659564,
+        "ci95_low": 19.97,
+        "ci95_high": 21.4
+      },
+      "forced_failures": {
+        "mean": 0.0,
+        "std": 0.0,
+        "ci95_low": 0.0,
+        "ci95_high": 0.0
+      },
+      "repairs": {
+        "mean": 0.0,
+        "std": 0.0,
+        "ci95_low": 0.0,
+        "ci95_high": 0.0
+      },
+      "cancellations": {
+        "mean": 6.23,
+        "std": 2.424017034976979,
+        "ci95_low": 5.78,
+        "ci95_high": 6.69
+      },
+      "orders_offered": {
+        "mean": 68.93,
+        "std": 6.941683491558059,
+        "ci95_low": 67.6,
+        "ci95_high": 70.25
+      },
+      "contention_per_delivery": {
+        "mean": 10.804710781166378,
+        "std": 1.1955601115757648,
+        "ci95_low": 10.574163377577218,
+        "ci95_high": 11.033030745102646
+      },
+      "unserved_orders": {
+        "mean": 7.8,
+        "std": 2.9746402889231582,
+        "ci95_low": 7.22,
+        "ci95_high": 8.4
+      },
+      "candidate_coalitions_per_step": {
+        "mean": 0.0,
+        "std": 0.0,
+        "ci95_low": 0.0,
+        "ci95_high": 0.0
+      },
+      "selected_coalitions_per_step": {
+        "mean": 0.0,
+        "std": 0.0,
+        "ci95_low": 0.0,
+        "ci95_high": 0.0
+      },
+      "masked_coalitions_per_step": {
+        "mean": 0.0,
+        "std": 0.0,
+        "ci95_low": 0.0,
+        "ci95_high": 0.0
+      },
+      "reservation_rounds_per_step": {
+        "mean": 0.0,
+        "std": 0.0,
+        "ci95_low": 0.0,
+        "ci95_high": 0.0
+      },
+      "decoder_latency_ms_per_step": {
+        "mean": 2.688265644536116,
+        "std": 0.1690354927291944,
+        "ci95_low": 2.6531861833099124,
+        "ci95_high": 2.7183739482481415
+      }
+    },
+    "fixed_team_dynamic_orders": {
+      "return": {
+        "mean": 56.30877000000003,
+        "std": 10.343388792568998,
+        "ci95_low": 54.28343624999997,
+        "ci95_high": 58.26431250000002
+      },
+      "deliveries": {
+        "mean": 54.79,
+        "std": 7.793152912860901,
+        "ci95_low": 53.26,
+        "ci95_high": 56.25
+      },
+      "completion_ratio": {
+        "mean": 0.790113545001919,
+        "std": 0.05802836676990222,
+        "ci95_low": 0.7788801496111565,
+        "ci95_high": 0.8010071980584299
+      },
+      "service_level": {
+        "mean": 0.8525914724815731,
+        "std": 0.04978809216510648,
+        "ci95_low": 0.8432355038746312,
+        "ci95_high": 0.8619127362152655
+      },
+      "throughput_per_100_steps": {
+        "mean": 21.319066147859917,
+        "std": 3.032355219012023,
+        "ci95_low": 20.72373540856031,
+        "ci95_high": 21.887159533073927
+      },
+      "deadline_misses": {
+        "mean": 1.86,
+        "std": 2.0744720637873972,
+        "ci95_low": 1.479750000000001,
+        "ci95_high": 2.2702499999999963
+      },
+      "deadline_miss_rate": {
+        "mean": 0.027983714398770402,
+        "std": 0.03030258317674956,
+        "ci95_low": 0.022382955928435113,
+        "ci95_high": 0.03404225493119376
+      },
+      "contentions": {
+        "mean": 378.08,
+        "std": 135.998862146161,
+        "ci95_low": 351.6575,
+        "ci95_high": 405.45149999999995
+      },
+      "travel": {
+        "mean": 1395.09,
+        "std": 233.7387860433311,
+        "ci95_low": 1349.5394999999999,
+        "ci95_high": 1439.23075
+      },
+      "utilization": {
+        "mean": 0.39507945316811777,
+        "std": 0.1005531555943358,
+        "ci95_low": 0.3760330755043799,
+        "ci95_high": 0.41479117178046754
+      },
+      "mean_active_agents": {
+        "mean": 16.425836575875483,
+        "std": 2.404769127780176,
+        "ci95_low": 15.957665369649803,
+        "ci95_high": 16.91392996108949
+      },
+      "agent_joins": {
+        "mean": 0.0,
+        "std": 0.0,
+        "ci95_low": 0.0,
+        "ci95_high": 0.0
+      },
+      "agent_leaves": {
+        "mean": 0.0,
+        "std": 0.0,
+        "ci95_low": 0.0,
+        "ci95_high": 0.0
+      },
+      "mean_flow_time": {
+        "mean": 25.143153503578354,
+        "std": 2.0682036194676248,
+        "ci95_low": 24.74698033287333,
+        "ci95_high": 25.541237460196395
+      },
+      "travel_per_delivery": {
+        "mean": 25.41674384322625,
+        "std": 1.721750463907228,
+        "ci95_low": 25.076913085289586,
+        "ci95_high": 25.749818287648573
+      },
+      "max_backlog": {
+        "mean": 19.97,
+        "std": 3.61661429929969,
+        "ci95_low": 19.26,
+        "ci95_high": 20.68
+      },
+      "forced_failures": {
+        "mean": 0.0,
+        "std": 0.0,
+        "ci95_low": 0.0,
+        "ci95_high": 0.0
+      },
+      "repairs": {
+        "mean": 0.0,
+        "std": 0.0,
+        "ci95_low": 0.0,
+        "ci95_high": 0.0
+      },
+      "cancellations": {
+        "mean": 5.12,
+        "std": 2.379542439676633,
+        "ci95_low": 4.65,
+        "ci95_high": 5.59
+      },
+      "orders_offered": {
+        "mean": 69.35,
+        "std": 8.668269082630562,
+        "ci95_low": 67.67,
+        "ci95_high": 71.02
+      },
+      "contention_per_delivery": {
+        "mean": 6.962807882179349,
+        "std": 2.3978151904352303,
+        "ci95_low": 6.480323613133888,
+        "ci95_high": 7.444291277329416
+      },
+      "unserved_orders": {
+        "mean": 7.58,
+        "std": 2.8219199710892444,
+        "ci95_low": 7.06,
+        "ci95_high": 8.13
+      },
+      "candidate_coalitions_per_step": {
+        "mean": 0.0,
+        "std": 0.0,
+        "ci95_low": 0.0,
+        "ci95_high": 0.0
+      },
+      "selected_coalitions_per_step": {
+        "mean": 0.0,
+        "std": 0.0,
+        "ci95_low": 0.0,
+        "ci95_high": 0.0
+      },
+      "masked_coalitions_per_step": {
+        "mean": 0.0,
+        "std": 0.0,
+        "ci95_low": 0.0,
+        "ci95_high": 0.0
+      },
+      "reservation_rounds_per_step": {
+        "mean": 0.0,
+        "std": 0.0,
+        "ci95_low": 0.0,
+        "ci95_high": 0.0
+      },
+      "decoder_latency_ms_per_step": {
+        "mean": 2.5278952265622223,
+        "std": 0.3493183179146312,
+        "ci95_low": 2.4583143589797976,
+        "ci95_high": 2.595040288769711
+      }
+    },
+    "robot_breakdown": {
+      "return": {
+        "mean": 56.126690000000046,
+        "std": 10.441256947336502,
+        "ci95_low": 54.129876500000066,
+        "ci95_high": 58.18613925000002
+      },
+      "deliveries": {
+        "mean": 55.71,
+        "std": 7.730687896528701,
+        "ci95_low": 54.19975,
+        "ci95_high": 57.2
+      },
+      "completion_ratio": {
+        "mean": 0.7963982134203418,
+        "std": 0.06219089702257298,
+        "ci95_low": 0.7841528281027581,
+        "ci95_high": 0.8084701987184806
+      },
+      "service_level": {
+        "mean": 0.857343056928523,
+        "std": 0.051108434778307836,
+        "ci95_low": 0.8470547821108071,
+        "ci95_high": 0.8669720832209986
+      },
+      "throughput_per_100_steps": {
+        "mean": 21.677042801556425,
+        "std": 3.008049765186265,
+        "ci95_low": 21.089396887159534,
+        "ci95_high": 22.256809338521393
+      },
+      "deadline_misses": {
+        "mean": 1.77,
+        "std": 1.745730723100146,
+        "ci95_low": 1.43,
+        "ci95_high": 2.11
+      },
+      "deadline_miss_rate": {
+        "mean": 0.02709625251320093,
+        "std": 0.026477833463226744,
+        "ci95_low": 0.021962518631226276,
+        "ci95_high": 0.03228786677933135
+      },
+      "contentions": {
+        "mean": 423.87,
+        "std": 136.07585933937546,
+        "ci95_low": 397.968,
+        "ci95_high": 451.02025
+      },
+      "travel": {
+        "mean": 1439.02,
+        "std": 200.9498645951474,
+        "ci95_low": 1400.5484999999999,
+        "ci95_high": 1477.68225
+      },
+      "utilization": {
+        "mean": 0.3743068853628762,
+        "std": 0.076633335291977,
+        "ci95_low": 0.3594371832382004,
+        "ci95_high": 0.3893277767486293
+      },
+      "mean_active_agents": {
+        "mean": 17.860155642023344,
+        "std": 2.5351145568782285,
+        "ci95_low": 17.37729474708171,
+        "ci95_high": 18.360353112840468
+      },
+      "agent_joins": {
+        "mean": 5.73,
+        "std": 1.9840525815775767,
+        "ci95_low": 5.35,
+        "ci95_high": 6.12
+      },
+      "agent_leaves": {
+        "mean": 2.0,
+        "std": 0.0,
+        "ci95_low": 2.0,
+        "ci95_high": 2.0
+      },
+      "mean_flow_time": {
+        "mean": 25.68835997756146,
+        "std": 1.918004866602743,
+        "ci95_low": 25.308820893255078,
+        "ci95_high": 26.06517812934987
+      },
+      "travel_per_delivery": {
+        "mean": 25.86717464525504,
+        "std": 1.4550080008551123,
+        "ci95_low": 25.57694424547242,
+        "ci95_high": 26.148975306359375
+      },
+      "max_backlog": {
+        "mean": 20.41,
+        "std": 3.9056938492980278,
+        "ci95_low": 19.639750000000003,
+        "ci95_high": 21.13
+      },
+      "forced_failures": {
+        "mean": 2.0,
+        "std": 0.0,
+        "ci95_low": 2.0,
+        "ci95_high": 2.0
+      },
+      "repairs": {
+        "mean": 2.0,
+        "std": 0.0,
+        "ci95_low": 2.0,
+        "ci95_high": 2.0
+      },
+      "cancellations": {
+        "mean": 5.03,
+        "std": 2.4056121252125617,
+        "ci95_low": 4.55,
+        "ci95_high": 5.5
+      },
+      "orders_offered": {
+        "mean": 69.92,
+        "std": 7.665586221627941,
+        "ci95_low": 68.42,
+        "ci95_high": 71.4
+      },
+      "contention_per_delivery": {
+        "mean": 7.6427477729251985,
+        "std": 2.299530892667026,
+        "ci95_low": 7.19197691044124,
+        "ci95_high": 8.103559685625337
+      },
+      "unserved_orders": {
+        "mean": 7.41,
+        "std": 2.944246229272589,
+        "ci95_low": 6.84,
+        "ci95_high": 7.97
+      },
+      "candidate_coalitions_per_step": {
+        "mean": 0.0,
+        "std": 0.0,
+        "ci95_low": 0.0,
+        "ci95_high": 0.0
+      },
+      "selected_coalitions_per_step": {
+        "mean": 0.0,
+        "std": 0.0,
+        "ci95_low": 0.0,
+        "ci95_high": 0.0
+      },
+      "masked_coalitions_per_step": {
+        "mean": 0.0,
+        "std": 0.0,
+        "ci95_low": 0.0,
+        "ci95_high": 0.0
+      },
+      "reservation_rounds_per_step": {
+        "mean": 0.0,
+        "std": 0.0,
+        "ci95_low": 0.0,
+        "ci95_high": 0.0
+      },
+      "decoder_latency_ms_per_step": {
+        "mean": 2.583679503907667,
+        "std": 0.29945831657768757,
+        "ci95_low": 2.5219735166065025,
+        "ci95_high": 2.6411137928709403
+      }
+    }
+  }
+}

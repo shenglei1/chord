@@ -1,0 +1,10 @@
+{
+  "all_saved_csv_hashes_verified": true,
+  "all_130690_units_mapped_to_original_source_rows": true,
+  "runtime_dataset_unchanged": true,
+  "behavior_tests_passed": 16,
+  "behavior_tests_failed": 0,
+  "completed_formal_episodes_preserved": 571,
+  "process_2023107_exited": true,
+  "formal_evaluation_restarted": false
+}

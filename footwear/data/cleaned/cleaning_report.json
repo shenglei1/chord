@@ -1,0 +1,108 @@
+{
+  "cleaning_protocol": "whole-wave-coordinate-manual-demand-filter-v1",
+  "dataset_id": "a19b5ac7862ba9f434ec7b0d0f7a876a94453d0854ad70e5116fe5db2af9afc9",
+  "algorithm_input": "data/processed",
+  "source_sha256": {
+    "Customer_Order.csv": "e28ae8ac9b368b9496b153fafb5af685bd94ba1530ffcb308dfcd5403601f325",
+    "Picking_Wave.csv": "4065a8a94f68c402ef4543245373ac91f6835ecdf34a1e4674cb6981b394b88c",
+    "Storage_Location.csv": "2895d9da16b4d63e85a17bfe050cc77b72d5654298072d6fa3b1732b1c1d6cc3",
+    "Support_Points_Navigation.csv": "848dd2bafd5cce8506555e5fc83369eb985cb446edd84d3fa259f19be449c479"
+  },
+  "stages": [
+    {
+      "stage": "original_picking_waves",
+      "waves": 9707,
+      "pick_rows": 215192
+    },
+    {
+      "stage": "all_locations_mapped",
+      "waves": 7323,
+      "pick_rows": 161347
+    },
+    {
+      "stage": "manual_levels_only",
+      "waves": 7322,
+      "pick_rows": 161323
+    },
+    {
+      "stage": "demand_equal",
+      "waves": 5661,
+      "pick_rows": 130690
+    },
+    {
+      "stage": "accepted",
+      "waves": 5661,
+      "pick_rows": 130690
+    }
+  ],
+  "missing_coordinate_pick_rows_in_raw": 23609,
+  "waves_removed_for_missing_coordinates": 2384,
+  "pick_rows_removed_with_those_whole_waves": 53845,
+  "customer_only_waves_not_in_pick_table": 77,
+  "cleaned_customer_rows": 64625,
+  "cleaned_pick_rows": 130690,
+  "cleaned_customer_demand_units": 130690,
+  "cleaned_missing_coordinate_rows": 0,
+  "all_accepted_waves_complete": true,
+  "all_source_task_identities_preserved": true,
+  "order_pick_quantities_match_per_sku_per_wave": true,
+  "unsupported_levels_in_cleaned_data": 0,
+  "out_of_grid_tasks": 0,
+  "max_tasks_per_wave": 30,
+  "model_task_capacity": 80,
+  "splits": {
+    "train": {
+      "waves": 3275,
+      "tasks": 75117
+    },
+    "validation": {
+      "waves": 1258,
+      "tasks": 29118
+    },
+    "test": {
+      "waves": 1128,
+      "tasks": 26455
+    }
+  },
+  "large_size_codes": {
+    "policy": "retain unchanged; categorical metadata, not a numeric policy feature",
+    "retained_pick_rows": 950
+  },
+  "raw_files_unchanged": true,
+  "algorithm_input_sha256_unchanged": {
+    "tasks.csv": "bca611d09ebf74590937be6f5c85e52baa62f295af61937fa398224a6464e6a8",
+    "waves.csv": "d2b7992e6531df1a43055f440dae64aa56efdd16e0e06365cc69a86620e89b96",
+    "wave_audit.csv": "54a6c008447694f691ccc0a1ef24404ecf2a6170a75c7da81885700d2b31c031",
+    "manifest.json": "43ad880d36d371daea21b293b795f8020f5eb9727f77151ac8c59f8735857d7d"
+  },
+  "output_sha256": {
+    "Customer_Order.csv": "132a5f6706fd9140dff09f673df41ac5c3d316fcc4d3796c54429c8351c633a3",
+    "Picking_Wave.csv": "1fa19a3df32ae98e23eab2cfce6925ccbf17cd31da90f86416e3a7e640acd7d7",
+    "excluded_waves.csv": "70235638648779c53b3d88be6ce54ccdd244f68438a4f76ee08458c2c6301cd6"
+  },
+  "existing_experiment_audit": {
+    "dataset_matches_clean_tasks": true,
+    "runtime_source_hashes_rechecked": false,
+    "completed_episodes_checked": 6768,
+    "missing_coordinate_episodes": 0,
+    "log_sha256": {
+      "results/frozen_test_parallel_v1/workers/chord_mappo/evaluation/chord_mappo/seed_1/episodes.jsonl": "f1eac4b8f592082fbf7b90c9657a20104ea048140b22bf29dc5eaac8d5c861d6",
+      "results/frozen_test_parallel_v1/workers/chord_mappo/evaluation/chord_mappo/seed_2027/episodes.jsonl": "4fe371d6995d9914bc69b4120aeddc76f9ff7f0df2622527d11597b73240f591",
+      "results/frozen_test_parallel_v1/workers/chord_mappo/evaluation/chord_mappo/seed_4096/episodes.jsonl": "e10caa09b1c262804efedd35b43f625f88b7b2e1d201f3cd4606bdfc509bc125",
+      "results/frozen_test_parallel_v1/workers/chord_mappo/evaluation/chord_mappo/seed_45/episodes.jsonl": "b089bc410b45442763499d8908b409f6872433011bd4a560cf27c7a020940be6",
+      "results/frozen_test_parallel_v1/workers/chord_mappo/evaluation/chord_mappo/seed_789/episodes.jsonl": "529dbb07642a3fed434bd7de6841f05774f043aa7fe07856ac719ae4e878d9d2",
+      "results/frozen_test_parallel_v1/workers/chord_mappo/evaluation/chord_mappo/seed_8191/episodes.jsonl": "8540fcf518fe59ef2a8abd0a0809ee760318b4932dd1b8a4bfcccc6c946087e6"
+    },
+    "formal_experiment_restarted": false
+  },
+  "research_scope": "Recorded WMS demand and locations drive simulated AGV-picker allocation.",
+  "not_observed_in_dataset": [
+    "AGV trajectories",
+    "joint allocation ground truth",
+    "service durations",
+    "failures and repairs",
+    "AGV-picking fleet configuration"
+  ],
+  "dataset_doi": "10.17632/pf2w725pw3.1",
+  "license": "CC BY 4.0"
+}

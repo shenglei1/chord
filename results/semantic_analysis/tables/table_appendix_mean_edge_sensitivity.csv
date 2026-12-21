@@ -1,0 +1,7 @@
+event,event_label,relation,relation_label,metric,n_training_seeds,mean,std_across_training_seeds,ci95_low,ci95_high,training_seeds
+post_breakdown,After breakdown,shared_zone,Shared-zone relation,mean edge absolute selection-probability change,6,0.020430533380262104,0.009476290603392465,0.01411987082537962,0.027828177458349673,"[1, 45, 789, 2027, 4096, 8191]"
+post_breakdown,After breakdown,task_coalition,Task-coalition relation,mean edge absolute selection-probability change,6,0.021333967586090123,0.009163093933268307,0.015366786879647218,0.028645481429460037,"[1, 45, 789, 2027, 4096, 8191]"
+post_repair,After restoration,shared_zone,Shared-zone relation,mean edge absolute selection-probability change,6,0.010146530298516154,0.007724096240259499,0.004989323857783651,0.01633911513102551,"[1, 45, 789, 2027, 4096, 8191]"
+post_repair,After restoration,task_coalition,Task-coalition relation,mean edge absolute selection-probability change,6,0.0024681078863183136,0.002951627660033191,0.0008221489502611358,0.004939997183976982,"[1, 45, 789, 2027, 4096, 8191]"
+pre_breakdown,Before breakdown,shared_zone,Shared-zone relation,mean edge absolute selection-probability change,6,0.004626045748591423,0.0034155674463200248,0.002383713951955239,0.007354103587567807,"[1, 45, 789, 2027, 4096, 8191]"
+pre_breakdown,Before breakdown,task_coalition,Task-coalition relation,mean edge absolute selection-probability change,6,0.0018979988234499906,0.0021850454858276793,0.0004833618454392393,0.0036781893916836817,"[1, 45, 789, 2027, 4096, 8191]"

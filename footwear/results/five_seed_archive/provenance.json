@@ -1,0 +1,120 @@
+{
+  "snapshot": "2026-12-08T20:24:11.775089+08:00",
+  "reported_seeds": [
+    1,
+    45,
+    789,
+    2027,
+    4096
+  ],
+  "n_unique_waves": 1128,
+  "n_episode_records": 23688,
+  "seed_selection": "All common completed training seeds at the fixed 2026-12-08 20:24:11 +08:00 snapshot; seed 8191 excluded from all learned methods because CHORD had completed 113 of 1128 waves at this cutoff. No outcome-based seed selection. Graph-MAPPO was subsequently evaluated on the same pre-existing five-seed panel; all 5640 completed episodes are retained.",
+  "sources": [
+    {
+      "path": "raw/chord_mappo/seed_1.jsonl",
+      "records": 1128,
+      "sha256": "3291a9d5f484d90c5a84fa87a0e11a33a2166fb4955fbd4c5565068f72322d07"
+    },
+    {
+      "path": "raw/chord_mappo/seed_2027.jsonl",
+      "records": 1128,
+      "sha256": "9a71adfdc5d199538da59b12f64a8761c67562d573e3f46b10e7acc57711d741"
+    },
+    {
+      "path": "raw/chord_mappo/seed_4096.jsonl",
+      "records": 1128,
+      "sha256": "84bff84a165512b6580fae3a41008fc6ed71c379d176d8d27fb08791d9786d56"
+    },
+    {
+      "path": "raw/chord_mappo/seed_45.jsonl",
+      "records": 1128,
+      "sha256": "b7e780fdac231c4547616ab49d5057985ca98675fdc05f08bacbd213f752e146"
+    },
+    {
+      "path": "raw/chord_mappo/seed_789.jsonl",
+      "records": 1128,
+      "sha256": "dc84e67ba95664faad575a16f6dcd5ebb34c3a361f7be8657a14540fc8d20f84"
+    },
+    {
+      "path": "raw/entity_mappo/seed_1.jsonl",
+      "records": 1128,
+      "sha256": "90193885643a86ac0800c50d410d6b41687b172ea114910019dccf9548bcdd68"
+    },
+    {
+      "path": "raw/entity_mappo/seed_2027.jsonl",
+      "records": 1128,
+      "sha256": "980f9d7dc2f1de2f102f41d20e8fab0b8d0150f34b47ca79925cc273159acff8"
+    },
+    {
+      "path": "raw/entity_mappo/seed_4096.jsonl",
+      "records": 1128,
+      "sha256": "4a75538851877e2fad0a3e1eedd3f083c14347b98aa244878d6a1ea198a36023"
+    },
+    {
+      "path": "raw/entity_mappo/seed_45.jsonl",
+      "records": 1128,
+      "sha256": "ca82010bfa1e4b08d4c42c8c6460afa42dd361d0963b82225176876b89cf37e3"
+    },
+    {
+      "path": "raw/entity_mappo/seed_789.jsonl",
+      "records": 1128,
+      "sha256": "93673e1db456ca3bebbff693d97a62d54b55014c030c056bc338d0ad51d03b75"
+    },
+    {
+      "path": "raw/graph_mappo/seed_1.jsonl",
+      "records": 1128,
+      "sha256": "c6113303cfa7a88cc4d684a2c517536a89b7f8fc573f2bb8af9dc2bba7d477c9"
+    },
+    {
+      "path": "raw/graph_mappo/seed_2027.jsonl",
+      "records": 1128,
+      "sha256": "834a5671a4b69301436d376cd15be13fa0797b42c0308e7f4a393e9e274a6a6a"
+    },
+    {
+      "path": "raw/graph_mappo/seed_4096.jsonl",
+      "records": 1128,
+      "sha256": "7bcd48d82cf92c093b1d60bf74a4a80fe3a6fefdee6c8949e6e231bb22ab3c77"
+    },
+    {
+      "path": "raw/graph_mappo/seed_45.jsonl",
+      "records": 1128,
+      "sha256": "24436ba67974e978b7d515a09cc408635e1cd3fac3305ed4ae9f3324cda76496"
+    },
+    {
+      "path": "raw/graph_mappo/seed_789.jsonl",
+      "records": 1128,
+      "sha256": "9da5dd810a15e589eb37fc8f6da611c603f127f321576288f4764fb7b5fc2529"
+    },
+    {
+      "path": "raw/plato_faithful/seed_1.jsonl",
+      "records": 1128,
+      "sha256": "eb05144f2f65a37d49a999bbaaae312dcede2007f3f04730010dd10a4e9e2048"
+    },
+    {
+      "path": "raw/plato_faithful/seed_2027.jsonl",
+      "records": 1128,
+      "sha256": "33785f10879762221a88a6bcfce603a2fdf58493d23559bfac88bca7496b5b8f"
+    },
+    {
+      "path": "raw/plato_faithful/seed_4096.jsonl",
+      "records": 1128,
+      "sha256": "eeeb13e0f610b7c18304d6d26f73d690b329abf9b7a609dccce4533f3ff5f293"
+    },
+    {
+      "path": "raw/plato_faithful/seed_45.jsonl",
+      "records": 1128,
+      "sha256": "25fd145617b5774e5e8ec551b84dd5c9d7f510d7abac312abb784866977dbd4b"
+    },
+    {
+      "path": "raw/plato_faithful/seed_789.jsonl",
+      "records": 1128,
+      "sha256": "ee2f28525e39b155888fb0b8717d149eb969f7986023c839f4b5a42b419a2bc2"
+    },
+    {
+      "path": "raw/rolling_horizon/episodes.jsonl",
+      "records": 1128,
+      "sha256": "a43c85b558313b83a7b2fce370ffab9eacdcdf79899a4c6471747b6d45121c6d"
+    }
+  ]
+}

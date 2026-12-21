@@ -1,0 +1,31 @@
+{
+  "algorithm": "chord_mappo",
+  "seeds": [
+    1,
+    45,
+    789,
+    2027,
+    4096,
+    8191
+  ],
+  "scenarios": [
+    "breakdown_000",
+    "breakdown_010",
+    "breakdown_025",
+    "breakdown_040",
+    "demand_050",
+    "demand_100",
+    "demand_200",
+    "demand_350"
+  ],
+  "episodes_per_scenario": 200,
+  "total_episodes": 9600,
+  "checkpoint_root": "results/main_comparison/chord_mappo",
+  "evaluation_only": true,
+  "zero_shot": true,
+  "config": "configs/core6_sensitivity.toml",
+  "config_sha256": "3dd9b04bbb6d59f6e6f7418d8f932771aac001f3bd88a16cdb1b76f54ac807d5",
+  "statistical_unit": "independent CHORD policy-training seed",
+  "operational_baselines_excluded": true,
+  "other_learning_baselines_excluded": true
+}

@@ -1,0 +1,649 @@
+baseline,scenario,metric,definition,n_paired_training_seeds,mean_difference,ci95_low,ci95_high,paired_effect_size_dz,sign_flip_p,minimum_attainable_two_sided_p,training_seeds,holm_adjusted_p
+entity_mappo,agv_heavy_ratio,agent_joins,chord_mappo minus entity_mappo,6,0.0,0.0,0.0,,1.0,0.03125,"[1, 45, 789, 2027, 4096, 8191]",1.0
+entity_mappo,agv_heavy_ratio,agent_leaves,chord_mappo minus entity_mappo,6,0.0,0.0,0.0,,1.0,0.03125,"[1, 45, 789, 2027, 4096, 8191]",1.0
+entity_mappo,agv_heavy_ratio,cancellations,chord_mappo minus entity_mappo,6,-0.9583333333333335,-1.3333333333333333,-0.6216250000000005,-1.9178305036432441,0.03125,0.03125,"[1, 45, 789, 2027, 4096, 8191]",0.125
+entity_mappo,agv_heavy_ratio,candidate_coalitions_per_step,chord_mappo minus entity_mappo,3,2.9067578125,2.7150390624999994,3.2548828125,9.624972845526829,0.25,0.25,"[2027, 4096, 8191]",0.75
+entity_mappo,agv_heavy_ratio,completion_ratio,chord_mappo minus entity_mappo,6,0.03730674731672969,0.01524588687540592,0.07271731208224379,0.8906530596971131,0.03125,0.03125,"[1, 45, 789, 2027, 4096, 8191]",0.125
+entity_mappo,agv_heavy_ratio,contention_per_delivery,chord_mappo minus entity_mappo,6,-11.2391251198774,-11.582335748348788,-10.911063911137163,-24.108672763949524,0.03125,0.03125,"[1, 45, 789, 2027, 4096, 8191]",0.125
+entity_mappo,agv_heavy_ratio,contentions,chord_mappo minus entity_mappo,6,-627.1066666666667,-654.6333333333333,-592.3366666666667,-14.257246648684658,0.03125,0.03125,"[1, 45, 789, 2027, 4096, 8191]",0.125
+entity_mappo,agv_heavy_ratio,deadline_miss_rate,chord_mappo minus entity_mappo,6,-0.01666952844944332,-0.030091050273233857,-0.0024201438503690057,-0.8695456652055902,0.09375,0.03125,"[1, 45, 789, 2027, 4096, 8191]",0.28125
+entity_mappo,agv_heavy_ratio,deadline_misses,chord_mappo minus entity_mappo,6,-1.055,-1.9116666666666668,-0.12,-0.8512965754497409,0.125,0.03125,"[1, 45, 789, 2027, 4096, 8191]",0.28125
+entity_mappo,agv_heavy_ratio,decoder_latency_ms_per_step,chord_mappo minus entity_mappo,3,21.30885023567375,20.963431472644558,21.6915638164141,58.301179540913786,0.25,0.25,"[2027, 4096, 8191]",0.75
+entity_mappo,agv_heavy_ratio,deliveries,chord_mappo minus entity_mappo,6,2.594999999999999,1.0766666666666633,4.974999999999998,0.9064946974351298,0.03125,0.03125,"[1, 45, 789, 2027, 4096, 8191]",0.125
+entity_mappo,agv_heavy_ratio,forced_failures,chord_mappo minus entity_mappo,6,0.0,0.0,0.0,,1.0,0.03125,"[1, 45, 789, 2027, 4096, 8191]",1.0
+entity_mappo,agv_heavy_ratio,masked_coalitions_per_step,chord_mappo minus entity_mappo,3,2.7897135416666665,2.7144140625,2.9051562499999997,27.482188804412345,0.25,0.25,"[2027, 4096, 8191]",0.75
+entity_mappo,agv_heavy_ratio,max_backlog,chord_mappo minus entity_mappo,6,-0.6599999999999996,-0.9983333333333331,-0.3749999999999994,-1.5475741354973416,0.03125,0.03125,"[1, 45, 789, 2027, 4096, 8191]",0.125
+entity_mappo,agv_heavy_ratio,mean_active_agents,chord_mappo minus entity_mappo,6,0.0,0.0,0.0,,1.0,0.03125,"[1, 45, 789, 2027, 4096, 8191]",1.0
+entity_mappo,agv_heavy_ratio,mean_flow_time,chord_mappo minus entity_mappo,6,-1.693816954355377,-3.2999092332003284,-0.36593005168336096,-0.8358868809366039,0.0625,0.03125,"[1, 45, 789, 2027, 4096, 8191]",0.125
+entity_mappo,agv_heavy_ratio,orders_offered,chord_mappo minus entity_mappo,6,0.0,0.0,0.0,,1.0,0.03125,"[1, 45, 789, 2027, 4096, 8191]",1.0
+entity_mappo,agv_heavy_ratio,repairs,chord_mappo minus entity_mappo,6,0.0,0.0,0.0,,1.0,0.03125,"[1, 45, 789, 2027, 4096, 8191]",1.0
+entity_mappo,agv_heavy_ratio,reservation_rounds_per_step,chord_mappo minus entity_mappo,3,1.0904557291666668,1.0836328125,1.1008203125,119.50596898110417,0.25,0.25,"[2027, 4096, 8191]",0.75
+entity_mappo,agv_heavy_ratio,return,chord_mappo minus entity_mappo,6,16.498591666666584,14.834599999999924,18.684833333333245,6.0228523490568895,0.03125,0.03125,"[1, 45, 789, 2027, 4096, 8191]",0.125
+entity_mappo,agv_heavy_ratio,selected_coalitions_per_step,chord_mappo minus entity_mappo,3,0.38877604166666674,0.384921875,0.3913671875,114.2375905808728,0.25,0.25,"[2027, 4096, 8191]",0.75
+entity_mappo,agv_heavy_ratio,service_level,chord_mappo minus entity_mappo,6,0.027042058463945733,0.0032752782088050583,0.06148219496477808,0.6523036175595279,0.09375,0.03125,"[1, 45, 789, 2027, 4096, 8191]",0.28125
+entity_mappo,agv_heavy_ratio,throughput_per_100_steps,chord_mappo minus entity_mappo,6,1.009727626459144,0.4246595330739338,1.9377431906614788,0.9064946974351307,0.03125,0.03125,"[1, 45, 789, 2027, 4096, 8191]",0.125
+entity_mappo,agv_heavy_ratio,travel,chord_mappo minus entity_mappo,6,58.46999999999999,8.68666666666661,124.17833333333328,0.7402302715939623,0.09375,0.03125,"[1, 45, 789, 2027, 4096, 8191]",0.1875
+entity_mappo,agv_heavy_ratio,travel_per_delivery,chord_mappo minus entity_mappo,6,-0.16305501678130283,-0.41962789681941004,0.03895299033951592,-0.5071151510564142,0.28125,0.03125,"[1, 45, 789, 2027, 4096, 8191]",0.375
+entity_mappo,agv_heavy_ratio,unserved_orders,chord_mappo minus entity_mappo,6,-0.5816666666666667,-1.9516666666666669,0.17166666666666663,-0.3511608800581611,0.875,0.03125,"[1, 45, 789, 2027, 4096, 8191]",0.875
+entity_mappo,agv_heavy_ratio,utilization,chord_mappo minus entity_mappo,6,0.004631835937500032,-0.00958744303385409,0.018539388020833315,0.23791197048790025,0.59375,0.03125,"[1, 45, 789, 2027, 4096, 8191]",0.625
+entity_mappo,fixed_team_dynamic_orders,agent_joins,chord_mappo minus entity_mappo,6,0.0,0.0,0.0,,1.0,0.03125,"[1, 45, 789, 2027, 4096, 8191]",1.0
+entity_mappo,fixed_team_dynamic_orders,agent_leaves,chord_mappo minus entity_mappo,6,0.0,0.0,0.0,,1.0,0.03125,"[1, 45, 789, 2027, 4096, 8191]",1.0
+entity_mappo,fixed_team_dynamic_orders,cancellations,chord_mappo minus entity_mappo,6,-0.6016666666666665,-0.8749999999999999,-0.3049999999999997,-1.531713991868538,0.03125,0.03125,"[1, 45, 789, 2027, 4096, 8191]",0.125
+entity_mappo,fixed_team_dynamic_orders,candidate_coalitions_per_step,chord_mappo minus entity_mappo,3,3.0849999999999995,2.931875,3.3594140624999995,12.952277349079171,0.25,0.25,"[2027, 4096, 8191]",0.75
+entity_mappo,fixed_team_dynamic_orders,completion_ratio,chord_mappo minus entity_mappo,6,0.018878642004414598,0.0020731333922859494,0.04533287001809636,0.5905638770969208,0.09375,0.03125,"[1, 45, 789, 2027, 4096, 8191]",0.28125
+entity_mappo,fixed_team_dynamic_orders,contention_per_delivery,chord_mappo minus entity_mappo,6,-7.533730842274015,-7.754243396321684,-7.272165783459569,-22.75307620188891,0.03125,0.03125,"[1, 45, 789, 2027, 4096, 8191]",0.125
+entity_mappo,fixed_team_dynamic_orders,contentions,chord_mappo minus entity_mappo,6,-440.425,-458.6366666666667,-413.8133333333333,-13.723427332042032,0.03125,0.03125,"[1, 45, 789, 2027, 4096, 8191]",0.125
+entity_mappo,fixed_team_dynamic_orders,deadline_miss_rate,chord_mappo minus entity_mappo,6,-0.0033149867128956247,-0.010770394293671078,0.00506205843052031,-0.3011923780618524,0.46875,0.03125,"[1, 45, 789, 2027, 4096, 8191]",0.875
+entity_mappo,fixed_team_dynamic_orders,deadline_misses,chord_mappo minus entity_mappo,6,-0.21500000000000008,-0.7016666666666668,0.3438749999999919,-0.293670360505728,0.46875,0.03125,"[1, 45, 789, 2027, 4096, 8191]",0.875
+entity_mappo,fixed_team_dynamic_orders,decoder_latency_ms_per_step,chord_mappo minus entity_mappo,3,20.86184986588855,20.819277691417394,20.933677816445222,333.46866295009676,0.25,0.25,"[2027, 4096, 8191]",0.75
+entity_mappo,fixed_team_dynamic_orders,deliveries,chord_mappo minus entity_mappo,6,1.3016666666666659,0.15666666666666393,3.0983333333333327,0.6009374456805925,0.09375,0.03125,"[1, 45, 789, 2027, 4096, 8191]",0.28125
+entity_mappo,fixed_team_dynamic_orders,forced_failures,chord_mappo minus entity_mappo,6,0.0,0.0,0.0,,1.0,0.03125,"[1, 45, 789, 2027, 4096, 8191]",1.0
+entity_mappo,fixed_team_dynamic_orders,masked_coalitions_per_step,chord_mappo minus entity_mappo,3,2.9676953125,2.931875,3.0075,78.15974400987291,0.25,0.25,"[2027, 4096, 8191]",0.75
+entity_mappo,fixed_team_dynamic_orders,max_backlog,chord_mappo minus entity_mappo,6,-0.5983333333333327,-0.9249999999999995,-0.3149999999999995,-1.418757348127856,0.03125,0.03125,"[1, 45, 789, 2027, 4096, 8191]",0.125
+entity_mappo,fixed_team_dynamic_orders,mean_active_agents,chord_mappo minus entity_mappo,6,0.0,0.0,0.0,,1.0,0.03125,"[1, 45, 789, 2027, 4096, 8191]",1.0
+entity_mappo,fixed_team_dynamic_orders,mean_flow_time,chord_mappo minus entity_mappo,6,-1.35537105655356,-2.3289522769624047,-0.6047352877263918,-1.1344660590457472,0.03125,0.03125,"[1, 45, 789, 2027, 4096, 8191]",0.125
+entity_mappo,fixed_team_dynamic_orders,orders_offered,chord_mappo minus entity_mappo,6,0.0,0.0,0.0,,1.0,0.03125,"[1, 45, 789, 2027, 4096, 8191]",1.0
+entity_mappo,fixed_team_dynamic_orders,repairs,chord_mappo minus entity_mappo,6,0.0,0.0,0.0,,1.0,0.03125,"[1, 45, 789, 2027, 4096, 8191]",1.0
+entity_mappo,fixed_team_dynamic_orders,reservation_rounds_per_step,chord_mappo minus entity_mappo,3,1.0801822916666668,1.0754296875,1.0890625,140.34114485844083,0.25,0.25,"[2027, 4096, 8191]",0.75
+entity_mappo,fixed_team_dynamic_orders,return,chord_mappo minus entity_mappo,6,10.766041666666633,9.342924999999974,12.672133333333298,4.646730807919112,0.03125,0.03125,"[1, 45, 789, 2027, 4096, 8191]",0.125
+entity_mappo,fixed_team_dynamic_orders,selected_coalitions_per_step,chord_mappo minus entity_mappo,3,0.33569010416666667,0.325859375,0.34191406250000006,38.97190849541139,0.25,0.25,"[2027, 4096, 8191]",0.75
+entity_mappo,fixed_team_dynamic_orders,service_level,chord_mappo minus entity_mappo,6,0.011734963333282259,-0.005434908955027999,0.037690394289228955,0.37095346266782336,0.5625,0.03125,"[1, 45, 789, 2027, 4096, 8191]",0.5625
+entity_mappo,fixed_team_dynamic_orders,throughput_per_100_steps,chord_mappo minus entity_mappo,6,0.5064850843060977,0.047989623865115405,1.205577172503246,0.6009374456805943,0.09375,0.03125,"[1, 45, 789, 2027, 4096, 8191]",0.28125
+entity_mappo,fixed_team_dynamic_orders,travel,chord_mappo minus entity_mappo,6,63.92833333333332,19.06166666666661,110.76666666666665,1.0880330139334369,0.0625,0.03125,"[1, 45, 789, 2027, 4096, 8191]",0.125
+entity_mappo,fixed_team_dynamic_orders,travel_per_delivery,chord_mappo minus entity_mappo,6,0.5324945830272778,0.10179328724435639,0.9018326544454839,0.9566366533201478,0.09375,0.03125,"[1, 45, 789, 2027, 4096, 8191]",0.1875
+entity_mappo,fixed_team_dynamic_orders,unserved_orders,chord_mappo minus entity_mappo,6,-0.48499999999999993,-1.7466666666666668,0.21999999999999997,-0.3193451331769513,0.9375,0.03125,"[1, 45, 789, 2027, 4096, 8191]",0.9375
+entity_mappo,fixed_team_dynamic_orders,utilization,chord_mappo minus entity_mappo,6,0.020699282199226298,0.011627406136171053,0.030764496700790362,1.6274906769749404,0.03125,0.03125,"[1, 45, 789, 2027, 4096, 8191]",0.125
+entity_mappo,in_distribution,agent_joins,chord_mappo minus entity_mappo,6,0.0,0.0,0.0,,1.0,0.03125,"[1, 45, 789, 2027, 4096, 8191]",1.0
+entity_mappo,in_distribution,agent_leaves,chord_mappo minus entity_mappo,6,-0.00833333333333323,-0.03666666666666648,0.016666666666666757,-0.22793299390184707,0.6875,0.03125,"[1, 45, 789, 2027, 4096, 8191]",1.0
+entity_mappo,in_distribution,cancellations,chord_mappo minus entity_mappo,6,-0.47500000000000014,-0.761666666666667,-0.18500000000000005,-1.1712517786574883,0.03125,0.03125,"[1, 45, 789, 2027, 4096, 8191]",0.125
+entity_mappo,in_distribution,candidate_coalitions_per_step,chord_mappo minus entity_mappo,3,3.1273567708333334,2.99234375,3.390859375,13.703058989982043,0.25,0.25,"[2027, 4096, 8191]",0.75
+entity_mappo,in_distribution,completion_ratio,chord_mappo minus entity_mappo,6,0.017060617100051873,0.0014333314153407994,0.04002748282463029,0.6125273253436885,0.125,0.03125,"[1, 45, 789, 2027, 4096, 8191]",0.375
+entity_mappo,in_distribution,contention_per_delivery,chord_mappo minus entity_mappo,6,-7.8252622668783935,-8.053238154778171,-7.560090190968126,-22.582403036791387,0.03125,0.03125,"[1, 45, 789, 2027, 4096, 8191]",0.125
+entity_mappo,in_distribution,contentions,chord_mappo minus entity_mappo,6,-470.6933333333333,-488.93370833333336,-445.1247916666667,-15.066705935536316,0.03125,0.03125,"[1, 45, 789, 2027, 4096, 8191]",0.125
+entity_mappo,in_distribution,deadline_miss_rate,chord_mappo minus entity_mappo,6,-0.003851593731662477,-0.012518185956269056,0.006693347094807342,-0.2899291574723487,0.59375,0.03125,"[1, 45, 789, 2027, 4096, 8191]",1.0
+entity_mappo,in_distribution,deadline_misses,chord_mappo minus entity_mappo,6,-0.24333333333333332,-0.8216666666666668,0.4616666666666667,-0.2748543848323137,0.59375,0.03125,"[1, 45, 789, 2027, 4096, 8191]",1.0
+entity_mappo,in_distribution,decoder_latency_ms_per_step,chord_mappo minus entity_mappo,3,20.84875729035984,20.721188617200532,21.025803238257534,131.7708161872931,0.25,0.25,"[2027, 4096, 8191]",0.75
+entity_mappo,in_distribution,deliveries,chord_mappo minus entity_mappo,6,1.1999999999999993,0.10999999999999943,2.7966666666666633,0.6160930639158101,0.125,0.03125,"[1, 45, 789, 2027, 4096, 8191]",0.375
+entity_mappo,in_distribution,forced_failures,chord_mappo minus entity_mappo,6,0.0,0.0,0.0,,1.0,0.03125,"[1, 45, 789, 2027, 4096, 8191]",1.0
+entity_mappo,in_distribution,masked_coalitions_per_step,chord_mappo minus entity_mappo,3,3.0084635416666665,2.99234375,3.0341796875,133.6594782397777,0.25,0.25,"[2027, 4096, 8191]",0.75
+entity_mappo,in_distribution,max_backlog,chord_mappo minus entity_mappo,6,-0.711666666666666,-1.0733333333333335,-0.4066666666666651,-1.5154311904176174,0.03125,0.03125,"[1, 45, 789, 2027, 4096, 8191]",0.125
+entity_mappo,in_distribution,mean_active_agents,chord_mappo minus entity_mappo,6,0.00573281452658847,-0.016848249027239248,0.03329442282749658,0.16641791795296776,0.71875,0.03125,"[1, 45, 789, 2027, 4096, 8191]",1.0
+entity_mappo,in_distribution,mean_flow_time,chord_mappo minus entity_mappo,6,-1.4059098814657105,-2.5443009296128563,-0.4742048364059072,-0.9822416223997967,0.03125,0.03125,"[1, 45, 789, 2027, 4096, 8191]",0.125
+entity_mappo,in_distribution,orders_offered,chord_mappo minus entity_mappo,6,0.0,0.0,0.0,,1.0,0.03125,"[1, 45, 789, 2027, 4096, 8191]",1.0
+entity_mappo,in_distribution,repairs,chord_mappo minus entity_mappo,6,0.0,0.0,0.0,,1.0,0.03125,"[1, 45, 789, 2027, 4096, 8191]",1.0
+entity_mappo,in_distribution,reservation_rounds_per_step,chord_mappo minus entity_mappo,3,1.0784505208333333,1.0730078125,1.0883984375,124.99583770526024,0.25,0.25,"[2027, 4096, 8191]",0.75
+entity_mappo,in_distribution,return,chord_mappo minus entity_mappo,6,11.277686666666648,9.961913333333317,12.918654999999982,5.585664196870298,0.03125,0.03125,"[1, 45, 789, 2027, 4096, 8191]",0.125
+entity_mappo,in_distribution,selected_coalitions_per_step,chord_mappo minus entity_mappo,3,0.3360026041666666,0.3273828125,0.3413671875,44.56802165641163,0.25,0.25,"[2027, 4096, 8191]",0.75
+entity_mappo,in_distribution,service_level,chord_mappo minus entity_mappo,6,0.011621566643687853,-0.005048960606279647,0.03433533628053818,0.4160048186370709,0.46875,0.03125,"[1, 45, 789, 2027, 4096, 8191]",0.5625
+entity_mappo,in_distribution,throughput_per_100_steps,chord_mappo minus entity_mappo,6,0.4669260700389106,0.042801556420231535,1.0933852140077847,0.6160930639158086,0.125,0.03125,"[1, 45, 789, 2027, 4096, 8191]",0.375
+entity_mappo,in_distribution,travel,chord_mappo minus entity_mappo,6,61.458333333333336,12.620000000000005,107.30499999999995,0.9870283539912028,0.0625,0.03125,"[1, 45, 789, 2027, 4096, 8191]",0.125
+entity_mappo,in_distribution,travel_per_delivery,chord_mappo minus entity_mappo,6,0.5066361619229921,0.04356460185132486,0.8204923222016843,0.8931481670675876,0.09375,0.03125,"[1, 45, 789, 2027, 4096, 8191]",0.1875
+entity_mappo,in_distribution,unserved_orders,chord_mappo minus entity_mappo,6,-0.4816666666666665,-1.53,0.12166666666666666,-0.37979803230600145,0.6875,0.03125,"[1, 45, 789, 2027, 4096, 8191]",0.6875
+entity_mappo,in_distribution,utilization,chord_mappo minus entity_mappo,6,0.017241587484667392,0.007710681853642691,0.02745477299861665,1.324916669111122,0.0625,0.03125,"[1, 45, 789, 2027, 4096, 8191]",0.1875
+entity_mappo,robot_breakdown,agent_joins,chord_mappo minus entity_mappo,6,0.0,0.0,0.0,,1.0,0.03125,"[1, 45, 789, 2027, 4096, 8191]",1.0
+entity_mappo,robot_breakdown,agent_leaves,chord_mappo minus entity_mappo,6,0.0,0.0,0.0,,1.0,0.03125,"[1, 45, 789, 2027, 4096, 8191]",1.0
+entity_mappo,robot_breakdown,cancellations,chord_mappo minus entity_mappo,6,-0.5466666666666667,-0.8116666666666669,-0.3016666666666666,-1.5377012357903082,0.03125,0.03125,"[1, 45, 789, 2027, 4096, 8191]",0.125
+entity_mappo,robot_breakdown,candidate_coalitions_per_step,chord_mappo minus entity_mappo,3,3.288515625,3.1076171874999994,3.621171875,11.400367642942165,0.25,0.25,"[2027, 4096, 8191]",0.75
+entity_mappo,robot_breakdown,completion_ratio,chord_mappo minus entity_mappo,6,0.01778801123538576,0.0012208361062267749,0.044513207533177446,0.5521514963917441,0.125,0.03125,"[1, 45, 789, 2027, 4096, 8191]",0.28125
+entity_mappo,robot_breakdown,contention_per_delivery,chord_mappo minus entity_mappo,6,-8.52624605322473,-8.822398990579664,-8.146291041332391,-17.68202606017327,0.03125,0.03125,"[1, 45, 789, 2027, 4096, 8191]",0.125
+entity_mappo,robot_breakdown,contentions,chord_mappo minus entity_mappo,6,-508.24666666666667,-531.775,-472.96833333333325,-11.814775682580494,0.03125,0.03125,"[1, 45, 789, 2027, 4096, 8191]",0.125
+entity_mappo,robot_breakdown,deadline_miss_rate,chord_mappo minus entity_mappo,6,-0.002892344547207094,-0.011223322068884814,0.006803545886877055,-0.23324906485481411,0.625,0.03125,"[1, 45, 789, 2027, 4096, 8191]",1.0
+entity_mappo,robot_breakdown,deadline_misses,chord_mappo minus entity_mappo,6,-0.19000000000000003,-0.7450000000000001,0.4383333333333333,-0.23361205087202225,0.625,0.03125,"[1, 45, 789, 2027, 4096, 8191]",1.0
+entity_mappo,robot_breakdown,decoder_latency_ms_per_step,chord_mappo minus entity_mappo,3,20.775557558588226,20.624202550752777,20.867154613273513,157.3423470353037,0.25,0.25,"[2027, 4096, 8191]",0.75
+entity_mappo,robot_breakdown,deliveries,chord_mappo minus entity_mappo,6,1.2516666666666663,0.08833333333333353,3.104999999999999,0.5569988788973018,0.125,0.03125,"[1, 45, 789, 2027, 4096, 8191]",0.28125
+entity_mappo,robot_breakdown,forced_failures,chord_mappo minus entity_mappo,6,0.0,0.0,0.0,,1.0,0.03125,"[1, 45, 789, 2027, 4096, 8191]",1.0
+entity_mappo,robot_breakdown,masked_coalitions_per_step,chord_mappo minus entity_mappo,3,3.1422526041666665,3.1076171874999994,3.1823828125,83.38322570072144,0.25,0.25,"[2027, 4096, 8191]",0.75
+entity_mappo,robot_breakdown,max_backlog,chord_mappo minus entity_mappo,6,-0.6566666666666663,-1.0083333333333322,-0.36000000000000004,-1.47430972827956,0.03125,0.03125,"[1, 45, 789, 2027, 4096, 8191]",0.125
+entity_mappo,robot_breakdown,mean_active_agents,chord_mappo minus entity_mappo,6,0.0,0.0,0.0,,1.0,0.03125,"[1, 45, 789, 2027, 4096, 8191]",1.0
+entity_mappo,robot_breakdown,mean_flow_time,chord_mappo minus entity_mappo,6,-1.3702240526359801,-2.311698888924147,-0.6119157915707714,-1.1668330972482037,0.03125,0.03125,"[1, 45, 789, 2027, 4096, 8191]",0.125
+entity_mappo,robot_breakdown,orders_offered,chord_mappo minus entity_mappo,6,0.0,0.0,0.0,,1.0,0.03125,"[1, 45, 789, 2027, 4096, 8191]",1.0
+entity_mappo,robot_breakdown,repairs,chord_mappo minus entity_mappo,6,0.0,0.0,0.0,,1.0,0.03125,"[1, 45, 789, 2027, 4096, 8191]",1.0
+entity_mappo,robot_breakdown,reservation_rounds_per_step,chord_mappo minus entity_mappo,3,1.0871354166666667,1.07953125,1.101328125,88.37255193246872,0.25,0.25,"[2027, 4096, 8191]",0.75
+entity_mappo,robot_breakdown,return,chord_mappo minus entity_mappo,6,11.946974999999979,10.77143333333332,13.689616666666637,5.79095835771306,0.03125,0.03125,"[1, 45, 789, 2027, 4096, 8191]",0.125
+entity_mappo,robot_breakdown,selected_coalitions_per_step,chord_mappo minus entity_mappo,3,0.34421875,0.3362109375,0.3501171875,47.88069868049219,0.25,0.25,"[2027, 4096, 8191]",0.75
+entity_mappo,robot_breakdown,service_level,chord_mappo minus entity_mappo,6,0.011401476030774885,-0.007652519475029503,0.03846862019652505,0.3431281835085569,0.65625,0.03125,"[1, 45, 789, 2027, 4096, 8191]",0.65625
+entity_mappo,robot_breakdown,throughput_per_100_steps,chord_mappo minus entity_mappo,6,0.4870298313878063,0.04077496757457955,1.211543450064847,0.556998878897301,0.125,0.03125,"[1, 45, 789, 2027, 4096, 8191]",0.28125
+entity_mappo,robot_breakdown,travel,chord_mappo minus entity_mappo,6,59.804999999999986,14.51833333333328,107.65666666666668,0.9907468910649131,0.0625,0.03125,"[1, 45, 789, 2027, 4096, 8191]",0.125
+entity_mappo,robot_breakdown,travel_per_delivery,chord_mappo minus entity_mappo,6,0.4510668921257726,0.027529026615107217,0.7926195709955196,0.8496468168617007,0.09375,0.03125,"[1, 45, 789, 2027, 4096, 8191]",0.1875
+entity_mappo,robot_breakdown,unserved_orders,chord_mappo minus entity_mappo,6,-0.5149999999999999,-1.8549999999999998,0.2016666666666668,-0.31658965317744,1.0,0.03125,"[1, 45, 789, 2027, 4096, 8191]",1.0
+entity_mappo,robot_breakdown,utilization,chord_mappo minus entity_mappo,6,0.018419344505955865,0.009781867032761451,0.028333952559072367,1.5383329268255024,0.03125,0.03125,"[1, 45, 789, 2027, 4096, 8191]",0.125
+entity_mappo,unseen_large,agent_joins,chord_mappo minus entity_mappo,6,0.0,0.0,0.0,,1.0,0.03125,"[1, 45, 789, 2027, 4096, 8191]",1.0
+entity_mappo,unseen_large,agent_leaves,chord_mappo minus entity_mappo,6,0.0,0.0,0.0,,1.0,0.03125,"[1, 45, 789, 2027, 4096, 8191]",1.0
+entity_mappo,unseen_large,cancellations,chord_mappo minus entity_mappo,6,-2.0766666666666667,-2.393333333333333,-1.773333333333334,-4.699511704971536,0.03125,0.03125,"[1, 45, 789, 2027, 4096, 8191]",0.125
+entity_mappo,unseen_large,candidate_coalitions_per_step,chord_mappo minus entity_mappo,3,7.651640625,7.28828125,8.083984375,19.019167616009593,0.25,0.25,"[2027, 4096, 8191]",0.75
+entity_mappo,unseen_large,completion_ratio,chord_mappo minus entity_mappo,6,0.04579878443667892,0.026143236998835733,0.07398547931259215,1.3224495912233998,0.03125,0.03125,"[1, 45, 789, 2027, 4096, 8191]",0.125
+entity_mappo,unseen_large,contention_per_delivery,chord_mappo minus entity_mappo,6,-14.976856358658395,-15.781609640855033,-14.190158933765957,-13.63372529167877,0.03125,0.03125,"[1, 45, 789, 2027, 4096, 8191]",0.125
+entity_mappo,unseen_large,contentions,chord_mappo minus entity_mappo,6,-1157.62,-1225.0666666666666,-1083.9566666666667,-11.906569376189974,0.03125,0.03125,"[1, 45, 789, 2027, 4096, 8191]",0.125
+entity_mappo,unseen_large,deadline_miss_rate,chord_mappo minus entity_mappo,6,-0.016683001435734757,-0.030012091234828713,-0.0014902692003108053,-0.8518023014098993,0.125,0.03125,"[1, 45, 789, 2027, 4096, 8191]",0.25
+entity_mappo,unseen_large,deadline_misses,chord_mappo minus entity_mappo,6,-1.3966666666666667,-2.5500000000000007,-0.09333333333333334,-0.8309685114978106,0.125,0.03125,"[1, 45, 789, 2027, 4096, 8191]",0.25
+entity_mappo,unseen_large,decoder_latency_ms_per_step,chord_mappo minus entity_mappo,3,23.252926576823103,23.098460402340137,23.497815187490858,108.41353027256181,0.25,0.25,"[2027, 4096, 8191]",0.75
+entity_mappo,unseen_large,deliveries,chord_mappo minus entity_mappo,6,4.271666666666668,2.425000000000002,6.891666666666666,1.3210220564941824,0.03125,0.03125,"[1, 45, 789, 2027, 4096, 8191]",0.125
+entity_mappo,unseen_large,forced_failures,chord_mappo minus entity_mappo,6,0.0,0.0,0.0,,1.0,0.03125,"[1, 45, 789, 2027, 4096, 8191]",1.0
+entity_mappo,unseen_large,masked_coalitions_per_step,chord_mappo minus entity_mappo,3,7.481432291666667,7.28828125,7.58265625,44.70843172186875,0.25,0.25,"[2027, 4096, 8191]",0.75
+entity_mappo,unseen_large,max_backlog,chord_mappo minus entity_mappo,6,-0.3583333333333343,-0.5366666666666676,-0.21500000000000105,-1.5687330425137949,0.03125,0.03125,"[1, 45, 789, 2027, 4096, 8191]",0.125
+entity_mappo,unseen_large,mean_active_agents,chord_mappo minus entity_mappo,6,0.0,0.0,0.0,,1.0,0.03125,"[1, 45, 789, 2027, 4096, 8191]",1.0
+entity_mappo,unseen_large,mean_flow_time,chord_mappo minus entity_mappo,6,-3.903504408765779,-5.256725243954729,-2.791302106306532,-2.2923730801299897,0.03125,0.03125,"[1, 45, 789, 2027, 4096, 8191]",0.125
+entity_mappo,unseen_large,orders_offered,chord_mappo minus entity_mappo,6,0.0,0.0,0.0,,1.0,0.03125,"[1, 45, 789, 2027, 4096, 8191]",1.0
+entity_mappo,unseen_large,repairs,chord_mappo minus entity_mappo,6,0.0,0.0,0.0,,1.0,0.03125,"[1, 45, 789, 2027, 4096, 8191]",1.0
+entity_mappo,unseen_large,reservation_rounds_per_step,chord_mappo minus entity_mappo,3,1.1635156249999998,1.157890625,1.173671875,132.02931172415538,0.25,0.25,"[2027, 4096, 8191]",0.75
+entity_mappo,unseen_large,return,chord_mappo minus entity_mappo,6,29.258858333333194,27.30254166666653,31.502708333333175,10.246010865674469,0.03125,0.03125,"[1, 45, 789, 2027, 4096, 8191]",0.125
+entity_mappo,unseen_large,selected_coalitions_per_step,chord_mappo minus entity_mappo,3,0.4424739583333333,0.42890625,0.4500390625,37.57445803880092,0.25,0.25,"[2027, 4096, 8191]",0.75
+entity_mappo,unseen_large,service_level,chord_mappo minus entity_mappo,6,0.027250232008379078,0.004373860914369014,0.05623802425504101,0.7479515012235853,0.09375,0.03125,"[1, 45, 789, 2027, 4096, 8191]",0.1875
+entity_mappo,unseen_large,throughput_per_100_steps,chord_mappo minus entity_mappo,6,1.6621271076524013,0.9325551232166003,2.7003891050583717,1.3210220564941788,0.03125,0.03125,"[1, 45, 789, 2027, 4096, 8191]",0.125
+entity_mappo,unseen_large,travel,chord_mappo minus entity_mappo,6,123.20666666666664,51.67333333333337,186.35833333333332,1.349937791364439,0.0625,0.03125,"[1, 45, 789, 2027, 4096, 8191]",0.125
+entity_mappo,unseen_large,travel_per_delivery,chord_mappo minus entity_mappo,6,0.26333564533410286,-0.18644308433379742,0.659650868643252,0.46124280783965843,0.3125,0.03125,"[1, 45, 789, 2027, 4096, 8191]",0.4375
+entity_mappo,unseen_large,unserved_orders,chord_mappo minus entity_mappo,6,-0.7983333333333332,-2.4416666666666664,0.11166666666666673,-0.40153788975505744,0.5625,0.03125,"[1, 45, 789, 2027, 4096, 8191]",0.5625
+entity_mappo,unseen_large,utilization,chord_mappo minus entity_mappo,6,0.024648682011817302,0.01532890111863707,0.033808951460632924,1.9180732298561232,0.03125,0.03125,"[1, 45, 789, 2027, 4096, 8191]",0.125
+entity_mappo,unseen_small,agent_joins,chord_mappo minus entity_mappo,6,0.0,0.0,0.0,,1.0,0.03125,"[1, 45, 789, 2027, 4096, 8191]",1.0
+entity_mappo,unseen_small,agent_leaves,chord_mappo minus entity_mappo,6,0.0,0.0,0.0,,1.0,0.03125,"[1, 45, 789, 2027, 4096, 8191]",1.0
+entity_mappo,unseen_small,cancellations,chord_mappo minus entity_mappo,6,-0.6616666666666667,-0.9383333333333329,-0.35166666666666685,-1.6103919687721566,0.0625,0.03125,"[1, 45, 789, 2027, 4096, 8191]",0.125
+entity_mappo,unseen_small,candidate_coalitions_per_step,chord_mappo minus entity_mappo,3,1.7300260416666664,1.5805468750000002,1.9737890625,8.125955651503,0.25,0.25,"[2027, 4096, 8191]",0.75
+entity_mappo,unseen_small,completion_ratio,chord_mappo minus entity_mappo,6,0.03430233447796891,0.012532374845023777,0.06196719952874181,1.0085236324156321,0.0625,0.03125,"[1, 45, 789, 2027, 4096, 8191]",0.1875
+entity_mappo,unseen_small,contention_per_delivery,chord_mappo minus entity_mappo,6,-0.2781485242979686,-0.2797174721264114,-0.2765022915333725,-123.15880532915556,0.03125,0.03125,"[1, 45, 789, 2027, 4096, 8191]",0.125
+entity_mappo,unseen_small,contentions,chord_mappo minus entity_mappo,6,-7.12,-7.466666666666666,-6.711666666666666,-13.848890480990868,0.03125,0.03125,"[1, 45, 789, 2027, 4096, 8191]",0.125
+entity_mappo,unseen_small,deadline_miss_rate,chord_mappo minus entity_mappo,6,-0.014380207598365733,-0.049389699185886794,0.024370740080727718,-0.2842373574733917,0.53125,0.03125,"[1, 45, 789, 2027, 4096, 8191]",0.75
+entity_mappo,unseen_small,deadline_misses,chord_mappo minus entity_mappo,6,-0.5783333333333331,-2.1999999999999997,1.246666666666667,-0.24529318728839317,0.5625,0.03125,"[1, 45, 789, 2027, 4096, 8191]",1.0
+entity_mappo,unseen_small,decoder_latency_ms_per_step,chord_mappo minus entity_mappo,3,22.010729175762492,21.963174124976348,22.077937289017157,367.7492114168712,0.25,0.25,"[2027, 4096, 8191]",0.75
+entity_mappo,unseen_small,deliveries,chord_mappo minus entity_mappo,6,1.9766666666666655,0.7866666666666653,3.5083333333333315,1.0565747888857748,0.0625,0.03125,"[1, 45, 789, 2027, 4096, 8191]",0.125
+entity_mappo,unseen_small,forced_failures,chord_mappo minus entity_mappo,6,0.0,0.0,0.0,,1.0,0.03125,"[1, 45, 789, 2027, 4096, 8191]",1.0
+entity_mappo,unseen_small,masked_coalitions_per_step,chord_mappo minus entity_mappo,3,1.55953125,1.4623046875000003,1.6357421875,17.600336577959258,0.25,0.25,"[2027, 4096, 8191]",0.75
+entity_mappo,unseen_small,max_backlog,chord_mappo minus entity_mappo,6,-0.7366666666666669,-1.1100000000000003,-0.3383333333333338,-1.379064621267262,0.0625,0.03125,"[1, 45, 789, 2027, 4096, 8191]",0.125
+entity_mappo,unseen_small,mean_active_agents,chord_mappo minus entity_mappo,6,0.0,0.0,0.0,,1.0,0.03125,"[1, 45, 789, 2027, 4096, 8191]",1.0
+entity_mappo,unseen_small,mean_flow_time,chord_mappo minus entity_mappo,6,-4.800814986237184,-13.080270206814149,2.1469872130477747,-0.45708783841406025,0.46875,0.03125,"[1, 45, 789, 2027, 4096, 8191]",0.46875
+entity_mappo,unseen_small,orders_offered,chord_mappo minus entity_mappo,6,0.0,0.0,0.0,,1.0,0.03125,"[1, 45, 789, 2027, 4096, 8191]",1.0
+entity_mappo,unseen_small,repairs,chord_mappo minus entity_mappo,6,0.0,0.0,0.0,,1.0,0.03125,"[1, 45, 789, 2027, 4096, 8191]",1.0
+entity_mappo,unseen_small,reservation_rounds_per_step,chord_mappo minus entity_mappo,3,1.0188671875,1.0163671875,1.02375,240.92130580507325,0.25,0.25,"[2027, 4096, 8191]",0.75
+entity_mappo,unseen_small,return,chord_mappo minus entity_mappo,6,3.7236500000000077,1.600950000000002,5.846350000000013,1.2863721391687475,0.03125,0.03125,"[1, 45, 789, 2027, 4096, 8191]",0.125
+entity_mappo,unseen_small,selected_coalitions_per_step,chord_mappo minus entity_mappo,3,0.250546875,0.2312109375,0.26203125,14.874865690623905,0.25,0.25,"[2027, 4096, 8191]",0.75
+entity_mappo,unseen_small,service_level,chord_mappo minus entity_mappo,6,0.03289270987435322,0.004771103020951036,0.06552290364921243,0.7952379206071732,0.125,0.03125,"[1, 45, 789, 2027, 4096, 8191]",0.25
+entity_mappo,unseen_small,throughput_per_100_steps,chord_mappo minus entity_mappo,6,0.7691309987029834,0.3047989623865117,1.3638132295719858,1.0565747888857757,0.0625,0.03125,"[1, 45, 789, 2027, 4096, 8191]",0.125
+entity_mappo,unseen_small,travel,chord_mappo minus entity_mappo,6,-33.62166666666667,-117.79666666666668,45.67166666666668,-0.2993175980139799,0.5,0.03125,"[1, 45, 789, 2027, 4096, 8191]",1.0
+entity_mappo,unseen_small,travel_per_delivery,chord_mappo minus entity_mappo,6,-3.6335869145716777,-5.608393201320848,-1.882617322121278,-1.3613240070329609,0.03125,0.03125,"[1, 45, 789, 2027, 4096, 8191]",0.125
+entity_mappo,unseen_small,unserved_orders,chord_mappo minus entity_mappo,6,-0.7366666666666667,-1.3267083333333336,-0.12333333333333307,-0.8810978614320507,0.125,0.03125,"[1, 45, 789, 2027, 4096, 8191]",0.25
+entity_mappo,unseen_small,utilization,chord_mappo minus entity_mappo,6,-0.0003190104166666911,-0.013053385416666693,0.01621484374999989,-0.015808262576965125,0.96875,0.03125,"[1, 45, 789, 2027, 4096, 8191]",1.0
+graph_mappo,agv_heavy_ratio,agent_joins,chord_mappo minus graph_mappo,6,0.0,0.0,0.0,,1.0,0.03125,"[1, 45, 789, 2027, 4096, 8191]",1.0
+graph_mappo,agv_heavy_ratio,agent_leaves,chord_mappo minus graph_mappo,6,0.0,0.0,0.0,,1.0,0.03125,"[1, 45, 789, 2027, 4096, 8191]",1.0
+graph_mappo,agv_heavy_ratio,cancellations,chord_mappo minus graph_mappo,6,-1.5083333333333335,-2.435,-0.6115000000000026,-1.1905475137179649,0.03125,0.03125,"[1, 45, 789, 2027, 4096, 8191]",0.125
+graph_mappo,agv_heavy_ratio,candidate_coalitions_per_step,chord_mappo minus graph_mappo,3,2.9067578125,2.7150390624999994,3.2548828125,9.624972845526829,0.25,0.25,"[2027, 4096, 8191]",0.75
+graph_mappo,agv_heavy_ratio,completion_ratio,chord_mappo minus graph_mappo,6,0.0448595047973809,0.012542194115261937,0.07842593421927398,0.9623883495519071,0.0625,0.03125,"[1, 45, 789, 2027, 4096, 8191]",0.125
+graph_mappo,agv_heavy_ratio,contention_per_delivery,chord_mappo minus graph_mappo,6,-7.72821683891404,-10.022891954267903,-5.346141211164394,-2.126373431035399,0.03125,0.03125,"[1, 45, 789, 2027, 4096, 8191]",0.125
+graph_mappo,agv_heavy_ratio,contentions,chord_mappo minus graph_mappo,6,-435.415,-578.9266666666667,-286.145,-1.9534792637751393,0.03125,0.03125,"[1, 45, 789, 2027, 4096, 8191]",0.125
+graph_mappo,agv_heavy_ratio,deadline_miss_rate,chord_mappo minus graph_mappo,6,-0.01128038401889244,-0.020449756762420356,-0.0016637814391559404,-0.8720529867512227,0.09375,0.03125,"[1, 45, 789, 2027, 4096, 8191]",0.28125
+graph_mappo,agv_heavy_ratio,deadline_misses,chord_mappo minus graph_mappo,6,-0.6516666666666666,-1.2166666666666666,-0.07000000000000002,-0.8168733632404315,0.09375,0.03125,"[1, 45, 789, 2027, 4096, 8191]",0.28125
+graph_mappo,agv_heavy_ratio,decoder_latency_ms_per_step,chord_mappo minus graph_mappo,3,14.46171082684207,13.930948289078623,15.443570941430949,16.988828768354054,0.25,0.25,"[2027, 4096, 8191]",0.75
+graph_mappo,agv_heavy_ratio,deliveries,chord_mappo minus graph_mappo,6,3.065,0.8800000000000002,5.363333333333334,0.9713877339390128,0.0625,0.03125,"[1, 45, 789, 2027, 4096, 8191]",0.125
+graph_mappo,agv_heavy_ratio,forced_failures,chord_mappo minus graph_mappo,6,0.0,0.0,0.0,,1.0,0.03125,"[1, 45, 789, 2027, 4096, 8191]",1.0
+graph_mappo,agv_heavy_ratio,masked_coalitions_per_step,chord_mappo minus graph_mappo,3,2.7897135416666665,2.7144140625,2.9051562499999997,27.482188804412345,0.25,0.25,"[2027, 4096, 8191]",0.75
+graph_mappo,agv_heavy_ratio,max_backlog,chord_mappo minus graph_mappo,6,-0.3049999999999997,-0.3933333333333338,-0.21833333333333252,-2.468199845648944,0.03125,0.03125,"[1, 45, 789, 2027, 4096, 8191]",0.125
+graph_mappo,agv_heavy_ratio,mean_active_agents,chord_mappo minus graph_mappo,6,0.0,0.0,0.0,,1.0,0.03125,"[1, 45, 789, 2027, 4096, 8191]",1.0
+graph_mappo,agv_heavy_ratio,mean_flow_time,chord_mappo minus graph_mappo,6,-3.6783684936539296,-6.489194403286812,-1.1891910520589193,-1.0067795300821356,0.03125,0.03125,"[1, 45, 789, 2027, 4096, 8191]",0.125
+graph_mappo,agv_heavy_ratio,orders_offered,chord_mappo minus graph_mappo,6,0.0,0.0,0.0,,1.0,0.03125,"[1, 45, 789, 2027, 4096, 8191]",1.0
+graph_mappo,agv_heavy_ratio,repairs,chord_mappo minus graph_mappo,6,0.0,0.0,0.0,,1.0,0.03125,"[1, 45, 789, 2027, 4096, 8191]",1.0
+graph_mappo,agv_heavy_ratio,reservation_rounds_per_step,chord_mappo minus graph_mappo,3,1.0904557291666668,1.0836328125,1.1008203125,119.50596898110417,0.25,0.25,"[2027, 4096, 8191]",0.75
+graph_mappo,agv_heavy_ratio,return,chord_mappo minus graph_mappo,6,12.40988333333325,11.21590833333324,13.306649999999921,8.51430381408281,0.03125,0.03125,"[1, 45, 789, 2027, 4096, 8191]",0.125
+graph_mappo,agv_heavy_ratio,selected_coalitions_per_step,chord_mappo minus graph_mappo,3,0.38877604166666674,0.384921875,0.3913671875,114.2375905808728,0.25,0.25,"[2027, 4096, 8191]",0.75
+graph_mappo,agv_heavy_ratio,service_level,chord_mappo minus graph_mappo,6,0.027853207886689473,0.003729712661119914,0.053234771995685305,0.8214786137679074,0.15625,0.03125,"[1, 45, 789, 2027, 4096, 8191]",0.3125
+graph_mappo,agv_heavy_ratio,throughput_per_100_steps,chord_mappo minus graph_mappo,6,1.1926070038910506,0.3424124513618659,2.0778210116731537,0.9713877339390117,0.0625,0.03125,"[1, 45, 789, 2027, 4096, 8191]",0.125
+graph_mappo,agv_heavy_ratio,travel,chord_mappo minus graph_mappo,6,19.73666666666664,0.2683333333332409,44.31666666666672,0.6558330914088101,0.1875,0.03125,"[1, 45, 789, 2027, 4096, 8191]",0.1875
+graph_mappo,agv_heavy_ratio,travel_per_delivery,chord_mappo minus graph_mappo,6,-1.1880587494824546,-2.315834021847483,-0.12172376859438572,-0.7806116528427662,0.1875,0.03125,"[1, 45, 789, 2027, 4096, 8191]",0.375
+graph_mappo,agv_heavy_ratio,unserved_orders,chord_mappo minus graph_mappo,6,-0.9049999999999999,-1.9649999999999999,0.053333333333333455,-0.6334482177247148,0.28125,0.03125,"[1, 45, 789, 2027, 4096, 8191]",0.5625
+graph_mappo,agv_heavy_ratio,utilization,chord_mappo minus graph_mappo,6,-0.011232421874999973,-0.02932161458333325,0.004728190104166631,-0.49275148107169686,0.3125,0.03125,"[1, 45, 789, 2027, 4096, 8191]",0.625
+graph_mappo,fixed_team_dynamic_orders,agent_joins,chord_mappo minus graph_mappo,6,0.0,0.0,0.0,,1.0,0.03125,"[1, 45, 789, 2027, 4096, 8191]",1.0
+graph_mappo,fixed_team_dynamic_orders,agent_leaves,chord_mappo minus graph_mappo,6,0.0,0.0,0.0,,1.0,0.03125,"[1, 45, 789, 2027, 4096, 8191]",1.0
+graph_mappo,fixed_team_dynamic_orders,cancellations,chord_mappo minus graph_mappo,6,-1.0533333333333332,-1.7766666666666666,-0.38166666666666654,-1.070012867320708,0.03125,0.03125,"[1, 45, 789, 2027, 4096, 8191]",0.125
+graph_mappo,fixed_team_dynamic_orders,candidate_coalitions_per_step,chord_mappo minus graph_mappo,3,3.0849999999999995,2.931875,3.3594140624999995,12.952277349079171,0.25,0.25,"[2027, 4096, 8191]",0.75
+graph_mappo,fixed_team_dynamic_orders,completion_ratio,chord_mappo minus graph_mappo,6,0.029722338407925025,0.005869204631004821,0.057172410086066085,0.853406345822892,0.09375,0.03125,"[1, 45, 789, 2027, 4096, 8191]",0.28125
+graph_mappo,fixed_team_dynamic_orders,contention_per_delivery,chord_mappo minus graph_mappo,6,-5.259405871643932,-6.768455528264883,-3.701734980844236,-2.209874286295523,0.03125,0.03125,"[1, 45, 789, 2027, 4096, 8191]",0.125
+graph_mappo,fixed_team_dynamic_orders,contentions,chord_mappo minus graph_mappo,6,-306.64500000000004,-400.6616666666667,-208.81500000000003,-2.069765731141571,0.03125,0.03125,"[1, 45, 789, 2027, 4096, 8191]",0.125
+graph_mappo,fixed_team_dynamic_orders,deadline_miss_rate,chord_mappo minus graph_mappo,6,-0.006072291733607123,-0.01256160353314497,0.00010249871645789017,-0.6927117789127775,0.1875,0.03125,"[1, 45, 789, 2027, 4096, 8191]",0.5625
+graph_mappo,fixed_team_dynamic_orders,deadline_misses,chord_mappo minus graph_mappo,6,-0.35666666666666674,-0.7716666666666668,0.04166666666666661,-0.6275039263650244,0.21875,0.03125,"[1, 45, 789, 2027, 4096, 8191]",0.65625
+graph_mappo,fixed_team_dynamic_orders,decoder_latency_ms_per_step,chord_mappo minus graph_mappo,3,14.71419321483765,14.060842816417107,15.573499749962139,18.935347806089602,0.25,0.25,"[2027, 4096, 8191]",0.75
+graph_mappo,fixed_team_dynamic_orders,deliveries,chord_mappo minus graph_mappo,6,2.0099999999999993,0.4166666666666667,3.759999999999998,0.8630282413667723,0.09375,0.03125,"[1, 45, 789, 2027, 4096, 8191]",0.28125
+graph_mappo,fixed_team_dynamic_orders,forced_failures,chord_mappo minus graph_mappo,6,0.0,0.0,0.0,,1.0,0.03125,"[1, 45, 789, 2027, 4096, 8191]",1.0
+graph_mappo,fixed_team_dynamic_orders,masked_coalitions_per_step,chord_mappo minus graph_mappo,3,2.9676953125,2.931875,3.0075,78.15974400987291,0.25,0.25,"[2027, 4096, 8191]",0.75
+graph_mappo,fixed_team_dynamic_orders,max_backlog,chord_mappo minus graph_mappo,6,-0.2883333333333334,-0.35666666666666497,-0.22000000000000183,-3.0164835572564,0.03125,0.03125,"[1, 45, 789, 2027, 4096, 8191]",0.125
+graph_mappo,fixed_team_dynamic_orders,mean_active_agents,chord_mappo minus graph_mappo,6,0.0,0.0,0.0,,1.0,0.03125,"[1, 45, 789, 2027, 4096, 8191]",1.0
+graph_mappo,fixed_team_dynamic_orders,mean_flow_time,chord_mappo minus graph_mappo,6,-2.990760806104928,-5.0334604554320945,-1.1591320116290362,-1.1096308558529233,0.03125,0.03125,"[1, 45, 789, 2027, 4096, 8191]",0.125
+graph_mappo,fixed_team_dynamic_orders,orders_offered,chord_mappo minus graph_mappo,6,0.0,0.0,0.0,,1.0,0.03125,"[1, 45, 789, 2027, 4096, 8191]",1.0
+graph_mappo,fixed_team_dynamic_orders,repairs,chord_mappo minus graph_mappo,6,0.0,0.0,0.0,,1.0,0.03125,"[1, 45, 789, 2027, 4096, 8191]",1.0
+graph_mappo,fixed_team_dynamic_orders,reservation_rounds_per_step,chord_mappo minus graph_mappo,3,1.0801822916666668,1.0754296875,1.0890625,140.34114485844083,0.25,0.25,"[2027, 4096, 8191]",0.75
+graph_mappo,fixed_team_dynamic_orders,return,chord_mappo minus graph_mappo,6,8.545983333333307,7.23399999999998,9.82319999999998,4.825887471464602,0.03125,0.03125,"[1, 45, 789, 2027, 4096, 8191]",0.125
+graph_mappo,fixed_team_dynamic_orders,selected_coalitions_per_step,chord_mappo minus graph_mappo,3,0.33569010416666667,0.325859375,0.34191406250000006,38.97190849541139,0.25,0.25,"[2027, 4096, 8191]",0.75
+graph_mappo,fixed_team_dynamic_orders,service_level,chord_mappo minus graph_mappo,6,0.017066187115567955,0.0011004681545745965,0.0361480379415284,0.6900612508242405,0.15625,0.03125,"[1, 45, 789, 2027, 4096, 8191]",0.46875
+graph_mappo,fixed_team_dynamic_orders,throughput_per_100_steps,chord_mappo minus graph_mappo,6,0.7821011673151747,0.1828793774319042,1.4805447470817146,0.8630282413667717,0.09375,0.03125,"[1, 45, 789, 2027, 4096, 8191]",0.28125
+graph_mappo,fixed_team_dynamic_orders,travel,chord_mappo minus graph_mappo,6,6.826666666666672,-41.7983333333334,51.64000000000002,0.10376604753618977,0.84375,0.03125,"[1, 45, 789, 2027, 4096, 8191]",0.84375
+graph_mappo,fixed_team_dynamic_orders,travel_per_delivery,chord_mappo minus graph_mappo,6,-0.8272358322419109,-2.083226684531102,0.3733753880115813,-0.4826190195374306,0.34375,0.03125,"[1, 45, 789, 2027, 4096, 8191]",0.34375
+graph_mappo,fixed_team_dynamic_orders,unserved_orders,chord_mappo minus graph_mappo,6,-0.6,-1.4983333333333333,0.16166666666666676,-0.519968941449485,0.40625,0.03125,"[1, 45, 789, 2027, 4096, 8191]",0.8125
+graph_mappo,fixed_team_dynamic_orders,utilization,chord_mappo minus graph_mappo,6,-0.011241173831777232,-0.03162816010432657,0.007021137474199897,-0.4239426445570028,0.375,0.03125,"[1, 45, 789, 2027, 4096, 8191]",0.75
+graph_mappo,in_distribution,agent_joins,chord_mappo minus graph_mappo,6,0.0,0.0,0.0,,1.0,0.03125,"[1, 45, 789, 2027, 4096, 8191]",1.0
+graph_mappo,in_distribution,agent_leaves,chord_mappo minus graph_mappo,6,-0.011666666666666567,-0.04999999999999997,0.02500000000000006,-0.22466382889004616,0.625,0.03125,"[1, 45, 789, 2027, 4096, 8191]",1.0
+graph_mappo,in_distribution,cancellations,chord_mappo minus graph_mappo,6,-0.9283333333333333,-1.6000000000000003,-0.26983333333333553,-0.9865749824916659,0.03125,0.03125,"[1, 45, 789, 2027, 4096, 8191]",0.125
+graph_mappo,in_distribution,candidate_coalitions_per_step,chord_mappo minus graph_mappo,3,3.1273567708333334,2.99234375,3.390859375,13.703058989982043,0.25,0.25,"[2027, 4096, 8191]",0.75
+graph_mappo,in_distribution,completion_ratio,chord_mappo minus graph_mappo,6,0.026768160728860773,0.00535787163777988,0.05086581753716292,0.8405538674089094,0.125,0.03125,"[1, 45, 789, 2027, 4096, 8191]",0.375
+graph_mappo,in_distribution,contention_per_delivery,chord_mappo minus graph_mappo,6,-5.40016622530256,-7.038034543997759,-3.669538133344732,-2.1070033515566737,0.03125,0.03125,"[1, 45, 789, 2027, 4096, 8191]",0.125
+graph_mappo,in_distribution,contentions,chord_mappo minus graph_mappo,6,-324.57666666666665,-428.73499999999996,-216.865,-1.9981637937361152,0.03125,0.03125,"[1, 45, 789, 2027, 4096, 8191]",0.125
+graph_mappo,in_distribution,deadline_miss_rate,chord_mappo minus graph_mappo,6,-0.004449785523593125,-0.011607804585668393,0.003037230247445552,-0.4430170903818053,0.3125,0.03125,"[1, 45, 789, 2027, 4096, 8191]",0.9375
+graph_mappo,in_distribution,deadline_misses,chord_mappo minus graph_mappo,6,-0.26333333333333336,-0.7366666666666668,0.22666666666666666,-0.3935231243781729,0.375,0.03125,"[1, 45, 789, 2027, 4096, 8191]",1.0
+graph_mappo,in_distribution,decoder_latency_ms_per_step,chord_mappo minus graph_mappo,3,14.716987567692238,14.082608707065276,15.501205410105285,20.409909521723403,0.25,0.25,"[2027, 4096, 8191]",0.75
+graph_mappo,in_distribution,deliveries,chord_mappo minus graph_mappo,6,1.8566666666666656,0.35999999999999943,3.529999999999999,0.8408089806944253,0.125,0.03125,"[1, 45, 789, 2027, 4096, 8191]",0.375
+graph_mappo,in_distribution,forced_failures,chord_mappo minus graph_mappo,6,0.0,0.0,0.0,,1.0,0.03125,"[1, 45, 789, 2027, 4096, 8191]",1.0
+graph_mappo,in_distribution,masked_coalitions_per_step,chord_mappo minus graph_mappo,3,3.0084635416666665,2.99234375,3.0341796875,133.6594782397777,0.25,0.25,"[2027, 4096, 8191]",0.75
+graph_mappo,in_distribution,max_backlog,chord_mappo minus graph_mappo,6,-0.36166666666666697,-0.45000000000000107,-0.2883333333333322,-3.240466692740862,0.03125,0.03125,"[1, 45, 789, 2027, 4096, 8191]",0.125
+graph_mappo,in_distribution,mean_active_agents,chord_mappo minus graph_mappo,6,0.01266536964980484,-0.01815823605706927,0.04640726329442302,0.28494038523354426,0.53125,0.03125,"[1, 45, 789, 2027, 4096, 8191]",1.0
+graph_mappo,in_distribution,mean_flow_time,chord_mappo minus graph_mappo,6,-3.0153697881218036,-5.054872633540756,-1.2110655416955858,-1.123149377894812,0.03125,0.03125,"[1, 45, 789, 2027, 4096, 8191]",0.125
+graph_mappo,in_distribution,orders_offered,chord_mappo minus graph_mappo,6,0.0,0.0,0.0,,1.0,0.03125,"[1, 45, 789, 2027, 4096, 8191]",1.0
+graph_mappo,in_distribution,repairs,chord_mappo minus graph_mappo,6,0.0,0.0,0.0,,1.0,0.03125,"[1, 45, 789, 2027, 4096, 8191]",1.0
+graph_mappo,in_distribution,reservation_rounds_per_step,chord_mappo minus graph_mappo,3,1.0784505208333333,1.0730078125,1.0883984375,124.99583770526024,0.25,0.25,"[2027, 4096, 8191]",0.75
+graph_mappo,in_distribution,return,chord_mappo minus graph_mappo,6,8.748296666666642,7.230688333333305,10.073735000000005,4.508618911836233,0.03125,0.03125,"[1, 45, 789, 2027, 4096, 8191]",0.125
+graph_mappo,in_distribution,selected_coalitions_per_step,chord_mappo minus graph_mappo,3,0.3360026041666666,0.3273828125,0.3413671875,44.56802165641163,0.25,0.25,"[2027, 4096, 8191]",0.75
+graph_mappo,in_distribution,service_level,chord_mappo minus graph_mappo,6,0.015890636942386294,0.0003471049250776311,0.03313604305497447,0.6935512944314821,0.15625,0.03125,"[1, 45, 789, 2027, 4096, 8191]",0.46875
+graph_mappo,in_distribution,throughput_per_100_steps,chord_mappo minus graph_mappo,6,0.7224383916990907,0.1400778210116703,1.368352788586255,0.8408089806944216,0.125,0.03125,"[1, 45, 789, 2027, 4096, 8191]",0.375
+graph_mappo,in_distribution,travel,chord_mappo minus graph_mappo,6,0.13666666666665606,-50.18000000000003,42.92833333333336,0.0021034121336377045,1.0,0.03125,"[1, 45, 789, 2027, 4096, 8191]",1.0
+graph_mappo,in_distribution,travel_per_delivery,chord_mappo minus graph_mappo,6,-0.8689073835810142,-2.176055742208577,0.2884187523822194,-0.5183603818755577,0.25,0.03125,"[1, 45, 789, 2027, 4096, 8191]",0.25
+graph_mappo,in_distribution,unserved_orders,chord_mappo minus graph_mappo,6,-0.665,-1.4583333333333333,0.03499999999999992,-0.6292120088521237,0.25,0.03125,"[1, 45, 789, 2027, 4096, 8191]",0.5
+graph_mappo,in_distribution,utilization,chord_mappo minus graph_mappo,6,-0.014805551938124365,-0.03649824546005912,0.005625628047048026,-0.5147141586236549,0.3125,0.03125,"[1, 45, 789, 2027, 4096, 8191]",0.625
+graph_mappo,robot_breakdown,agent_joins,chord_mappo minus graph_mappo,6,0.0,0.0,0.0,,1.0,0.03125,"[1, 45, 789, 2027, 4096, 8191]",1.0
+graph_mappo,robot_breakdown,agent_leaves,chord_mappo minus graph_mappo,6,0.0,0.0,0.0,,1.0,0.03125,"[1, 45, 789, 2027, 4096, 8191]",1.0
+graph_mappo,robot_breakdown,cancellations,chord_mappo minus graph_mappo,6,-1.0983333333333332,-1.8633333333333333,-0.4049999999999998,-1.0820431661952912,0.03125,0.03125,"[1, 45, 789, 2027, 4096, 8191]",0.125
+graph_mappo,robot_breakdown,candidate_coalitions_per_step,chord_mappo minus graph_mappo,3,3.288515625,3.1076171874999994,3.621171875,11.400367642942165,0.25,0.25,"[2027, 4096, 8191]",0.75
+graph_mappo,robot_breakdown,completion_ratio,chord_mappo minus graph_mappo,6,0.02933939980433033,0.005068976802079035,0.05714272621656837,0.8309441492336089,0.09375,0.03125,"[1, 45, 789, 2027, 4096, 8191]",0.28125
+graph_mappo,robot_breakdown,contention_per_delivery,chord_mappo minus graph_mappo,6,-5.894808681920146,-7.70465886005099,-3.991996550858327,-2.0981932303615203,0.03125,0.03125,"[1, 45, 789, 2027, 4096, 8191]",0.125
+graph_mappo,robot_breakdown,contentions,chord_mappo minus graph_mappo,6,-350.5566666666666,-463.39166666666665,-232.68166666666664,-1.9799995068415306,0.03125,0.03125,"[1, 45, 789, 2027, 4096, 8191]",0.125
+graph_mappo,robot_breakdown,deadline_miss_rate,chord_mappo minus graph_mappo,6,-0.003115171979955436,-0.00987636371263833,0.003646690711639644,-0.33323112011204237,0.46875,0.03125,"[1, 45, 789, 2027, 4096, 8191]",1.0
+graph_mappo,robot_breakdown,deadline_misses,chord_mappo minus graph_mappo,6,-0.18166666666666667,-0.6266666666666667,0.2633333333333333,-0.29566211483567023,0.5625,0.03125,"[1, 45, 789, 2027, 4096, 8191]",1.0
+graph_mappo,robot_breakdown,decoder_latency_ms_per_step,chord_mappo minus graph_mappo,3,14.435400466156048,13.984944089875745,15.040503023437282,26.510960458100932,0.25,0.25,"[2027, 4096, 8191]",0.75
+graph_mappo,robot_breakdown,deliveries,chord_mappo minus graph_mappo,6,2.034999999999999,0.3615833333333313,3.9299999999999997,0.8331806371377679,0.09375,0.03125,"[1, 45, 789, 2027, 4096, 8191]",0.28125
+graph_mappo,robot_breakdown,forced_failures,chord_mappo minus graph_mappo,6,0.0,0.0,0.0,,1.0,0.03125,"[1, 45, 789, 2027, 4096, 8191]",1.0
+graph_mappo,robot_breakdown,masked_coalitions_per_step,chord_mappo minus graph_mappo,3,3.1422526041666665,3.1076171874999994,3.1823828125,83.38322570072144,0.25,0.25,"[2027, 4096, 8191]",0.75
+graph_mappo,robot_breakdown,max_backlog,chord_mappo minus graph_mappo,6,-0.32833333333333314,-0.3749999999999982,-0.26500000000000057,-4.319926142572901,0.03125,0.03125,"[1, 45, 789, 2027, 4096, 8191]",0.125
+graph_mappo,robot_breakdown,mean_active_agents,chord_mappo minus graph_mappo,6,0.0,0.0,0.0,,1.0,0.03125,"[1, 45, 789, 2027, 4096, 8191]",1.0
+graph_mappo,robot_breakdown,mean_flow_time,chord_mappo minus graph_mappo,6,-2.9659338100791364,-5.059941524863737,-1.1514420471648574,-1.1117724455830282,0.03125,0.03125,"[1, 45, 789, 2027, 4096, 8191]",0.125
+graph_mappo,robot_breakdown,orders_offered,chord_mappo minus graph_mappo,6,0.0,0.0,0.0,,1.0,0.03125,"[1, 45, 789, 2027, 4096, 8191]",1.0
+graph_mappo,robot_breakdown,repairs,chord_mappo minus graph_mappo,6,0.0,0.0,0.0,,1.0,0.03125,"[1, 45, 789, 2027, 4096, 8191]",1.0
+graph_mappo,robot_breakdown,reservation_rounds_per_step,chord_mappo minus graph_mappo,3,1.0871354166666667,1.07953125,1.101328125,88.37255193246872,0.25,0.25,"[2027, 4096, 8191]",0.75
+graph_mappo,robot_breakdown,return,chord_mappo minus graph_mappo,6,9.391674999999976,7.735599999999984,10.85247499999997,4.2956034773753915,0.03125,0.03125,"[1, 45, 789, 2027, 4096, 8191]",0.125
+graph_mappo,robot_breakdown,selected_coalitions_per_step,chord_mappo minus graph_mappo,3,0.34421875,0.3362109375,0.3501171875,47.88069868049219,0.25,0.25,"[2027, 4096, 8191]",0.75
+graph_mappo,robot_breakdown,service_level,chord_mappo minus graph_mappo,6,0.016299258806914314,-0.000668194554563184,0.036210509756444055,0.6344057413770358,0.15625,0.03125,"[1, 45, 789, 2027, 4096, 8191]",0.46875
+graph_mappo,robot_breakdown,throughput_per_100_steps,chord_mappo minus graph_mappo,6,0.7918287937743163,0.1394293125810607,1.5064850843060917,0.8331806371377665,0.09375,0.03125,"[1, 45, 789, 2027, 4096, 8191]",0.28125
+graph_mappo,robot_breakdown,travel,chord_mappo minus graph_mappo,6,5.0366666666666715,-47.23224999999994,50.780624999999944,0.07421920678300806,0.875,0.03125,"[1, 45, 789, 2027, 4096, 8191]",0.875
+graph_mappo,robot_breakdown,travel_per_delivery,chord_mappo minus graph_mappo,6,-0.8893607342855218,-2.215594770387096,0.3360902664522503,-0.505093493599705,0.28125,0.03125,"[1, 45, 789, 2027, 4096, 8191]",0.28125
+graph_mappo,robot_breakdown,unserved_orders,chord_mappo minus graph_mappo,6,-0.7549999999999999,-1.75,0.08500000000000012,-0.5817424842541299,0.40625,0.03125,"[1, 45, 789, 2027, 4096, 8191]",0.8125
+graph_mappo,robot_breakdown,utilization,chord_mappo minus graph_mappo,6,-0.010747482299757008,-0.030616933945969853,0.007317412065122902,-0.4097547654294657,0.375,0.03125,"[1, 45, 789, 2027, 4096, 8191]",0.75
+graph_mappo,unseen_large,agent_joins,chord_mappo minus graph_mappo,6,0.0,0.0,0.0,,1.0,0.03125,"[1, 45, 789, 2027, 4096, 8191]",1.0
+graph_mappo,unseen_large,agent_leaves,chord_mappo minus graph_mappo,6,0.0,0.0,0.0,,1.0,0.03125,"[1, 45, 789, 2027, 4096, 8191]",1.0
+graph_mappo,unseen_large,cancellations,chord_mappo minus graph_mappo,6,-3.0483333333333333,-4.583333333333333,-1.5400000000000003,-1.436382729435733,0.03125,0.03125,"[1, 45, 789, 2027, 4096, 8191]",0.125
+graph_mappo,unseen_large,candidate_coalitions_per_step,chord_mappo minus graph_mappo,3,7.651640625,7.28828125,8.083984375,19.019167616009593,0.25,0.25,"[2027, 4096, 8191]",0.75
+graph_mappo,unseen_large,completion_ratio,chord_mappo minus graph_mappo,6,0.06620771616961914,0.027503247263842807,0.10746066059927169,1.2108611454201736,0.03125,0.03125,"[1, 45, 789, 2027, 4096, 8191]",0.125
+graph_mappo,unseen_large,contention_per_delivery,chord_mappo minus graph_mappo,6,-10.108327638173924,-13.020743280096662,-6.992851983526464,-2.246345785115522,0.03125,0.03125,"[1, 45, 789, 2027, 4096, 8191]",0.125
+graph_mappo,unseen_large,contentions,chord_mappo minus graph_mappo,6,-777.3416666666666,-1023.0833333333334,-524.355,-2.0266879002708857,0.03125,0.03125,"[1, 45, 789, 2027, 4096, 8191]",0.125
+graph_mappo,unseen_large,deadline_miss_rate,chord_mappo minus graph_mappo,6,-0.02057036046821376,-0.031134439402148644,-0.010006281534278872,-1.3843330468543968,0.03125,0.03125,"[1, 45, 789, 2027, 4096, 8191]",0.125
+graph_mappo,unseen_large,deadline_misses,chord_mappo minus graph_mappo,6,-1.6516666666666666,-2.4850000000000003,-0.8500000000000001,-1.4136461053022336,0.03125,0.03125,"[1, 45, 789, 2027, 4096, 8191]",0.125
+graph_mappo,unseen_large,decoder_latency_ms_per_step,chord_mappo minus graph_mappo,3,12.137415833344582,10.540138304709501,14.008627984401869,6.934098075694756,0.25,0.25,"[2027, 4096, 8191]",0.75
+graph_mappo,unseen_large,deliveries,chord_mappo minus graph_mappo,6,6.1433333333333335,2.574999999999998,9.943333333333335,1.2195265021598043,0.03125,0.03125,"[1, 45, 789, 2027, 4096, 8191]",0.125
+graph_mappo,unseen_large,forced_failures,chord_mappo minus graph_mappo,6,0.0,0.0,0.0,,1.0,0.03125,"[1, 45, 789, 2027, 4096, 8191]",1.0
+graph_mappo,unseen_large,masked_coalitions_per_step,chord_mappo minus graph_mappo,3,7.481432291666667,7.28828125,7.58265625,44.70843172186875,0.25,0.25,"[2027, 4096, 8191]",0.75
+graph_mappo,unseen_large,max_backlog,chord_mappo minus graph_mappo,6,-0.168333333333333,-0.1999999999999993,-0.13666666666666552,-3.825099041011976,0.03125,0.03125,"[1, 45, 789, 2027, 4096, 8191]",0.125
+graph_mappo,unseen_large,mean_active_agents,chord_mappo minus graph_mappo,6,0.0,0.0,0.0,,1.0,0.03125,"[1, 45, 789, 2027, 4096, 8191]",1.0
+graph_mappo,unseen_large,mean_flow_time,chord_mappo minus graph_mappo,6,-5.99298453690439,-8.94028708364702,-3.4307904396894213,-1.5790954703917337,0.03125,0.03125,"[1, 45, 789, 2027, 4096, 8191]",0.125
+graph_mappo,unseen_large,orders_offered,chord_mappo minus graph_mappo,6,0.0,0.0,0.0,,1.0,0.03125,"[1, 45, 789, 2027, 4096, 8191]",1.0
+graph_mappo,unseen_large,repairs,chord_mappo minus graph_mappo,6,0.0,0.0,0.0,,1.0,0.03125,"[1, 45, 789, 2027, 4096, 8191]",1.0
+graph_mappo,unseen_large,reservation_rounds_per_step,chord_mappo minus graph_mappo,3,1.1635156249999998,1.157890625,1.173671875,132.02931172415538,0.25,0.25,"[2027, 4096, 8191]",0.75
+graph_mappo,unseen_large,return,chord_mappo minus graph_mappo,6,23.32774999999987,19.80837499999988,25.91642499999986,5.354441391138641,0.03125,0.03125,"[1, 45, 789, 2027, 4096, 8191]",0.125
+graph_mappo,unseen_large,selected_coalitions_per_step,chord_mappo minus graph_mappo,3,0.4424739583333333,0.42890625,0.4500390625,37.57445803880092,0.25,0.25,"[2027, 4096, 8191]",0.75
+graph_mappo,unseen_large,service_level,chord_mappo minus graph_mappo,6,0.0399805421655016,0.013708514966378482,0.06920339371446554,1.0306097128855094,0.03125,0.03125,"[1, 45, 789, 2027, 4096, 8191]",0.125
+graph_mappo,unseen_large,throughput_per_100_steps,chord_mappo minus graph_mappo,6,2.3904020752269783,1.0077821011673198,3.8501945525291816,1.2195265021598058,0.03125,0.03125,"[1, 45, 789, 2027, 4096, 8191]",0.125
+graph_mappo,unseen_large,travel,chord_mappo minus graph_mappo,6,50.89666666666665,-9.166666666666705,105.26833333333332,0.6715354504901421,0.15625,0.03125,"[1, 45, 789, 2027, 4096, 8191]",0.15625
+graph_mappo,unseen_large,travel_per_delivery,chord_mappo minus graph_mappo,6,-1.3882352472837294,-2.6256635401064035,-0.15546357163749805,-0.7817320650969206,0.21875,0.03125,"[1, 45, 789, 2027, 4096, 8191]",0.4375
+graph_mappo,unseen_large,unserved_orders,chord_mappo minus graph_mappo,6,-1.4433333333333334,-2.8700000000000006,-0.06666666666666658,-0.7073984952644841,0.21875,0.03125,"[1, 45, 789, 2027, 4096, 8191]",0.4375
+graph_mappo,unseen_large,utilization,chord_mappo minus graph_mappo,6,-0.00939837484273324,-0.03396734463611035,0.009397598486533007,-0.3140194301208013,0.53125,0.03125,"[1, 45, 789, 2027, 4096, 8191]",1.0
+graph_mappo,unseen_small,agent_joins,chord_mappo minus graph_mappo,6,0.0,0.0,0.0,,1.0,0.03125,"[1, 45, 789, 2027, 4096, 8191]",1.0
+graph_mappo,unseen_small,agent_leaves,chord_mappo minus graph_mappo,6,0.0,0.0,0.0,,1.0,0.03125,"[1, 45, 789, 2027, 4096, 8191]",1.0
+graph_mappo,unseen_small,cancellations,chord_mappo minus graph_mappo,6,-0.8199999999999997,-1.2649999999999997,-0.3416666666666665,-1.2281285299014224,0.0625,0.03125,"[1, 45, 789, 2027, 4096, 8191]",0.125
+graph_mappo,unseen_small,candidate_coalitions_per_step,chord_mappo minus graph_mappo,3,1.7300260416666664,1.5805468750000002,1.9737890625,8.125955651503,0.25,0.25,"[2027, 4096, 8191]",0.75
+graph_mappo,unseen_small,completion_ratio,chord_mappo minus graph_mappo,6,0.047591092068681305,0.01244195969747148,0.07741244983353027,1.0497856789899147,0.0625,0.03125,"[1, 45, 789, 2027, 4096, 8191]",0.1875
+graph_mappo,unseen_small,contention_per_delivery,chord_mappo minus graph_mappo,6,-0.2675257951067757,-0.2809293104632787,-0.25370010719939706,-13.620473896177062,0.03125,0.03125,"[1, 45, 789, 2027, 4096, 8191]",0.125
+graph_mappo,unseen_small,contentions,chord_mappo minus graph_mappo,6,-6.648333333333333,-6.875,-6.453333333333333,-22.491325432973916,0.03125,0.03125,"[1, 45, 789, 2027, 4096, 8191]",0.125
+graph_mappo,unseen_small,deadline_miss_rate,chord_mappo minus graph_mappo,6,-0.027858054110812755,-0.05547898252007108,0.006880373896215995,-0.6343171891634054,0.1875,0.03125,"[1, 45, 789, 2027, 4096, 8191]",0.5625
+graph_mappo,unseen_small,deadline_misses,chord_mappo minus graph_mappo,6,-1.11,-2.3783333333333334,0.4599999999999998,-0.5587959415784572,0.21875,0.03125,"[1, 45, 789, 2027, 4096, 8191]",0.65625
+graph_mappo,unseen_small,decoder_latency_ms_per_step,chord_mappo minus graph_mappo,3,15.68954828380276,15.633232386610985,15.795272144526256,171.2371521327172,0.25,0.25,"[2027, 4096, 8191]",0.75
+graph_mappo,unseen_small,deliveries,chord_mappo minus graph_mappo,6,2.638333333333333,0.6666666666666666,4.31,1.0413403733098352,0.0625,0.03125,"[1, 45, 789, 2027, 4096, 8191]",0.125
+graph_mappo,unseen_small,forced_failures,chord_mappo minus graph_mappo,6,0.0,0.0,0.0,,1.0,0.03125,"[1, 45, 789, 2027, 4096, 8191]",1.0
+graph_mappo,unseen_small,masked_coalitions_per_step,chord_mappo minus graph_mappo,3,1.55953125,1.4623046875000003,1.6357421875,17.600336577959258,0.25,0.25,"[2027, 4096, 8191]",0.75
+graph_mappo,unseen_small,max_backlog,chord_mappo minus graph_mappo,6,-0.7066666666666667,-1.0783333333333331,-0.3283333333333334,-1.3393386163249537,0.03125,0.03125,"[1, 45, 789, 2027, 4096, 8191]",0.125
+graph_mappo,unseen_small,mean_active_agents,chord_mappo minus graph_mappo,6,0.0,0.0,0.0,,1.0,0.03125,"[1, 45, 789, 2027, 4096, 8191]",1.0
+graph_mappo,unseen_small,mean_flow_time,chord_mappo minus graph_mappo,6,-3.9737628166019596,-7.541833344750567,0.19681173348929448,-0.7457742941256429,0.125,0.03125,"[1, 45, 789, 2027, 4096, 8191]",0.25
+graph_mappo,unseen_small,orders_offered,chord_mappo minus graph_mappo,6,0.0,0.0,0.0,,1.0,0.03125,"[1, 45, 789, 2027, 4096, 8191]",1.0
+graph_mappo,unseen_small,repairs,chord_mappo minus graph_mappo,6,0.0,0.0,0.0,,1.0,0.03125,"[1, 45, 789, 2027, 4096, 8191]",1.0
+graph_mappo,unseen_small,reservation_rounds_per_step,chord_mappo minus graph_mappo,3,1.0188671875,1.0163671875,1.02375,240.92130580507325,0.25,0.25,"[2027, 4096, 8191]",0.75
+graph_mappo,unseen_small,return,chord_mappo minus graph_mappo,6,3.242466666666679,0.7603000000000103,5.430200000000006,0.9984962415367752,0.09375,0.03125,"[1, 45, 789, 2027, 4096, 8191]",0.125
+graph_mappo,unseen_small,selected_coalitions_per_step,chord_mappo minus graph_mappo,3,0.250546875,0.2312109375,0.26203125,14.874865690623905,0.25,0.25,"[2027, 4096, 8191]",0.75
+graph_mappo,unseen_small,service_level,chord_mappo minus graph_mappo,6,0.04676076059280101,0.008736024957497146,0.0776919401814238,0.9651944312892089,0.125,0.03125,"[1, 45, 789, 2027, 4096, 8191]",0.25
+graph_mappo,unseen_small,throughput_per_100_steps,chord_mappo minus graph_mappo,6,1.0265888456549928,0.26134889753566587,1.682230869001298,1.0413403733098323,0.0625,0.03125,"[1, 45, 789, 2027, 4096, 8191]",0.125
+graph_mappo,unseen_small,travel,chord_mappo minus graph_mappo,6,10.538333333333336,-42.415,57.81666666666666,0.15264378166437043,0.71875,0.03125,"[1, 45, 789, 2027, 4096, 8191]",1.0
+graph_mappo,unseen_small,travel_per_delivery,chord_mappo minus graph_mappo,6,-2.8167756276572846,-3.8470595359095907,-1.6758583608312208,-1.8706398433664029,0.03125,0.03125,"[1, 45, 789, 2027, 4096, 8191]",0.125
+graph_mappo,unseen_small,unserved_orders,chord_mappo minus graph_mappo,6,-0.7083333333333334,-1.2300000000000004,-0.11999999999999982,-0.8927161009464234,0.125,0.03125,"[1, 45, 789, 2027, 4096, 8191]",0.25
+graph_mappo,unseen_small,utilization,chord_mappo minus graph_mappo,6,-0.011194010416666622,-0.018339843749999918,-0.004152343749999936,-1.1152635875202228,0.0625,0.03125,"[1, 45, 789, 2027, 4096, 8191]",0.25
+mohito_official,agv_heavy_ratio,agent_joins,chord_mappo minus mohito_official,6,0.0,0.0,0.0,,1.0,0.03125,"[1, 45, 789, 2027, 4096, 8191]",1.0
+mohito_official,agv_heavy_ratio,agent_leaves,chord_mappo minus mohito_official,6,0.0,0.0,0.0,,1.0,0.03125,"[1, 45, 789, 2027, 4096, 8191]",1.0
+mohito_official,agv_heavy_ratio,cancellations,chord_mappo minus mohito_official,6,-6.148333333333333,-8.275,-4.37,-2.300508642870036,0.03125,0.03125,"[1, 45, 789, 2027, 4096, 8191]",0.125
+mohito_official,agv_heavy_ratio,candidate_coalitions_per_step,chord_mappo minus mohito_official,6,3.005716145833333,2.741080729166667,3.3369401041666666,7.1334509816224845,0.03125,0.03125,"[1, 45, 789, 2027, 4096, 8191]",0.125
+mohito_official,agv_heavy_ratio,completion_ratio,chord_mappo minus mohito_official,6,0.27118335992031817,0.17367337113076364,0.4029075442410894,1.7270931505142049,0.03125,0.03125,"[1, 45, 789, 2027, 4096, 8191]",0.125
+mohito_official,agv_heavy_ratio,contention_per_delivery,chord_mappo minus mohito_official,6,-3.2671737471556557,-3.9171538673763884,-2.7158277495416505,-3.991175196411115,0.03125,0.03125,"[1, 45, 789, 2027, 4096, 8191]",0.125
+mohito_official,agv_heavy_ratio,contentions,chord_mappo minus mohito_official,6,-130.89666666666668,-163.92166666666665,-94.56,-2.7315174286546724,0.03125,0.03125,"[1, 45, 789, 2027, 4096, 8191]",0.125
+mohito_official,agv_heavy_ratio,deadline_miss_rate,chord_mappo minus mohito_official,6,-0.19673994857721247,-0.2968780356923684,-0.12309711793497934,-1.5980474852281839,0.03125,0.03125,"[1, 45, 789, 2027, 4096, 8191]",0.125
+mohito_official,agv_heavy_ratio,deadline_misses,chord_mappo minus mohito_official,6,-11.116666666666669,-16.245,-7.266666666666667,-1.7487332463904792,0.03125,0.03125,"[1, 45, 789, 2027, 4096, 8191]",0.125
+mohito_official,agv_heavy_ratio,decoder_latency_ms_per_step,chord_mappo minus mohito_official,6,-207.58149380343824,-282.9719920222046,-135.27681240707332,-1.9666576322203282,0.03125,0.03125,"[1, 45, 789, 2027, 4096, 8191]",0.125
+mohito_official,agv_heavy_ratio,deliveries,chord_mappo minus mohito_official,6,18.956666666666667,12.178333333333333,27.723333333333333,1.7442559225251062,0.03125,0.03125,"[1, 45, 789, 2027, 4096, 8191]",0.125
+mohito_official,agv_heavy_ratio,forced_failures,chord_mappo minus mohito_official,6,0.0,0.0,0.0,,1.0,0.03125,"[1, 45, 789, 2027, 4096, 8191]",1.0
+mohito_official,agv_heavy_ratio,masked_coalitions_per_step,chord_mappo minus mohito_official,6,2.805930989583333,2.72439453125,2.9001106770833336,22.978011664442516,0.03125,0.03125,"[1, 45, 789, 2027, 4096, 8191]",0.125
+mohito_official,agv_heavy_ratio,max_backlog,chord_mappo minus mohito_official,6,-1.931666666666666,-2.3949999999999996,-1.5383333333333329,-3.271584278756831,0.03125,0.03125,"[1, 45, 789, 2027, 4096, 8191]",0.125
+mohito_official,agv_heavy_ratio,mean_active_agents,chord_mappo minus mohito_official,6,0.0,0.0,0.0,,1.0,0.03125,"[1, 45, 789, 2027, 4096, 8191]",1.0
+mohito_official,agv_heavy_ratio,mean_flow_time,chord_mappo minus mohito_official,6,-10.114285094592196,-13.690758208507908,-7.203354241735847,-2.220611697488795,0.03125,0.03125,"[1, 45, 789, 2027, 4096, 8191]",0.125
+mohito_official,agv_heavy_ratio,orders_offered,chord_mappo minus mohito_official,6,0.0,0.0,0.0,,1.0,0.03125,"[1, 45, 789, 2027, 4096, 8191]",1.0
+mohito_official,agv_heavy_ratio,repairs,chord_mappo minus mohito_official,6,0.0,0.0,0.0,,1.0,0.03125,"[1, 45, 789, 2027, 4096, 8191]",1.0
+mohito_official,agv_heavy_ratio,reservation_rounds_per_step,chord_mappo minus mohito_official,6,1.0918359375,1.0851497395833334,1.0985677083333334,115.79180460917466,0.03125,0.03125,"[1, 45, 789, 2027, 4096, 8191]",0.125
+mohito_official,agv_heavy_ratio,return,chord_mappo minus mohito_official,6,31.345183333333285,21.799241666666603,43.56992499999996,2.0412498911680164,0.03125,0.03125,"[1, 45, 789, 2027, 4096, 8191]",0.125
+mohito_official,agv_heavy_ratio,selected_coalitions_per_step,chord_mappo minus mohito_official,6,0.3858658854166667,0.3799934895833334,0.3903971354166667,53.534917363133125,0.03125,0.03125,"[1, 45, 789, 2027, 4096, 8191]",0.125
+mohito_official,agv_heavy_ratio,service_level,chord_mappo minus mohito_official,6,0.23273648835513747,0.13609792843060012,0.36452680802414034,1.4415123075126999,0.03125,0.03125,"[1, 45, 789, 2027, 4096, 8191]",0.125
+mohito_official,agv_heavy_ratio,throughput_per_100_steps,chord_mappo minus mohito_official,6,7.376134889753568,4.750972762645914,10.787289234760054,1.744255922525106,0.03125,0.03125,"[1, 45, 789, 2027, 4096, 8191]",0.125
+mohito_official,agv_heavy_ratio,travel,chord_mappo minus mohito_official,6,212.87166666666664,72.15333333333335,390.83333333333326,0.9429167232728572,0.0625,0.03125,"[1, 45, 789, 2027, 4096, 8191]",0.1875
+mohito_official,agv_heavy_ratio,travel_per_delivery,chord_mappo minus mohito_official,6,-8.911304005159003,-14.159717933924028,-5.663647444776834,-1.4027477427400057,0.03125,0.03125,"[1, 45, 789, 2027, 4096, 8191]",0.125
+mohito_official,agv_heavy_ratio,unserved_orders,chord_mappo minus mohito_official,6,-1.6916666666666667,-3.2566666666666664,-0.63,-0.8829493895700175,0.03125,0.03125,"[1, 45, 789, 2027, 4096, 8191]",0.125
+mohito_official,agv_heavy_ratio,utilization,chord_mappo minus mohito_official,6,-0.11772070312499995,-0.1502174479166667,-0.08746582031249996,-2.6789607636366024,0.03125,0.03125,"[1, 45, 789, 2027, 4096, 8191]",0.125
+mohito_official,fixed_team_dynamic_orders,agent_joins,chord_mappo minus mohito_official,6,0.0,0.0,0.0,,1.0,0.03125,"[1, 45, 789, 2027, 4096, 8191]",1.0
+mohito_official,fixed_team_dynamic_orders,agent_leaves,chord_mappo minus mohito_official,6,0.0,0.0,0.0,,1.0,0.03125,"[1, 45, 789, 2027, 4096, 8191]",1.0
+mohito_official,fixed_team_dynamic_orders,cancellations,chord_mappo minus mohito_official,6,-5.565,-6.386666666666667,-4.71,-4.613042033742955,0.03125,0.03125,"[1, 45, 789, 2027, 4096, 8191]",0.125
+mohito_official,fixed_team_dynamic_orders,candidate_coalitions_per_step,chord_mappo minus mohito_official,6,3.1228515624999997,2.970787760416666,3.286050130208333,14.174109709248125,0.03125,0.03125,"[1, 45, 789, 2027, 4096, 8191]",0.125
+mohito_official,fixed_team_dynamic_orders,completion_ratio,chord_mappo minus mohito_official,6,0.24285593629800736,0.19671934580103603,0.288850459750767,3.6629977763078982,0.03125,0.03125,"[1, 45, 789, 2027, 4096, 8191]",0.125
+mohito_official,fixed_team_dynamic_orders,contention_per_delivery,chord_mappo minus mohito_official,6,-1.8317959918095976,-2.143942560311403,-1.574513749308086,-4.64443144242978,0.03125,0.03125,"[1, 45, 789, 2027, 4096, 8191]",0.125
+mohito_official,fixed_team_dynamic_orders,contentions,chord_mappo minus mohito_official,6,-84.235,-100.99166666666666,-69.69666666666666,-3.8756800617204608,0.03125,0.03125,"[1, 45, 789, 2027, 4096, 8191]",0.125
+mohito_official,fixed_team_dynamic_orders,deadline_miss_rate,chord_mappo minus mohito_official,6,-0.18382190638912554,-0.22120922060888146,-0.1462270125418236,-3.3536864522989136,0.03125,0.03125,"[1, 45, 789, 2027, 4096, 8191]",0.125
+mohito_official,fixed_team_dynamic_orders,deadline_misses,chord_mappo minus mohito_official,6,-10.83,-12.893333333333336,-8.74,-3.631611870324706,0.03125,0.03125,"[1, 45, 789, 2027, 4096, 8191]",0.125
+mohito_official,fixed_team_dynamic_orders,decoder_latency_ms_per_step,chord_mappo minus mohito_official,6,-172.35491208073915,-231.3909653847668,-113.25684310098524,-2.034150489808756,0.03125,0.03125,"[1, 45, 789, 2027, 4096, 8191]",0.125
+mohito_official,fixed_team_dynamic_orders,deliveries,chord_mappo minus mohito_official,6,17.336666666666662,14.016666666666666,20.64333333333333,3.6477551904581156,0.03125,0.03125,"[1, 45, 789, 2027, 4096, 8191]",0.125
+mohito_official,fixed_team_dynamic_orders,forced_failures,chord_mappo minus mohito_official,6,0.0,0.0,0.0,,1.0,0.03125,"[1, 45, 789, 2027, 4096, 8191]",1.0
+mohito_official,fixed_team_dynamic_orders,masked_coalitions_per_step,chord_mappo minus mohito_official,6,2.979069010416667,2.94978515625,3.0082161458333334,74.42454132119873,0.03125,0.03125,"[1, 45, 789, 2027, 4096, 8191]",0.125
+mohito_official,fixed_team_dynamic_orders,max_backlog,chord_mappo minus mohito_official,6,-2.205,-2.485000000000001,-1.9200000000000006,-5.635167318254364,0.03125,0.03125,"[1, 45, 789, 2027, 4096, 8191]",0.125
+mohito_official,fixed_team_dynamic_orders,mean_active_agents,chord_mappo minus mohito_official,6,0.0,0.0,0.0,,1.0,0.03125,"[1, 45, 789, 2027, 4096, 8191]",1.0
+mohito_official,fixed_team_dynamic_orders,mean_flow_time,chord_mappo minus mohito_official,6,-10.074189721783931,-11.234323990992705,-8.984990594965032,-6.159459270578081,0.03125,0.03125,"[1, 45, 789, 2027, 4096, 8191]",0.125
+mohito_official,fixed_team_dynamic_orders,orders_offered,chord_mappo minus mohito_official,6,0.0,0.0,0.0,,1.0,0.03125,"[1, 45, 789, 2027, 4096, 8191]",1.0
+mohito_official,fixed_team_dynamic_orders,repairs,chord_mappo minus mohito_official,6,0.0,0.0,0.0,,1.0,0.03125,"[1, 45, 789, 2027, 4096, 8191]",1.0
+mohito_official,fixed_team_dynamic_orders,reservation_rounds_per_step,chord_mappo minus mohito_official,6,1.0803255208333333,1.0748177083333335,1.0864843750000002,130.10479200570146,0.03125,0.03125,"[1, 45, 789, 2027, 4096, 8191]",0.125
+mohito_official,fixed_team_dynamic_orders,return,chord_mappo minus mohito_official,6,27.51265833333328,23.04329999999995,31.975533333333274,4.287650018548708,0.03125,0.03125,"[1, 45, 789, 2027, 4096, 8191]",0.125
+mohito_official,fixed_team_dynamic_orders,selected_coalitions_per_step,chord_mappo minus mohito_official,6,0.33428385416666667,0.3288802083333333,0.33945312499999997,44.83523211892939,0.03125,0.03125,"[1, 45, 789, 2027, 4096, 8191]",0.125
+mohito_official,fixed_team_dynamic_orders,service_level,chord_mappo minus mohito_official,6,0.20553354500422882,0.1572537425384123,0.25253648423361846,3.112835328786787,0.03125,0.03125,"[1, 45, 789, 2027, 4096, 8191]",0.125
+mohito_official,fixed_team_dynamic_orders,throughput_per_100_steps,chord_mappo minus mohito_official,6,6.745784695201036,5.453955901426724,8.027367055771721,3.6477551904581227,0.03125,0.03125,"[1, 45, 789, 2027, 4096, 8191]",0.125
+mohito_official,fixed_team_dynamic_orders,travel,chord_mappo minus mohito_official,6,184.31499999999997,94.01999999999991,271.4950000000001,1.5169861641114029,0.03125,0.03125,"[1, 45, 789, 2027, 4096, 8191]",0.125
+mohito_official,fixed_team_dynamic_orders,travel_per_delivery,chord_mappo minus mohito_official,6,-7.977017059276484,-9.476320170587996,-6.4982609595391,-3.7044154389961044,0.03125,0.03125,"[1, 45, 789, 2027, 4096, 8191]",0.125
+mohito_official,fixed_team_dynamic_orders,unserved_orders,chord_mappo minus mohito_official,6,-0.9416666666666668,-1.3716666666666668,-0.5399999999999999,-1.5968787955168589,0.03125,0.03125,"[1, 45, 789, 2027, 4096, 8191]",0.125
+mohito_official,fixed_team_dynamic_orders,utilization,chord_mappo minus mohito_official,6,-0.09949535905779627,-0.10697102522957318,-0.0927559674180344,-10.175969997156056,0.03125,0.03125,"[1, 45, 789, 2027, 4096, 8191]",0.125
+mohito_official,in_distribution,agent_joins,chord_mappo minus mohito_official,6,0.0,0.0,0.0,,1.0,0.03125,"[1, 45, 789, 2027, 4096, 8191]",1.0
+mohito_official,in_distribution,agent_leaves,chord_mappo minus mohito_official,6,-0.10166666666666664,-0.1233333333333333,-0.08166666666666662,-3.473542766613303,0.03125,0.03125,"[1, 45, 789, 2027, 4096, 8191]",0.125
+mohito_official,in_distribution,cancellations,chord_mappo minus mohito_official,6,-5.193333333333334,-5.8,-4.568291666666666,-5.807242734477784,0.03125,0.03125,"[1, 45, 789, 2027, 4096, 8191]",0.125
+mohito_official,in_distribution,candidate_coalitions_per_step,chord_mappo minus mohito_official,6,3.1523958333333333,3.0028124999999997,3.3146223958333327,14.35564687988194,0.03125,0.03125,"[1, 45, 789, 2027, 4096, 8191]",0.125
+mohito_official,in_distribution,completion_ratio,chord_mappo minus mohito_official,6,0.21461661611065433,0.18166959368756266,0.24694414235281625,4.7410774461154634,0.03125,0.03125,"[1, 45, 789, 2027, 4096, 8191]",0.125
+mohito_official,in_distribution,contention_per_delivery,chord_mappo minus mohito_official,6,-2.056055175273623,-2.411381308309045,-1.7520618237509442,-4.429512771103437,0.03125,0.03125,"[1, 45, 789, 2027, 4096, 8191]",0.125
+mohito_official,in_distribution,contentions,chord_mappo minus mohito_official,6,-101.01499999999999,-122.63666666666667,-82.74,-3.7838771299207408,0.03125,0.03125,"[1, 45, 789, 2027, 4096, 8191]",0.125
+mohito_official,in_distribution,deadline_miss_rate,chord_mappo minus mohito_official,6,-0.16342568407029845,-0.1905604518618406,-0.13631472828465238,-4.213322785830018,0.03125,0.03125,"[1, 45, 789, 2027, 4096, 8191]",0.125
+mohito_official,in_distribution,deadline_misses,chord_mappo minus mohito_official,6,-9.783333333333333,-11.296666666666667,-8.286666666666667,-4.584489406122381,0.03125,0.03125,"[1, 45, 789, 2027, 4096, 8191]",0.125
+mohito_official,in_distribution,decoder_latency_ms_per_step,chord_mappo minus mohito_official,6,-159.95252452217608,-229.87508009253884,-94.60027512716617,-1.6276643106550572,0.03125,0.03125,"[1, 45, 789, 2027, 4096, 8191]",0.125
+mohito_official,in_distribution,deliveries,chord_mappo minus mohito_official,6,15.430000000000001,13.116666666666669,17.653333333333336,4.843501458970134,0.03125,0.03125,"[1, 45, 789, 2027, 4096, 8191]",0.125
+mohito_official,in_distribution,forced_failures,chord_mappo minus mohito_official,6,0.0,0.0,0.0,,1.0,0.03125,"[1, 45, 789, 2027, 4096, 8191]",1.0
+mohito_official,in_distribution,masked_coalitions_per_step,chord_mappo minus mohito_official,6,3.010592447916667,2.982569173177083,3.038225260416666,78.32190679807715,0.03125,0.03125,"[1, 45, 789, 2027, 4096, 8191]",0.125
+mohito_official,in_distribution,max_backlog,chord_mappo minus mohito_official,6,-2.5250000000000004,-2.7149999999999994,-2.340000000000001,-9.683645043101464,0.03125,0.03125,"[1, 45, 789, 2027, 4096, 8191]",0.125
+mohito_official,in_distribution,mean_active_agents,chord_mappo minus mohito_official,6,0.08987678339818277,0.07361867704279963,0.1066926070038902,4.021173232023704,0.03125,0.03125,"[1, 45, 789, 2027, 4096, 8191]",0.125
+mohito_official,in_distribution,mean_flow_time,chord_mappo minus mohito_official,6,-8.924992801915655,-9.878158587445826,-8.028176426972912,-6.8037619105840985,0.03125,0.03125,"[1, 45, 789, 2027, 4096, 8191]",0.125
+mohito_official,in_distribution,orders_offered,chord_mappo minus mohito_official,6,0.0,0.0,0.0,,1.0,0.03125,"[1, 45, 789, 2027, 4096, 8191]",1.0
+mohito_official,in_distribution,repairs,chord_mappo minus mohito_official,6,0.0,0.0,0.0,,1.0,0.03125,"[1, 45, 789, 2027, 4096, 8191]",1.0
+mohito_official,in_distribution,reservation_rounds_per_step,chord_mappo minus mohito_official,6,1.07900390625,1.07337890625,1.0854622395833333,125.4445126757897,0.03125,0.03125,"[1, 45, 789, 2027, 4096, 8191]",0.125
+mohito_official,in_distribution,return,chord_mappo minus mohito_official,6,25.196014999999974,22.16678166666664,28.14495999999997,6.0290883525732655,0.03125,0.03125,"[1, 45, 789, 2027, 4096, 8191]",0.125
+mohito_official,in_distribution,selected_coalitions_per_step,chord_mappo minus mohito_official,6,0.3358463541666667,0.33071614583333336,0.34062499999999996,48.80890295998607,0.03125,0.03125,"[1, 45, 789, 2027, 4096, 8191]",0.125
+mohito_official,in_distribution,service_level,chord_mappo minus mohito_official,6,0.17619688269443887,0.14609988085642917,0.20602979334254937,4.144493017455481,0.03125,0.03125,"[1, 45, 789, 2027, 4096, 8191]",0.125
+mohito_official,in_distribution,throughput_per_100_steps,chord_mappo minus mohito_official,6,6.0038910505836585,5.103761348897536,6.85179961089494,4.843501458970131,0.03125,0.03125,"[1, 45, 789, 2027, 4096, 8191]",0.125
+mohito_official,in_distribution,travel,chord_mappo minus mohito_official,6,140.07666666666668,77.30166666666658,200.32666666666668,1.6580324014209622,0.03125,0.03125,"[1, 45, 789, 2027, 4096, 8191]",0.125
+mohito_official,in_distribution,travel_per_delivery,chord_mappo minus mohito_official,6,-6.7476036778826165,-7.487903678785748,-5.983049341414746,-6.568938957994045,0.03125,0.03125,"[1, 45, 789, 2027, 4096, 8191]",0.125
+mohito_official,in_distribution,unserved_orders,chord_mappo minus mohito_official,6,-0.4533333333333333,-0.6483333333333332,-0.2799999999999998,-1.7685320544750176,0.03125,0.03125,"[1, 45, 789, 2027, 4096, 8191]",0.125
+mohito_official,in_distribution,utilization,chord_mappo minus mohito_official,6,-0.09790967187881834,-0.10454844537603551,-0.0916606349025239,-11.04310795589251,0.03125,0.03125,"[1, 45, 789, 2027, 4096, 8191]",0.125
+mohito_official,robot_breakdown,agent_joins,chord_mappo minus mohito_official,6,0.0,0.0,0.0,,1.0,0.03125,"[1, 45, 789, 2027, 4096, 8191]",1.0
+mohito_official,robot_breakdown,agent_leaves,chord_mappo minus mohito_official,6,0.0,0.0,0.0,,1.0,0.03125,"[1, 45, 789, 2027, 4096, 8191]",1.0
+mohito_official,robot_breakdown,cancellations,chord_mappo minus mohito_official,6,-5.693333333333334,-6.386666666666667,-5.0216666666666665,-5.39303290294482,0.03125,0.03125,"[1, 45, 789, 2027, 4096, 8191]",0.125
+mohito_official,robot_breakdown,candidate_coalitions_per_step,chord_mappo minus mohito_official,6,3.334381510416667,3.1427343750000003,3.5474348958333333,11.829984368854918,0.03125,0.03125,"[1, 45, 789, 2027, 4096, 8191]",0.125
+mohito_official,robot_breakdown,completion_ratio,chord_mappo minus mohito_official,6,0.23551286776533073,0.194922621134462,0.2732620015726167,4.146063024208641,0.03125,0.03125,"[1, 45, 789, 2027, 4096, 8191]",0.125
+mohito_official,robot_breakdown,contention_per_delivery,chord_mappo minus mohito_official,6,-2.248179088160034,-2.6795280112517452,-1.8830977764503045,-4.066873681121867,0.03125,0.03125,"[1, 45, 789, 2027, 4096, 8191]",0.125
+mohito_official,robot_breakdown,contentions,chord_mappo minus mohito_official,6,-103.77500000000002,-127.76666666666665,-83.035,-3.3543675396044743,0.03125,0.03125,"[1, 45, 789, 2027, 4096, 8191]",0.125
+mohito_official,robot_breakdown,deadline_miss_rate,chord_mappo minus mohito_official,6,-0.18091311499635607,-0.21563302627476857,-0.14501768943656604,-3.635722964892912,0.03125,0.03125,"[1, 45, 789, 2027, 4096, 8191]",0.125
+mohito_official,robot_breakdown,deadline_misses,chord_mappo minus mohito_official,6,-10.691666666666668,-12.631666666666666,-8.733333333333334,-3.9225249459335014,0.03125,0.03125,"[1, 45, 789, 2027, 4096, 8191]",0.125
+mohito_official,robot_breakdown,decoder_latency_ms_per_step,chord_mappo minus mohito_official,6,-187.16331341953938,-252.4384454025816,-121.88818143649722,-1.9909942322700798,0.03125,0.03125,"[1, 45, 789, 2027, 4096, 8191]",0.125
+mohito_official,robot_breakdown,deliveries,chord_mappo minus mohito_official,6,16.814999999999998,13.963333333333333,19.49333333333333,4.202328015198142,0.03125,0.03125,"[1, 45, 789, 2027, 4096, 8191]",0.125
+mohito_official,robot_breakdown,forced_failures,chord_mappo minus mohito_official,6,0.0,0.0,0.0,,1.0,0.03125,"[1, 45, 789, 2027, 4096, 8191]",1.0
+mohito_official,robot_breakdown,masked_coalitions_per_step,chord_mappo minus mohito_official,6,3.1586197916666663,3.1253906249999996,3.1929557291666666,67.2875808124564,0.03125,0.03125,"[1, 45, 789, 2027, 4096, 8191]",0.125
+mohito_official,robot_breakdown,max_backlog,chord_mappo minus mohito_official,6,-2.2916666666666665,-2.508333333333334,-2.081666666666667,-7.811945194048229,0.03125,0.03125,"[1, 45, 789, 2027, 4096, 8191]",0.125
+mohito_official,robot_breakdown,mean_active_agents,chord_mappo minus mohito_official,6,0.0,0.0,0.0,,1.0,0.03125,"[1, 45, 789, 2027, 4096, 8191]",1.0
+mohito_official,robot_breakdown,mean_flow_time,chord_mappo minus mohito_official,6,-9.791000106766747,-10.862868324293075,-8.76288929627246,-6.580833469780225,0.03125,0.03125,"[1, 45, 789, 2027, 4096, 8191]",0.125
+mohito_official,robot_breakdown,orders_offered,chord_mappo minus mohito_official,6,0.0,0.0,0.0,,1.0,0.03125,"[1, 45, 789, 2027, 4096, 8191]",1.0
+mohito_official,robot_breakdown,repairs,chord_mappo minus mohito_official,6,0.0,0.0,0.0,,1.0,0.03125,"[1, 45, 789, 2027, 4096, 8191]",1.0
+mohito_official,robot_breakdown,reservation_rounds_per_step,chord_mappo minus mohito_official,6,1.0874218750000002,1.079069010416667,1.0965755208333334,85.61187039639911,0.03125,0.03125,"[1, 45, 789, 2027, 4096, 8191]",0.125
+mohito_official,robot_breakdown,return,chord_mappo minus mohito_official,6,27.01929166666665,23.26241666666665,30.555575,5.135205981147408,0.03125,0.03125,"[1, 45, 789, 2027, 4096, 8191]",0.125
+mohito_official,robot_breakdown,selected_coalitions_per_step,chord_mappo minus mohito_official,6,0.34343098958333335,0.3384375,0.34815104166666666,50.04758520006941,0.03125,0.03125,"[1, 45, 789, 2027, 4096, 8191]",0.125
+mohito_official,robot_breakdown,service_level,chord_mappo minus mohito_official,6,0.19350028250942422,0.15388398842241816,0.2311306054737142,3.4856712287209892,0.03125,0.03125,"[1, 45, 789, 2027, 4096, 8191]",0.125
+mohito_official,robot_breakdown,throughput_per_100_steps,chord_mappo minus mohito_official,6,6.542801556420232,5.431906614785992,7.571044098573272,4.202328015198145,0.03125,0.03125,"[1, 45, 789, 2027, 4096, 8191]",0.125
+mohito_official,robot_breakdown,travel,chord_mappo minus mohito_official,6,156.1283333333333,86.3666666666666,225.89,1.6127752721353892,0.03125,0.03125,"[1, 45, 789, 2027, 4096, 8191]",0.125
+mohito_official,robot_breakdown,travel_per_delivery,chord_mappo minus mohito_official,6,-7.4270531009271705,-8.659637726082087,-6.3182905781576535,-4.513007073281061,0.03125,0.03125,"[1, 45, 789, 2027, 4096, 8191]",0.125
+mohito_official,robot_breakdown,unserved_orders,chord_mappo minus mohito_official,6,-0.43,-0.6266666666666667,-0.24333333333333348,-1.5614184020179658,0.03125,0.03125,"[1, 45, 789, 2027, 4096, 8191]",0.125
+mohito_official,robot_breakdown,utilization,chord_mappo minus mohito_official,6,-0.09539328252377526,-0.10249670265371451,-0.0887063418178889,-10.01014686904645,0.03125,0.03125,"[1, 45, 789, 2027, 4096, 8191]",0.125
+mohito_official,unseen_large,agent_joins,chord_mappo minus mohito_official,6,0.0,0.0,0.0,,1.0,0.03125,"[1, 45, 789, 2027, 4096, 8191]",1.0
+mohito_official,unseen_large,agent_leaves,chord_mappo minus mohito_official,6,0.0,0.0,0.0,,1.0,0.03125,"[1, 45, 789, 2027, 4096, 8191]",1.0
+mohito_official,unseen_large,cancellations,chord_mappo minus mohito_official,6,-9.208333333333334,-9.781666666666666,-8.711666666666666,-12.517324190306793,0.03125,0.03125,"[1, 45, 789, 2027, 4096, 8191]",0.125
+mohito_official,unseen_large,candidate_coalitions_per_step,chord_mappo minus mohito_official,6,7.644680989583333,7.384459635416667,7.894700520833332,22.20575744586777,0.03125,0.03125,"[1, 45, 789, 2027, 4096, 8191]",0.125
+mohito_official,unseen_large,completion_ratio,chord_mappo minus mohito_official,6,0.3023374336178569,0.2758482759761172,0.33130164663559336,7.825313029871877,0.03125,0.03125,"[1, 45, 789, 2027, 4096, 8191]",0.125
+mohito_official,unseen_large,contention_per_delivery,chord_mappo minus mohito_official,6,-5.027081461844874,-5.729818883373227,-4.340425892153334,-5.1923688996536415,0.03125,0.03125,"[1, 45, 789, 2027, 4096, 8191]",0.125
+mohito_official,unseen_large,contentions,chord_mappo minus mohito_official,6,-269.17833333333334,-318.15500000000003,-222.73166666666665,-4.023538785494468,0.03125,0.03125,"[1, 45, 789, 2027, 4096, 8191]",0.125
+mohito_official,unseen_large,deadline_miss_rate,chord_mappo minus mohito_official,6,-0.24443757951092546,-0.2738923488254648,-0.2173795888591233,-6.251409899434107,0.03125,0.03125,"[1, 45, 789, 2027, 4096, 8191]",0.125
+mohito_official,unseen_large,deadline_misses,chord_mappo minus mohito_official,6,-18.883333333333336,-20.98333333333333,-16.965,-6.778919626854282,0.03125,0.03125,"[1, 45, 789, 2027, 4096, 8191]",0.125
+mohito_official,unseen_large,decoder_latency_ms_per_step,chord_mappo minus mohito_official,6,-290.81255049228486,-402.5251958886973,-186.27525055855972,-1.8028005766296065,0.03125,0.03125,"[1, 45, 789, 2027, 4096, 8191]",0.125
+mohito_official,unseen_large,deliveries,chord_mappo minus mohito_official,6,28.208333333333332,25.78333333333333,30.97666666666667,7.945531295645518,0.03125,0.03125,"[1, 45, 789, 2027, 4096, 8191]",0.125
+mohito_official,unseen_large,forced_failures,chord_mappo minus mohito_official,6,0.0,0.0,0.0,,1.0,0.03125,"[1, 45, 789, 2027, 4096, 8191]",1.0
+mohito_official,unseen_large,masked_coalitions_per_step,chord_mappo minus mohito_official,6,7.479173177083333,7.3388932291666675,7.61080078125,39.55424941484817,0.03125,0.03125,"[1, 45, 789, 2027, 4096, 8191]",0.125
+mohito_official,unseen_large,max_backlog,chord_mappo minus mohito_official,6,-0.7833333333333327,-0.8999999999999986,-0.6733333333333332,-5.024396505917347,0.03125,0.03125,"[1, 45, 789, 2027, 4096, 8191]",0.125
+mohito_official,unseen_large,mean_active_agents,chord_mappo minus mohito_official,6,0.0,0.0,0.0,,1.0,0.03125,"[1, 45, 789, 2027, 4096, 8191]",1.0
+mohito_official,unseen_large,mean_flow_time,chord_mappo minus mohito_official,6,-9.68509611243582,-10.005549163935498,-9.32968433669363,-20.755436275575867,0.03125,0.03125,"[1, 45, 789, 2027, 4096, 8191]",0.125
+mohito_official,unseen_large,orders_offered,chord_mappo minus mohito_official,6,0.0,0.0,0.0,,1.0,0.03125,"[1, 45, 789, 2027, 4096, 8191]",1.0
+mohito_official,unseen_large,repairs,chord_mappo minus mohito_official,6,0.0,0.0,0.0,,1.0,0.03125,"[1, 45, 789, 2027, 4096, 8191]",1.0
+mohito_official,unseen_large,reservation_rounds_per_step,chord_mappo minus mohito_official,6,1.1630013020833334,1.1576692708333336,1.1684150390624999,148.49161072572093,0.03125,0.03125,"[1, 45, 789, 2027, 4096, 8191]",0.125
+mohito_official,unseen_large,return,chord_mappo minus mohito_official,6,48.22014999999987,45.3071583333332,51.825683333333195,10.72131187672068,0.03125,0.03125,"[1, 45, 789, 2027, 4096, 8191]",0.125
+mohito_official,unseen_large,selected_coalitions_per_step,chord_mappo minus mohito_official,6,0.44256510416666667,0.43568994140624995,0.44886718750000004,47.71908283448051,0.03125,0.03125,"[1, 45, 789, 2027, 4096, 8191]",0.125
+mohito_official,unseen_large,service_level,chord_mappo minus mohito_official,6,0.25087336320497333,0.22331685614136912,0.2815031351091444,6.237269360656545,0.03125,0.03125,"[1, 45, 789, 2027, 4096, 8191]",0.125
+mohito_official,unseen_large,throughput_per_100_steps,chord_mappo minus mohito_official,6,10.976005188067447,10.040856031128408,12.022049286640728,7.945531295645541,0.03125,0.03125,"[1, 45, 789, 2027, 4096, 8191]",0.125
+mohito_official,unseen_large,travel,chord_mappo minus mohito_official,6,278.165,213.45166666666674,348.6700000000001,2.962836004727549,0.03125,0.03125,"[1, 45, 789, 2027, 4096, 8191]",0.125
+mohito_official,unseen_large,travel_per_delivery,chord_mappo minus mohito_official,6,-7.701642906422798,-8.321922023074743,-7.194475953788803,-9.74940793984213,0.03125,0.03125,"[1, 45, 789, 2027, 4096, 8191]",0.125
+mohito_official,unseen_large,unserved_orders,chord_mappo minus mohito_official,6,-0.1166666666666667,-0.18666666666666684,-0.05666666666666664,-1.2831622564368415,0.03125,0.03125,"[1, 45, 789, 2027, 4096, 8191]",0.125
+mohito_official,unseen_large,utilization,chord_mappo minus mohito_official,6,-0.09318210096289077,-0.10021020075744617,-0.08690656388024161,-9.934368995195547,0.03125,0.03125,"[1, 45, 789, 2027, 4096, 8191]",0.125
+mohito_official,unseen_small,agent_joins,chord_mappo minus mohito_official,6,0.0,0.0,0.0,,1.0,0.03125,"[1, 45, 789, 2027, 4096, 8191]",1.0
+mohito_official,unseen_small,agent_leaves,chord_mappo minus mohito_official,6,0.0,0.0,0.0,,1.0,0.03125,"[1, 45, 789, 2027, 4096, 8191]",1.0
+mohito_official,unseen_small,cancellations,chord_mappo minus mohito_official,6,-5.02,-5.526666666666667,-4.501666666666666,-6.729198336844776,0.03125,0.03125,"[1, 45, 789, 2027, 4096, 8191]",0.125
+mohito_official,unseen_small,candidate_coalitions_per_step,chord_mappo minus mohito_official,6,1.8435872395833333,1.6428645833333333,2.0609375,6.190611355834985,0.03125,0.03125,"[1, 45, 789, 2027, 4096, 8191]",0.125
+mohito_official,unseen_small,completion_ratio,chord_mappo minus mohito_official,6,0.43196149934960015,0.3813325073067007,0.4777186961528321,6.470385377222639,0.03125,0.03125,"[1, 45, 789, 2027, 4096, 8191]",0.125
+mohito_official,unseen_small,contention_per_delivery,chord_mappo minus mohito_official,6,-0.14152967453799495,-0.2016231467334408,-0.0938771149874091,-1.8574761629544752,0.03125,0.03125,"[1, 45, 789, 2027, 4096, 8191]",0.125
+mohito_official,unseen_small,contentions,chord_mappo minus mohito_official,6,-0.4183333333333334,-0.5783333333333333,-0.25333333333333335,-1.8441729449010513,0.03125,0.03125,"[1, 45, 789, 2027, 4096, 8191]",0.125
+mohito_official,unseen_small,deadline_miss_rate,chord_mappo minus mohito_official,6,-0.3909648868006128,-0.4411482726956122,-0.33718929921323726,-5.344900724591706,0.03125,0.03125,"[1, 45, 789, 2027, 4096, 8191]",0.125
+mohito_official,unseen_small,deadline_misses,chord_mappo minus mohito_official,6,-15.093333333333334,-17.073333333333334,-13.078333333333333,-5.4859875545630565,0.03125,0.03125,"[1, 45, 789, 2027, 4096, 8191]",0.125
+mohito_official,unseen_small,decoder_latency_ms_per_step,chord_mappo minus mohito_official,6,-31.229755862048545,-50.51581404031955,-11.67000859907754,-1.1524005521992233,0.0625,0.03125,"[1, 45, 789, 2027, 4096, 8191]",0.25
+mohito_official,unseen_small,deliveries,chord_mappo minus mohito_official,6,23.675,21.006666666666664,26.12,6.563812698795648,0.03125,0.03125,"[1, 45, 789, 2027, 4096, 8191]",0.125
+mohito_official,unseen_small,forced_failures,chord_mappo minus mohito_official,6,0.0,0.0,0.0,,1.0,0.03125,"[1, 45, 789, 2027, 4096, 8191]",1.0
+mohito_official,unseen_small,masked_coalitions_per_step,chord_mappo minus mohito_official,6,1.5929361979166667,1.5162174479166666,1.6852669270833334,13.46150239325031,0.03125,0.03125,"[1, 45, 789, 2027, 4096, 8191]",0.125
+mohito_official,unseen_small,max_backlog,chord_mappo minus mohito_official,6,-3.810000000000001,-4.170000000000002,-3.4283333333333346,-7.24748597614243,0.03125,0.03125,"[1, 45, 789, 2027, 4096, 8191]",0.125
+mohito_official,unseen_small,mean_active_agents,chord_mappo minus mohito_official,6,0.0,0.0,0.0,,1.0,0.03125,"[1, 45, 789, 2027, 4096, 8191]",1.0
+mohito_official,unseen_small,mean_flow_time,chord_mappo minus mohito_official,6,-11.48340200198041,-17.497404177571394,-5.113488006166098,-1.3709995379461384,0.0625,0.03125,"[1, 45, 789, 2027, 4096, 8191]",0.1875
+mohito_official,unseen_small,orders_offered,chord_mappo minus mohito_official,6,0.0,0.0,0.0,,1.0,0.03125,"[1, 45, 789, 2027, 4096, 8191]",1.0
+mohito_official,unseen_small,repairs,chord_mappo minus mohito_official,6,0.0,0.0,0.0,,1.0,0.03125,"[1, 45, 789, 2027, 4096, 8191]",1.0
+mohito_official,unseen_small,reservation_rounds_per_step,chord_mappo minus mohito_official,6,1.0194856770833332,1.0161718750000002,1.02326171875,211.03955575923,0.03125,0.03125,"[1, 45, 789, 2027, 4096, 8191]",0.125
+mohito_official,unseen_small,return,chord_mappo minus mohito_official,6,37.76661666666655,33.95792499999988,41.22308333333322,7.530773670907694,0.03125,0.03125,"[1, 45, 789, 2027, 4096, 8191]",0.125
+mohito_official,unseen_small,selected_coalitions_per_step,chord_mappo minus mohito_official,6,0.25272786458333335,0.24082682291666668,0.26357421875,15.992126189977855,0.03125,0.03125,"[1, 45, 789, 2027, 4096, 8191]",0.125
+mohito_official,unseen_small,service_level,chord_mappo minus mohito_official,6,0.500941775270359,0.4386724145683692,0.5582423690520371,6.050489968031938,0.03125,0.03125,"[1, 45, 789, 2027, 4096, 8191]",0.125
+mohito_official,unseen_small,throughput_per_100_steps,chord_mappo minus mohito_official,6,9.212062256809338,8.14721141374838,10.177042801556416,6.563812698795653,0.03125,0.03125,"[1, 45, 789, 2027, 4096, 8191]",0.125
+mohito_official,unseen_small,travel,chord_mappo minus mohito_official,6,529.7383333333333,427.1933333333334,628.2193749999988,3.7570638655174236,0.03125,0.03125,"[1, 45, 789, 2027, 4096, 8191]",0.125
+mohito_official,unseen_small,travel_per_delivery,chord_mappo minus mohito_official,6,-65.02139912748693,-84.07080870848905,-45.41925899603749,-2.444172606332087,0.03125,0.03125,"[1, 45, 789, 2027, 4096, 8191]",0.125
+mohito_official,unseen_small,unserved_orders,chord_mappo minus mohito_official,6,-3.561666666666666,-3.861666666666667,-3.2983333333333333,-8.98606977999198,0.03125,0.03125,"[1, 45, 789, 2027, 4096, 8191]",0.125
+mohito_official,unseen_small,utilization,chord_mappo minus mohito_official,6,0.17035156250000003,0.034084635416666766,0.30789453124999994,0.9175015419974607,0.125,0.03125,"[1, 45, 789, 2027, 4096, 8191]",0.375
+plato_faithful,agv_heavy_ratio,agent_joins,chord_mappo minus plato_faithful,6,0.0,0.0,0.0,,1.0,0.03125,"[1, 45, 789, 2027, 4096, 8191]",1.0
+plato_faithful,agv_heavy_ratio,agent_leaves,chord_mappo minus plato_faithful,6,0.0,0.0,0.0,,1.0,0.03125,"[1, 45, 789, 2027, 4096, 8191]",1.0
+plato_faithful,agv_heavy_ratio,cancellations,chord_mappo minus plato_faithful,6,-0.6166666666666666,-1.64,0.30500000000000016,-0.4492647460306625,0.34375,0.03125,"[1, 45, 789, 2027, 4096, 8191]",0.34375
+plato_faithful,agv_heavy_ratio,candidate_coalitions_per_step,chord_mappo minus plato_faithful,3,2.9067578125,2.7150390624999994,3.2548828125,9.624972845526829,0.25,0.25,"[2027, 4096, 8191]",0.75
+plato_faithful,agv_heavy_ratio,completion_ratio,chord_mappo minus plato_faithful,6,0.02403803674232439,-0.016994712101198108,0.07115355043006814,0.38467446246369236,0.46875,0.03125,"[1, 45, 789, 2027, 4096, 8191]",0.46875
+plato_faithful,agv_heavy_ratio,contention_per_delivery,chord_mappo minus plato_faithful,6,-6.059623984261884,-7.457063586199454,-4.646575457794358,-3.1077686487437273,0.03125,0.03125,"[1, 45, 789, 2027, 4096, 8191]",0.125
+plato_faithful,agv_heavy_ratio,contentions,chord_mappo minus plato_faithful,6,-348.44,-442.01833333333326,-250.4281250000002,-2.692600979761707,0.03125,0.03125,"[1, 45, 789, 2027, 4096, 8191]",0.125
+plato_faithful,agv_heavy_ratio,deadline_miss_rate,chord_mappo minus plato_faithful,6,0.0007092695490897626,-0.021003030017113,0.017950986735058506,0.02604153883444491,0.96875,0.03125,"[1, 45, 789, 2027, 4096, 8191]",0.96875
+plato_faithful,agv_heavy_ratio,deadline_misses,chord_mappo minus plato_faithful,6,0.10166666666666672,-1.2666666666666664,1.1666666666666667,0.05964586648954482,0.96875,0.03125,"[1, 45, 789, 2027, 4096, 8191]",0.96875
+plato_faithful,agv_heavy_ratio,decoder_latency_ms_per_step,chord_mappo minus plato_faithful,3,20.373607200475686,20.239750660111326,20.498749906184624,157.0591648604074,0.25,0.25,"[2027, 4096, 8191]",0.75
+plato_faithful,agv_heavy_ratio,deliveries,chord_mappo minus plato_faithful,6,1.6083333333333343,-1.2566666666666677,5.060000000000003,0.37490657561978324,0.46875,0.03125,"[1, 45, 789, 2027, 4096, 8191]",0.46875
+plato_faithful,agv_heavy_ratio,forced_failures,chord_mappo minus plato_faithful,6,0.0,0.0,0.0,,1.0,0.03125,"[1, 45, 789, 2027, 4096, 8191]",1.0
+plato_faithful,agv_heavy_ratio,masked_coalitions_per_step,chord_mappo minus plato_faithful,3,2.7897135416666665,2.7144140625,2.9051562499999997,27.482188804412345,0.25,0.25,"[2027, 4096, 8191]",0.75
+plato_faithful,agv_heavy_ratio,max_backlog,chord_mappo minus plato_faithful,6,0.033333333333333805,-0.07499999999999929,0.11999999999999982,0.24191031241131195,0.59375,0.03125,"[1, 45, 789, 2027, 4096, 8191]",0.59375
+plato_faithful,agv_heavy_ratio,mean_active_agents,chord_mappo minus plato_faithful,6,0.0,0.0,0.0,,1.0,0.03125,"[1, 45, 789, 2027, 4096, 8191]",1.0
+plato_faithful,agv_heavy_ratio,mean_flow_time,chord_mappo minus plato_faithful,6,-1.305493107319684,-2.9860169419797487,0.36257508020554496,-0.5330729456544321,0.25,0.03125,"[1, 45, 789, 2027, 4096, 8191]",0.25
+plato_faithful,agv_heavy_ratio,orders_offered,chord_mappo minus plato_faithful,6,0.0,0.0,0.0,,1.0,0.03125,"[1, 45, 789, 2027, 4096, 8191]",1.0
+plato_faithful,agv_heavy_ratio,repairs,chord_mappo minus plato_faithful,6,0.0,0.0,0.0,,1.0,0.03125,"[1, 45, 789, 2027, 4096, 8191]",1.0
+plato_faithful,agv_heavy_ratio,reservation_rounds_per_step,chord_mappo minus plato_faithful,3,1.0904557291666668,1.0836328125,1.1008203125,119.50596898110417,0.25,0.25,"[2027, 4096, 8191]",0.75
+plato_faithful,agv_heavy_ratio,return,chord_mappo minus plato_faithful,6,8.91267499999993,6.72609166666662,11.561958333333232,2.6745667470483814,0.03125,0.03125,"[1, 45, 789, 2027, 4096, 8191]",0.125
+plato_faithful,agv_heavy_ratio,selected_coalitions_per_step,chord_mappo minus plato_faithful,3,0.38877604166666674,0.384921875,0.3913671875,114.2375905808728,0.25,0.25,"[2027, 4096, 8191]",0.75
+plato_faithful,agv_heavy_ratio,service_level,chord_mappo minus plato_faithful,6,0.017729262703835864,-0.013892084197444013,0.057682346720376455,0.35750246121803725,0.5,0.03125,"[1, 45, 789, 2027, 4096, 8191]",0.5
+plato_faithful,agv_heavy_ratio,throughput_per_100_steps,chord_mappo minus plato_faithful,6,0.6258106355382603,-0.48897535667963926,1.9092088197146555,0.37490657561978197,0.46875,0.03125,"[1, 45, 789, 2027, 4096, 8191]",0.46875
+plato_faithful,agv_heavy_ratio,travel,chord_mappo minus plato_faithful,6,128.54,48.55666666666665,231.26166666666666,1.0073283515432454,0.03125,0.03125,"[1, 45, 789, 2027, 4096, 8191]",0.125
+plato_faithful,agv_heavy_ratio,travel_per_delivery,chord_mappo minus plato_faithful,6,1.51481659851129,1.084010678437919,2.0356175213648355,2.318172459849509,0.03125,0.03125,"[1, 45, 789, 2027, 4096, 8191]",0.125
+plato_faithful,agv_heavy_ratio,unserved_orders,chord_mappo minus plato_faithful,6,-1.0933333333333335,-2.136666666666667,-0.2316666666666666,-0.8228540819723223,0.09375,0.03125,"[1, 45, 789, 2027, 4096, 8191]",0.28125
+plato_faithful,agv_heavy_ratio,utilization,chord_mappo minus plato_faithful,6,0.030933593750000033,0.02045963541666664,0.04204785156250009,2.0639637305442964,0.03125,0.03125,"[1, 45, 789, 2027, 4096, 8191]",0.125
+plato_faithful,fixed_team_dynamic_orders,agent_joins,chord_mappo minus plato_faithful,6,0.0,0.0,0.0,,1.0,0.03125,"[1, 45, 789, 2027, 4096, 8191]",1.0
+plato_faithful,fixed_team_dynamic_orders,agent_leaves,chord_mappo minus plato_faithful,6,0.0,0.0,0.0,,1.0,0.03125,"[1, 45, 789, 2027, 4096, 8191]",1.0
+plato_faithful,fixed_team_dynamic_orders,cancellations,chord_mappo minus plato_faithful,6,-1.0799999999999998,-1.9583333333333328,-0.27833333333333315,-0.9075950713612994,0.125,0.03125,"[1, 45, 789, 2027, 4096, 8191]",0.125
+plato_faithful,fixed_team_dynamic_orders,candidate_coalitions_per_step,chord_mappo minus plato_faithful,3,3.0849999999999995,2.931875,3.3594140624999995,12.952277349079171,0.25,0.25,"[2027, 4096, 8191]",0.75
+plato_faithful,fixed_team_dynamic_orders,completion_ratio,chord_mappo minus plato_faithful,6,0.04120040131916699,-0.0004975949529769097,0.08900890094845389,0.6771256929158316,0.1875,0.03125,"[1, 45, 789, 2027, 4096, 8191]",0.28125
+plato_faithful,fixed_team_dynamic_orders,contention_per_delivery,chord_mappo minus plato_faithful,6,-4.250535545253788,-5.335836938476369,-3.2271620722289502,-2.9461874305733384,0.03125,0.03125,"[1, 45, 789, 2027, 4096, 8191]",0.125
+plato_faithful,fixed_team_dynamic_orders,contentions,chord_mappo minus plato_faithful,6,-245.1866666666667,-305.975,-172.31166666666664,-2.582567464708508,0.03125,0.03125,"[1, 45, 789, 2027, 4096, 8191]",0.125
+plato_faithful,fixed_team_dynamic_orders,deadline_miss_rate,chord_mappo minus plato_faithful,6,-0.01289503146538891,-0.034614080165136375,0.007041978748244321,-0.44092435877873176,0.4375,0.03125,"[1, 45, 789, 2027, 4096, 8191]",0.875
+plato_faithful,fixed_team_dynamic_orders,deadline_misses,chord_mappo minus plato_faithful,6,-0.7949999999999999,-2.1733333333333333,0.43345833333333145,-0.4287281330921282,0.4375,0.03125,"[1, 45, 789, 2027, 4096, 8191]",0.875
+plato_faithful,fixed_team_dynamic_orders,decoder_latency_ms_per_step,chord_mappo minus plato_faithful,3,20.071123717435977,19.98078297657074,20.245486320339978,132.89011325383703,0.25,0.25,"[2027, 4096, 8191]",0.75
+plato_faithful,fixed_team_dynamic_orders,deliveries,chord_mappo minus plato_faithful,6,2.8416666666666663,-0.0500000000000019,6.093333333333334,0.6737558251122725,0.1875,0.03125,"[1, 45, 789, 2027, 4096, 8191]",0.28125
+plato_faithful,fixed_team_dynamic_orders,forced_failures,chord_mappo minus plato_faithful,6,0.0,0.0,0.0,,1.0,0.03125,"[1, 45, 789, 2027, 4096, 8191]",1.0
+plato_faithful,fixed_team_dynamic_orders,masked_coalitions_per_step,chord_mappo minus plato_faithful,3,2.9676953125,2.931875,3.0075,78.15974400987291,0.25,0.25,"[2027, 4096, 8191]",0.75
+plato_faithful,fixed_team_dynamic_orders,max_backlog,chord_mappo minus plato_faithful,6,-0.09500000000000004,-0.19000000000000009,-0.029999999999998767,-0.8335257668501139,0.03125,0.03125,"[1, 45, 789, 2027, 4096, 8191]",0.125
+plato_faithful,fixed_team_dynamic_orders,mean_active_agents,chord_mappo minus plato_faithful,6,0.0,0.0,0.0,,1.0,0.03125,"[1, 45, 789, 2027, 4096, 8191]",1.0
+plato_faithful,fixed_team_dynamic_orders,mean_flow_time,chord_mappo minus plato_faithful,6,-2.264030161055876,-3.7482176470728454,-0.6460778070980145,-1.0053519550744583,0.09375,0.03125,"[1, 45, 789, 2027, 4096, 8191]",0.125
+plato_faithful,fixed_team_dynamic_orders,orders_offered,chord_mappo minus plato_faithful,6,0.0,0.0,0.0,,1.0,0.03125,"[1, 45, 789, 2027, 4096, 8191]",1.0
+plato_faithful,fixed_team_dynamic_orders,repairs,chord_mappo minus plato_faithful,6,0.0,0.0,0.0,,1.0,0.03125,"[1, 45, 789, 2027, 4096, 8191]",1.0
+plato_faithful,fixed_team_dynamic_orders,reservation_rounds_per_step,chord_mappo minus plato_faithful,3,1.0801822916666668,1.0754296875,1.0890625,140.34114485844083,0.25,0.25,"[2027, 4096, 8191]",0.75
+plato_faithful,fixed_team_dynamic_orders,return,chord_mappo minus plato_faithful,6,8.566649999999973,6.001958333333306,11.626641666666634,2.21718296423974,0.03125,0.03125,"[1, 45, 789, 2027, 4096, 8191]",0.125
+plato_faithful,fixed_team_dynamic_orders,selected_coalitions_per_step,chord_mappo minus plato_faithful,3,0.33569010416666667,0.325859375,0.34191406250000006,38.97190849541139,0.25,0.25,"[2027, 4096, 8191]",0.75
+plato_faithful,fixed_team_dynamic_orders,service_level,chord_mappo minus plato_faithful,6,0.02944293835262383,-0.00343859874374521,0.0697900180565474,0.5843288591228859,0.28125,0.03125,"[1, 45, 789, 2027, 4096, 8191]",0.5625
+plato_faithful,fixed_team_dynamic_orders,throughput_per_100_steps,chord_mappo minus plato_faithful,6,1.1057068741893623,-0.0194552529182855,2.3988326848248995,0.6737558251122733,0.1875,0.03125,"[1, 45, 789, 2027, 4096, 8191]",0.28125
+plato_faithful,fixed_team_dynamic_orders,travel,chord_mappo minus plato_faithful,6,161.02833333333328,93.79833333333322,249.11499999999998,1.4558393649317434,0.03125,0.03125,"[1, 45, 789, 2027, 4096, 8191]",0.125
+plato_faithful,fixed_team_dynamic_orders,travel_per_delivery,chord_mappo minus plato_faithful,6,1.5023656907981362,0.9059385417730557,2.0441780757939942,1.8592708345961377,0.03125,0.03125,"[1, 45, 789, 2027, 4096, 8191]",0.125
+plato_faithful,fixed_team_dynamic_orders,unserved_orders,chord_mappo minus plato_faithful,6,-0.9666666666666668,-1.9699999999999995,-0.10166666666666695,-0.7307758583705856,0.15625,0.03125,"[1, 45, 789, 2027, 4096, 8191]",0.46875
+plato_faithful,fixed_team_dynamic_orders,utilization,chord_mappo minus plato_faithful,6,-0.00016875938857818795,-0.0190567712101218,0.01810479918915775,-0.006538512674977174,1.0,0.03125,"[1, 45, 789, 2027, 4096, 8191]",1.0
+plato_faithful,in_distribution,agent_joins,chord_mappo minus plato_faithful,6,0.0,0.0,0.0,,1.0,0.03125,"[1, 45, 789, 2027, 4096, 8191]",1.0
+plato_faithful,in_distribution,agent_leaves,chord_mappo minus plato_faithful,6,-0.05166666666666667,-0.09499999999999997,0.006666666666666672,-0.726571369333545,0.125,0.03125,"[1, 45, 789, 2027, 4096, 8191]",0.375
+plato_faithful,in_distribution,cancellations,chord_mappo minus plato_faithful,6,-1.0649999999999997,-2.033333333333333,-0.19983333333333586,-0.8277604862515786,0.1875,0.03125,"[1, 45, 789, 2027, 4096, 8191]",0.1875
+plato_faithful,in_distribution,candidate_coalitions_per_step,chord_mappo minus plato_faithful,3,3.1273567708333334,2.99234375,3.390859375,13.703058989982043,0.25,0.25,"[2027, 4096, 8191]",0.75
+plato_faithful,in_distribution,completion_ratio,chord_mappo minus plato_faithful,6,0.040002677649871976,-0.0023935922737042445,0.08865350950722702,0.6458288483780198,0.21875,0.03125,"[1, 45, 789, 2027, 4096, 8191]",0.375
+plato_faithful,in_distribution,contention_per_delivery,chord_mappo minus plato_faithful,6,-4.494745772355146,-5.601208420280229,-3.351475182705689,-2.949345252761284,0.03125,0.03125,"[1, 45, 789, 2027, 4096, 8191]",0.125
+plato_faithful,in_distribution,contentions,chord_mappo minus plato_faithful,6,-267.1683333333333,-334.36999999999995,-185.26166666666666,-2.593316283987874,0.03125,0.03125,"[1, 45, 789, 2027, 4096, 8191]",0.125
+plato_faithful,in_distribution,deadline_miss_rate,chord_mappo minus plato_faithful,6,-0.011168224686799002,-0.034014587917416586,0.008649208003312177,-0.37432467964241445,0.5,0.03125,"[1, 45, 789, 2027, 4096, 8191]",1.0
+plato_faithful,in_distribution,deadline_misses,chord_mappo minus plato_faithful,6,-0.6699999999999999,-2.163625,0.62,-0.35153292952376225,0.5,0.03125,"[1, 45, 789, 2027, 4096, 8191]",1.0
+plato_faithful,in_distribution,decoder_latency_ms_per_step,chord_mappo minus plato_faithful,3,20.06894986977836,19.983976894542934,20.20941094526094,163.7841025917975,0.25,0.25,"[2027, 4096, 8191]",0.75
+plato_faithful,in_distribution,deliveries,chord_mappo minus plato_faithful,6,2.8116666666666674,-0.18166666666666487,6.258333333333333,0.6419662138482324,0.21875,0.03125,"[1, 45, 789, 2027, 4096, 8191]",0.375
+plato_faithful,in_distribution,forced_failures,chord_mappo minus plato_faithful,6,0.0,0.0,0.0,,1.0,0.03125,"[1, 45, 789, 2027, 4096, 8191]",1.0
+plato_faithful,in_distribution,masked_coalitions_per_step,chord_mappo minus plato_faithful,3,3.0084635416666665,2.99234375,3.0341796875,133.6594782397777,0.25,0.25,"[2027, 4096, 8191]",0.75
+plato_faithful,in_distribution,max_backlog,chord_mappo minus plato_faithful,6,-0.09499999999999946,-0.17837499999999942,-0.01833333333333324,-0.8675889534567207,0.09375,0.03125,"[1, 45, 789, 2027, 4096, 8191]",0.125
+plato_faithful,in_distribution,mean_active_agents,chord_mappo minus plato_faithful,6,0.04217250324254174,-0.008588683527886656,0.08050583657587573,0.6670135168430885,0.09375,0.03125,"[1, 45, 789, 2027, 4096, 8191]",0.28125
+plato_faithful,in_distribution,mean_flow_time,chord_mappo minus plato_faithful,6,-2.3724838650601465,-3.7940181702452027,-0.8633420832940507,-1.1187256360528548,0.03125,0.03125,"[1, 45, 789, 2027, 4096, 8191]",0.125
+plato_faithful,in_distribution,orders_offered,chord_mappo minus plato_faithful,6,0.0,0.0,0.0,,1.0,0.03125,"[1, 45, 789, 2027, 4096, 8191]",1.0
+plato_faithful,in_distribution,repairs,chord_mappo minus plato_faithful,6,0.0,0.0,0.0,,1.0,0.03125,"[1, 45, 789, 2027, 4096, 8191]",1.0
+plato_faithful,in_distribution,reservation_rounds_per_step,chord_mappo minus plato_faithful,3,1.0784505208333333,1.0730078125,1.0883984375,124.99583770526024,0.25,0.25,"[2027, 4096, 8191]",0.75
+plato_faithful,in_distribution,return,chord_mappo minus plato_faithful,6,8.9675433333333,6.3222383333333125,12.022881666666612,2.2851676713551656,0.03125,0.03125,"[1, 45, 789, 2027, 4096, 8191]",0.125
+plato_faithful,in_distribution,selected_coalitions_per_step,chord_mappo minus plato_faithful,3,0.3360026041666666,0.3273828125,0.3413671875,44.56802165641163,0.25,0.25,"[2027, 4096, 8191]",0.75
+plato_faithful,in_distribution,service_level,chord_mappo minus plato_faithful,6,0.028710247338405975,-0.005414844618201298,0.06846607722668357,0.5674396507221265,0.28125,0.03125,"[1, 45, 789, 2027, 4096, 8191]",0.5625
+plato_faithful,in_distribution,throughput_per_100_steps,chord_mappo minus plato_faithful,6,1.0940337224383907,-0.0706874189364477,2.4098573281452667,0.6419662138482309,0.21875,0.03125,"[1, 45, 789, 2027, 4096, 8191]",0.375
+plato_faithful,in_distribution,travel,chord_mappo minus plato_faithful,6,161.1016666666667,87.48666666666664,254.2700000000001,1.369078402356493,0.03125,0.03125,"[1, 45, 789, 2027, 4096, 8191]",0.125
+plato_faithful,in_distribution,travel_per_delivery,chord_mappo minus plato_faithful,6,1.5005320392124541,0.9057333792399748,2.0959128047039957,1.7846603273926964,0.03125,0.03125,"[1, 45, 789, 2027, 4096, 8191]",0.125
+plato_faithful,in_distribution,unserved_orders,chord_mappo minus plato_faithful,6,-1.0766666666666667,-2.145,-0.18833333333333338,-0.8169547973607029,0.125,0.03125,"[1, 45, 789, 2027, 4096, 8191]",0.375
+plato_faithful,in_distribution,utilization,chord_mappo minus plato_faithful,6,-0.005019471425523651,-0.025614768408604854,0.013947105091812077,-0.18430531071920156,0.6875,0.03125,"[1, 45, 789, 2027, 4096, 8191]",0.6875
+plato_faithful,robot_breakdown,agent_joins,chord_mappo minus plato_faithful,6,0.0,0.0,0.0,,1.0,0.03125,"[1, 45, 789, 2027, 4096, 8191]",1.0
+plato_faithful,robot_breakdown,agent_leaves,chord_mappo minus plato_faithful,6,0.0,0.0,0.0,,1.0,0.03125,"[1, 45, 789, 2027, 4096, 8191]",1.0
+plato_faithful,robot_breakdown,cancellations,chord_mappo minus plato_faithful,6,-1.115,-1.955,-0.29833333333333306,-0.9405248128438672,0.09375,0.03125,"[1, 45, 789, 2027, 4096, 8191]",0.125
+plato_faithful,robot_breakdown,candidate_coalitions_per_step,chord_mappo minus plato_faithful,3,3.288515625,3.1076171874999994,3.621171875,11.400367642942165,0.25,0.25,"[2027, 4096, 8191]",0.75
+plato_faithful,robot_breakdown,completion_ratio,chord_mappo minus plato_faithful,6,0.03974856250907377,-0.0006723754614823737,0.08421171097818077,0.682395152801123,0.21875,0.03125,"[1, 45, 789, 2027, 4096, 8191]",0.28125
+plato_faithful,robot_breakdown,contention_per_delivery,chord_mappo minus plato_faithful,6,-4.91661518665302,-6.115188226194792,-3.701203896762941,-3.002880574235435,0.03125,0.03125,"[1, 45, 789, 2027, 4096, 8191]",0.125
+plato_faithful,robot_breakdown,contentions,chord_mappo minus plato_faithful,6,-289.82500000000005,-371.8633333333333,-213.08833333333334,-2.6564611882339233,0.03125,0.03125,"[1, 45, 789, 2027, 4096, 8191]",0.125
+plato_faithful,robot_breakdown,deadline_miss_rate,chord_mappo minus plato_faithful,6,-0.0109986604534395,-0.032427965952550486,0.00843185345933165,-0.39416859989801944,0.46875,0.03125,"[1, 45, 789, 2027, 4096, 8191]",1.0
+plato_faithful,robot_breakdown,deadline_misses,chord_mappo minus plato_faithful,6,-0.6716666666666667,-2.0283333333333333,0.5549999999999998,-0.3795674079009405,0.46875,0.03125,"[1, 45, 789, 2027, 4096, 8191]",1.0
+plato_faithful,robot_breakdown,decoder_latency_ms_per_step,chord_mappo minus plato_faithful,3,19.987492311206648,19.783087464790583,20.105218343818766,112.47939094480755,0.25,0.25,"[2027, 4096, 8191]",0.75
+plato_faithful,robot_breakdown,deliveries,chord_mappo minus plato_faithful,6,2.7533333333333325,-0.06333333333333258,5.908333333333331,0.678041914642773,0.21875,0.03125,"[1, 45, 789, 2027, 4096, 8191]",0.28125
+plato_faithful,robot_breakdown,forced_failures,chord_mappo minus plato_faithful,6,0.0,0.0,0.0,,1.0,0.03125,"[1, 45, 789, 2027, 4096, 8191]",1.0
+plato_faithful,robot_breakdown,masked_coalitions_per_step,chord_mappo minus plato_faithful,3,3.1422526041666665,3.1076171874999994,3.1823828125,83.38322570072144,0.25,0.25,"[2027, 4096, 8191]",0.75
+plato_faithful,robot_breakdown,max_backlog,chord_mappo minus plato_faithful,6,-0.0866666666666666,-0.148333333333334,-0.016666666666667496,-0.9352760024870564,0.09375,0.03125,"[1, 45, 789, 2027, 4096, 8191]",0.125
+plato_faithful,robot_breakdown,mean_active_agents,chord_mappo minus plato_faithful,6,0.0,0.0,0.0,,1.0,0.03125,"[1, 45, 789, 2027, 4096, 8191]",1.0
+plato_faithful,robot_breakdown,mean_flow_time,chord_mappo minus plato_faithful,6,-2.2562780873702053,-3.6161578576746045,-0.8052915801104353,-1.0874256835626213,0.0625,0.03125,"[1, 45, 789, 2027, 4096, 8191]",0.125
+plato_faithful,robot_breakdown,orders_offered,chord_mappo minus plato_faithful,6,0.0,0.0,0.0,,1.0,0.03125,"[1, 45, 789, 2027, 4096, 8191]",1.0
+plato_faithful,robot_breakdown,repairs,chord_mappo minus plato_faithful,6,0.0,0.0,0.0,,1.0,0.03125,"[1, 45, 789, 2027, 4096, 8191]",1.0
+plato_faithful,robot_breakdown,reservation_rounds_per_step,chord_mappo minus plato_faithful,3,1.0871354166666667,1.07953125,1.101328125,88.37255193246872,0.25,0.25,"[2027, 4096, 8191]",0.75
+plato_faithful,robot_breakdown,return,chord_mappo minus plato_faithful,6,9.225791666666641,6.936924999999982,11.658649999999975,2.780255167593658,0.03125,0.03125,"[1, 45, 789, 2027, 4096, 8191]",0.125
+plato_faithful,robot_breakdown,selected_coalitions_per_step,chord_mappo minus plato_faithful,3,0.34421875,0.3362109375,0.3501171875,47.88069868049219,0.25,0.25,"[2027, 4096, 8191]",0.75
+plato_faithful,robot_breakdown,service_level,chord_mappo minus plato_faithful,6,0.027426649740922144,-0.005000036110570594,0.06469810267901115,0.5704188987344694,0.28125,0.03125,"[1, 45, 789, 2027, 4096, 8191]",0.5625
+plato_faithful,robot_breakdown,throughput_per_100_steps,chord_mappo minus plato_faithful,6,1.0713359273670555,-0.02010376134889687,2.298962386511023,0.6780419146427732,0.21875,0.03125,"[1, 45, 789, 2027, 4096, 8191]",0.28125
+plato_faithful,robot_breakdown,travel,chord_mappo minus plato_faithful,6,161.16,90.95000000000005,246.12833333333333,1.4829758451237012,0.03125,0.03125,"[1, 45, 789, 2027, 4096, 8191]",0.125
+plato_faithful,robot_breakdown,travel_per_delivery,chord_mappo minus plato_faithful,6,1.4907895579745258,0.9118531522378674,2.06251977286051,1.8642278585691467,0.03125,0.03125,"[1, 45, 789, 2027, 4096, 8191]",0.125
+plato_faithful,robot_breakdown,unserved_orders,chord_mappo minus plato_faithful,6,-0.9666666666666665,-2.001666666666667,-0.1483333333333332,-0.7550270945122367,0.1875,0.03125,"[1, 45, 789, 2027, 4096, 8191]",0.5625
+plato_faithful,robot_breakdown,utilization,chord_mappo minus plato_faithful,6,-0.001790883511691747,-0.019541364296535385,0.01519300652957617,-0.07568222428253586,0.84375,0.03125,"[1, 45, 789, 2027, 4096, 8191]",0.84375
+plato_faithful,unseen_large,agent_joins,chord_mappo minus plato_faithful,6,0.0,0.0,0.0,,1.0,0.03125,"[1, 45, 789, 2027, 4096, 8191]",1.0
+plato_faithful,unseen_large,agent_leaves,chord_mappo minus plato_faithful,6,0.0,0.0,0.0,,1.0,0.03125,"[1, 45, 789, 2027, 4096, 8191]",1.0
+plato_faithful,unseen_large,cancellations,chord_mappo minus plato_faithful,6,-1.1666666666666667,-1.9833333333333336,-0.40500000000000025,-1.051167654855828,0.03125,0.03125,"[1, 45, 789, 2027, 4096, 8191]",0.125
+plato_faithful,unseen_large,candidate_coalitions_per_step,chord_mappo minus plato_faithful,3,7.651640625,7.28828125,8.083984375,19.019167616009593,0.25,0.25,"[2027, 4096, 8191]",0.75
+plato_faithful,unseen_large,completion_ratio,chord_mappo minus plato_faithful,6,0.02859297331457772,-0.0007126085414655795,0.061275801035983214,0.6719685267218424,0.21875,0.03125,"[1, 45, 789, 2027, 4096, 8191]",0.21875
+plato_faithful,unseen_large,contention_per_delivery,chord_mappo minus plato_faithful,6,-7.692123911135084,-9.28636266673017,-5.822716606362486,-3.1451420264509657,0.03125,0.03125,"[1, 45, 789, 2027, 4096, 8191]",0.125
+plato_faithful,unseen_large,contentions,chord_mappo minus plato_faithful,6,-612.6216666666668,-751.13,-456.68666666666667,-2.884390359363776,0.03125,0.03125,"[1, 45, 789, 2027, 4096, 8191]",0.125
+plato_faithful,unseen_large,deadline_miss_rate,chord_mappo minus plato_faithful,6,-0.007143195040759801,-0.023163256766976965,0.008416112260891924,-0.3237489854834545,0.46875,0.03125,"[1, 45, 789, 2027, 4096, 8191]",0.46875
+plato_faithful,unseen_large,deadline_misses,chord_mappo minus plato_faithful,6,-0.575,-1.9533333333333331,0.7316666666666665,-0.31022535683389296,0.46875,0.03125,"[1, 45, 789, 2027, 4096, 8191]",0.46875
+plato_faithful,unseen_large,decoder_latency_ms_per_step,chord_mappo minus plato_faithful,3,22.363551428397887,22.281260746067915,22.41036766020102,312.8159140207327,0.25,0.25,"[2027, 4096, 8191]",0.75
+plato_faithful,unseen_large,deliveries,chord_mappo minus plato_faithful,6,2.664999999999999,-0.10166666666666657,5.693333333333338,0.6730838916093024,0.21875,0.03125,"[1, 45, 789, 2027, 4096, 8191]",0.21875
+plato_faithful,unseen_large,forced_failures,chord_mappo minus plato_faithful,6,0.0,0.0,0.0,,1.0,0.03125,"[1, 45, 789, 2027, 4096, 8191]",1.0
+plato_faithful,unseen_large,masked_coalitions_per_step,chord_mappo minus plato_faithful,3,7.481432291666667,7.28828125,7.58265625,44.70843172186875,0.25,0.25,"[2027, 4096, 8191]",0.75
+plato_faithful,unseen_large,max_backlog,chord_mappo minus plato_faithful,6,-0.018333333333332053,-0.04499999999999934,0.005000000000001374,-0.5437820562791043,0.28125,0.03125,"[1, 45, 789, 2027, 4096, 8191]",0.28125
+plato_faithful,unseen_large,mean_active_agents,chord_mappo minus plato_faithful,6,0.0,0.0,0.0,,1.0,0.03125,"[1, 45, 789, 2027, 4096, 8191]",1.0
+plato_faithful,unseen_large,mean_flow_time,chord_mappo minus plato_faithful,6,-1.950492977855977,-2.975861945083326,-0.8707966899366989,-1.328633430272284,0.0625,0.03125,"[1, 45, 789, 2027, 4096, 8191]",0.125
+plato_faithful,unseen_large,orders_offered,chord_mappo minus plato_faithful,6,0.0,0.0,0.0,,1.0,0.03125,"[1, 45, 789, 2027, 4096, 8191]",1.0
+plato_faithful,unseen_large,repairs,chord_mappo minus plato_faithful,6,0.0,0.0,0.0,,1.0,0.03125,"[1, 45, 789, 2027, 4096, 8191]",1.0
+plato_faithful,unseen_large,reservation_rounds_per_step,chord_mappo minus plato_faithful,3,1.1635156249999998,1.157890625,1.173671875,132.02931172415538,0.25,0.25,"[2027, 4096, 8191]",0.75
+plato_faithful,unseen_large,return,chord_mappo minus plato_faithful,6,15.63968333333326,14.227051874999923,17.12128333333325,7.800116670021206,0.03125,0.03125,"[1, 45, 789, 2027, 4096, 8191]",0.125
+plato_faithful,unseen_large,selected_coalitions_per_step,chord_mappo minus plato_faithful,3,0.4424739583333333,0.42890625,0.4500390625,37.57445803880092,0.25,0.25,"[2027, 4096, 8191]",0.75
+plato_faithful,unseen_large,service_level,chord_mappo minus plato_faithful,6,0.018461631404924368,-0.005469530458974525,0.04437571374813317,0.5273321248285259,0.34375,0.03125,"[1, 45, 789, 2027, 4096, 8191]",0.34375
+plato_faithful,unseen_large,throughput_per_100_steps,chord_mappo minus plato_faithful,6,1.036964980544748,-0.023346303501945442,2.2315175097276327,0.6730838916093014,0.21875,0.03125,"[1, 45, 789, 2027, 4096, 8191]",0.21875
+plato_faithful,unseen_large,travel,chord_mappo minus plato_faithful,6,162.08166666666668,101.56833333333334,234.7633333333333,1.7843071732518025,0.03125,0.03125,"[1, 45, 789, 2027, 4096, 8191]",0.125
+plato_faithful,unseen_large,travel_per_delivery,chord_mappo minus plato_faithful,6,1.2343145365195252,0.8118203791870927,1.6254478467688525,2.232626578347258,0.03125,0.03125,"[1, 45, 789, 2027, 4096, 8191]",0.125
+plato_faithful,unseen_large,unserved_orders,chord_mappo minus plato_faithful,6,-0.9233333333333333,-1.845,-0.19000000000000003,-0.7958390212488915,0.09375,0.03125,"[1, 45, 789, 2027, 4096, 8191]",0.28125
+plato_faithful,unseen_large,utilization,chord_mappo minus plato_faithful,6,-0.004963573262558529,-0.01794068197950875,0.00827432764892356,-0.2682811373632321,0.5,0.03125,"[1, 45, 789, 2027, 4096, 8191]",1.0
+plato_faithful,unseen_small,agent_joins,chord_mappo minus plato_faithful,6,0.0,0.0,0.0,,1.0,0.03125,"[1, 45, 789, 2027, 4096, 8191]",1.0
+plato_faithful,unseen_small,agent_leaves,chord_mappo minus plato_faithful,6,0.0,0.0,0.0,,1.0,0.03125,"[1, 45, 789, 2027, 4096, 8191]",1.0
+plato_faithful,unseen_small,cancellations,chord_mappo minus plato_faithful,6,-1.0250000000000001,-1.3700000000000003,-0.6633333333333331,-2.0427001767448756,0.03125,0.03125,"[1, 45, 789, 2027, 4096, 8191]",0.125
+plato_faithful,unseen_small,candidate_coalitions_per_step,chord_mappo minus plato_faithful,3,1.7300260416666664,1.5805468750000002,1.9737890625,8.125955651503,0.25,0.25,"[2027, 4096, 8191]",0.75
+plato_faithful,unseen_small,completion_ratio,chord_mappo minus plato_faithful,6,0.051586951411662946,0.02065835170562223,0.08729379653638747,1.124024241557817,0.0625,0.03125,"[1, 45, 789, 2027, 4096, 8191]",0.1875
+plato_faithful,unseen_small,contention_per_delivery,chord_mappo minus plato_faithful,6,-0.17834434485055875,-0.185220563684962,-0.17193613550262796,-19.06792986504404,0.03125,0.03125,"[1, 45, 789, 2027, 4096, 8191]",0.125
+plato_faithful,unseen_small,contentions,chord_mappo minus plato_faithful,6,-4.341666666666666,-4.623333333333333,-3.9966666666666666,-9.710770742199923,0.03125,0.03125,"[1, 45, 789, 2027, 4096, 8191]",0.125
+plato_faithful,unseen_small,deadline_miss_rate,chord_mappo minus plato_faithful,6,-0.0212932510593198,-0.05945988418129892,0.00729586894019454,-0.45669249610895923,0.375,0.03125,"[1, 45, 789, 2027, 4096, 8191]",0.75
+plato_faithful,unseen_small,deadline_misses,chord_mappo minus plato_faithful,6,-0.7733333333333334,-2.5016666666666665,0.4783333333333335,-0.37039914424243303,0.625,0.03125,"[1, 45, 789, 2027, 4096, 8191]",1.0
+plato_faithful,unseen_small,decoder_latency_ms_per_step,chord_mappo minus plato_faithful,3,21.21610989062381,21.13351069922487,21.298681527305813,256.89898454145754,0.25,0.25,"[2027, 4096, 8191]",0.75
+plato_faithful,unseen_small,deliveries,chord_mappo minus plato_faithful,6,2.9049999999999994,1.3583333333333332,4.805,1.1661204195769803,0.03125,0.03125,"[1, 45, 789, 2027, 4096, 8191]",0.125
+plato_faithful,unseen_small,forced_failures,chord_mappo minus plato_faithful,6,0.0,0.0,0.0,,1.0,0.03125,"[1, 45, 789, 2027, 4096, 8191]",1.0
+plato_faithful,unseen_small,masked_coalitions_per_step,chord_mappo minus plato_faithful,3,1.55953125,1.4623046875000003,1.6357421875,17.600336577959258,0.25,0.25,"[2027, 4096, 8191]",0.75
+plato_faithful,unseen_small,max_backlog,chord_mappo minus plato_faithful,6,-0.8816666666666668,-1.283333333333334,-0.5166666666666663,-1.6820779171112623,0.03125,0.03125,"[1, 45, 789, 2027, 4096, 8191]",0.125
+plato_faithful,unseen_small,mean_active_agents,chord_mappo minus plato_faithful,6,0.0,0.0,0.0,,1.0,0.03125,"[1, 45, 789, 2027, 4096, 8191]",1.0
+plato_faithful,unseen_small,mean_flow_time,chord_mappo minus plato_faithful,6,-8.84033026240566,-12.233286458509866,-5.4998331518058405,-1.92970776095145,0.03125,0.03125,"[1, 45, 789, 2027, 4096, 8191]",0.125
+plato_faithful,unseen_small,orders_offered,chord_mappo minus plato_faithful,6,0.0,0.0,0.0,,1.0,0.03125,"[1, 45, 789, 2027, 4096, 8191]",1.0
+plato_faithful,unseen_small,repairs,chord_mappo minus plato_faithful,6,0.0,0.0,0.0,,1.0,0.03125,"[1, 45, 789, 2027, 4096, 8191]",1.0
+plato_faithful,unseen_small,reservation_rounds_per_step,chord_mappo minus plato_faithful,3,1.0188671875,1.0163671875,1.02375,240.92130580507325,0.25,0.25,"[2027, 4096, 8191]",0.75
+plato_faithful,unseen_small,return,chord_mappo minus plato_faithful,6,4.506125000000009,2.3052500000000045,7.344166666666674,1.3087577174260836,0.03125,0.03125,"[1, 45, 789, 2027, 4096, 8191]",0.125
+plato_faithful,unseen_small,selected_coalitions_per_step,chord_mappo minus plato_faithful,3,0.250546875,0.2312109375,0.26203125,14.874865690623905,0.25,0.25,"[2027, 4096, 8191]",0.75
+plato_faithful,unseen_small,service_level,chord_mappo minus plato_faithful,6,0.04968418169198297,0.015945112361150687,0.09119865326237836,0.9550843540391256,0.0625,0.03125,"[1, 45, 789, 2027, 4096, 8191]",0.1875
+plato_faithful,unseen_small,throughput_per_100_steps,chord_mappo minus plato_faithful,6,1.130350194552529,0.5207522697795074,1.8696498054474706,1.1661204195769814,0.03125,0.03125,"[1, 45, 789, 2027, 4096, 8191]",0.125
+plato_faithful,unseen_small,travel,chord_mappo minus plato_faithful,6,94.39500000000002,33.21500000000003,180.05666666666664,0.9227102867561159,0.0625,0.03125,"[1, 45, 789, 2027, 4096, 8191]",0.1875
+plato_faithful,unseen_small,travel_per_delivery,chord_mappo minus plato_faithful,6,0.23217686445823973,-0.9165018767966,1.4576704684247217,0.14007016082517776,0.78125,0.03125,"[1, 45, 789, 2027, 4096, 8191]",0.78125
+plato_faithful,unseen_small,unserved_orders,chord_mappo minus plato_faithful,6,-1.1066666666666667,-1.456666666666667,-0.7566666666666665,-2.2702267728400387,0.03125,0.03125,"[1, 45, 789, 2027, 4096, 8191]",0.125
+plato_faithful,unseen_small,utilization,chord_mappo minus plato_faithful,6,0.006786458333333356,-0.011210872395833217,0.02352864583333325,0.27732090819516225,0.53125,0.03125,"[1, 45, 789, 2027, 4096, 8191]",1.0

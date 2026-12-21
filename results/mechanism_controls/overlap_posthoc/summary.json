@@ -1,0 +1,27 @@
+{
+  "analysis_type": "post-hoc associative mechanism analysis",
+  "statistical_unit": "independent policy-training seed",
+  "training_seeds": [
+    1,
+    45,
+    789,
+    2027,
+    4096,
+    8191
+  ],
+  "scenarios": [
+    "unseen_small",
+    "fixed_team_dynamic_orders"
+  ],
+  "methods": [
+    "chord_mappo",
+    "entity_cahr",
+    "graph_cahr"
+  ],
+  "episodes_per_method_seed_scenario": 100,
+  "proxies": {
+    "pooled_conflict_elimination_fraction": "Across-method mean of max(mean_masked-mean_selected, 0)/mean_candidate for a paired episode. This ratio of episode-mean counts estimates the share of additional candidates removed by task/AGV/picker exclusivity after a reservation.",
+    "pooled_candidate_coalitions_per_step": "Across-method mean number of feasible coalition candidates per step for a paired episode. It measures candidate-set load, not overlap alone."
+  },
+  "stratification": "Equal-count low/medium/high ranks within each scenario and training seed; episode indices are paired across methods."
+}

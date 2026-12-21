@@ -1,0 +1,10 @@
+Repository: https://github.com/oasys-mas/mohito-public
+Commit: 105ddccbacc92953a7aa6bd0d19f8ec299f7476d
+Source: https://github.com/oasys-mas/mohito-public/tree/105ddccbacc92953a7aa6bd0d19f8ec299f7476d/wildfire/mohito
+Component: wildfire/mohito runtime package
+Author recorded in upstream package metadata: Daniel Redder
+Licence: AGPL-3.0-or-later (upstream pyproject.toml); see LICENSE-AGPL-3.0.txt.
+Scope: runtime Python modules, package metadata and dependency lockfile.
+Packaging changes (2026-12-21): nonfunctional development comments removed;
+package README supplied; executable Python syntax retained during cleanup.
+The original pinned repository remains available at the source URL above.

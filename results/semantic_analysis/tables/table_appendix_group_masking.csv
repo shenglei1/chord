@@ -1,0 +1,13 @@
+event,event_label,relation,relation_label,metric,n_training_seeds,mean,std_across_training_seeds,ci95_low,ci95_high,training_seeds
+post_breakdown,After breakdown,shared_zone,Shared-zone relation,mean_abs_group_probability_drop,6,0.05037320419408692,0.022610710167815795,0.034910338829892376,0.06798254384829001,"[1, 45, 789, 2027, 4096, 8191]"
+post_breakdown,After breakdown,task_coalition,Task-coalition relation,mean_abs_group_probability_drop,6,0.05082533191399355,0.024475157683983048,0.03438241113663504,0.06979785674954192,"[1, 45, 789, 2027, 4096, 8191]"
+post_repair,After restoration,shared_zone,Shared-zone relation,mean_abs_group_probability_drop,6,0.01619554782907168,0.017475661698686182,0.005191216369469961,0.030376878132422763,"[1, 45, 789, 2027, 4096, 8191]"
+post_repair,After restoration,task_coalition,Task-coalition relation,mean_abs_group_probability_drop,6,0.008346211498505191,0.006528873534193636,0.004266599114788205,0.013718735884156142,"[1, 45, 789, 2027, 4096, 8191]"
+pre_breakdown,Before breakdown,shared_zone,Shared-zone relation,mean_abs_group_probability_drop,6,0.011294263725479444,0.011990734843610735,0.0037836673359076187,0.02080109380185604,"[1, 45, 789, 2027, 4096, 8191]"
+pre_breakdown,Before breakdown,task_coalition,Task-coalition relation,mean_abs_group_probability_drop,6,0.005159268881145276,0.0029783950042094015,0.003052829127562674,0.007287705624312686,"[1, 45, 789, 2027, 4096, 8191]"
+post_breakdown,After breakdown,shared_zone,Shared-zone relation,mean_abs_group_value_drop,6,0.6388343969980875,0.2937869500174941,0.43084020614624025,0.853269616762797,"[1, 45, 789, 2027, 4096, 8191]"
+post_breakdown,After breakdown,task_coalition,Task-coalition relation,mean_abs_group_value_drop,6,0.14539368612724438,0.07021398493031727,0.1085775191323799,0.20352436199522858,"[1, 45, 789, 2027, 4096, 8191]"
+post_repair,After restoration,shared_zone,Shared-zone relation,mean_abs_group_value_drop,6,1.095209272702535,0.42945860798926194,0.7991400480270386,1.419801370302836,"[1, 45, 789, 2027, 4096, 8191]"
+post_repair,After restoration,task_coalition,Task-coalition relation,mean_abs_group_value_drop,6,0.2694114588854606,0.10675273714808481,0.1948309070185611,0.34723710679171377,"[1, 45, 789, 2027, 4096, 8191]"
+pre_breakdown,Before breakdown,shared_zone,Shared-zone relation,mean_abs_group_value_drop,6,1.272133715947469,0.5855082814013787,0.8602042436599732,1.696946676572164,"[1, 45, 789, 2027, 4096, 8191]"
+pre_breakdown,Before breakdown,task_coalition,Task-coalition relation,mean_abs_group_value_drop,6,0.36386683907425194,0.1714036872396779,0.23934898041842279,0.49233327790310505,"[1, 45, 789, 2027, 4096, 8191]"

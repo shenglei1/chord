@@ -1,0 +1,115 @@
+{
+  "request": {
+    "version": "footwear-unit-wave-v1",
+    "source_sha256": {
+      "Customer_Order.csv": "e28ae8ac9b368b9496b153fafb5af685bd94ba1530ffcb308dfcd5403601f325",
+      "Picking_Wave.csv": "4065a8a94f68c402ef4543245373ac91f6835ecdf34a1e4674cb6981b394b88c",
+      "Storage_Location.csv": "2895d9da16b4d63e85a17bfe050cc77b72d5654298072d6fa3b1732b1c1d6cc3",
+      "Support_Points_Navigation.csv": "848dd2bafd5cce8506555e5fc83369eb985cb446edd84d3fa259f19be449c479"
+    },
+    "scale": 12,
+    "half_size_mapping": {
+      "35": "3.5",
+      "45": "4.5",
+      "55": "5.5",
+      "65": "6.5",
+      "75": "7.5",
+      "85": "8.5",
+      "95": "9.5",
+      "105": "10.5",
+      "115": "11.5",
+      "125": "12.5"
+    },
+    "levels": [
+      1,
+      2
+    ],
+    "whole_waves_only": true,
+    "require_all_sku_quantities_equal": true,
+    "unit_task_policy": "one original row, one unit; never deduplicate"
+  },
+  "summary": {
+    "customer_rows": 122370,
+    "customer_orders": 32634,
+    "customer_waves": 9784,
+    "picking_rows": 215192,
+    "locations": 2292,
+    "stage_counts": {
+      "original_picking_waves": 9707,
+      "all_locations_mapped": 7323,
+      "manual_levels_only": 7322,
+      "demand_equal": 5661,
+      "accepted": 5661
+    },
+    "accepted_unit_tasks": 130690,
+    "max_tasks_per_wave": 30,
+    "distinct_manual_ground_locations": 846,
+    "distinct_projected_ground_locations": 846,
+    "missing_location_rows": 23609,
+    "missing_locations": {
+      "C-014": 6,
+      "C-021": 1,
+      "C-022": 5,
+      "C-023": 1,
+      "C-024": 1,
+      "C-026": 27,
+      "C-061": 4,
+      "C-102": 31,
+      "E-25-20": 8,
+      "EX-01": 2,
+      "EX-04": 1,
+      "EX-11": 6,
+      "G-25-10": 12,
+      "I-25-20": 4,
+      "J-25-20": 4,
+      "K-25-20": 10,
+      "K-26-20": 12,
+      "RC-01": 22979,
+      "RC-03": 19,
+      "RC-04": 361,
+      "RC-05": 100,
+      "ZN-COR": 15
+    },
+    "cross_split_customer_orders": 0,
+    "splits": {
+      "train": {
+        "waves": 3275,
+        "tasks": 75117
+      },
+      "validation": {
+        "waves": 1258,
+        "tasks": 29118
+      },
+      "test": {
+        "waves": 1128,
+        "tasks": 26455
+      }
+    }
+  },
+  "grid": {
+    "origin_x": 66,
+    "origin_y": -29,
+    "scale": 12,
+    "width": 53,
+    "height": 126,
+    "depot_label": "CC-08",
+    "depot_x": 28,
+    "depot_y": 55
+  },
+  "dataset_doi": "10.17632/pf2w725pw3.1",
+  "dataset_license": "CC BY 4.0",
+  "scope": "WMS-demand-driven unit transport; abstract obstacle-free grid",
+  "assumptions": [
+    "z=1,2 are manual rack levels on the same walking plane",
+    "CC-08 is the selected simulation delivery point",
+    "one AGV carries one unit task; no cart batching or replenishment",
+    "creationDate defines splits, not observed dispatch trajectories",
+    "operators and original collection order are not policy inputs"
+  ],
+  "output_sha256": {
+    "tasks.csv": "bca611d09ebf74590937be6f5c85e52baa62f295af61937fa398224a6464e6a8",
+    "waves.csv": "d2b7992e6531df1a43055f440dae64aa56efdd16e0e06365cc69a86620e89b96",
+    "wave_audit.csv": "54a6c008447694f691ccc0a1ef24404ecf2a6170a75c7da81885700d2b31c031"
+  },
+  "dataset_id": "a19b5ac7862ba9f434ec7b0d0f7a876a94453d0854ad70e5116fe5db2af9afc9"
+}
